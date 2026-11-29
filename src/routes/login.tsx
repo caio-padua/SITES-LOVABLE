@@ -26,8 +26,9 @@ import {
   formatRemaining,
 } from "@/lib/login-lockout";
 import { getFlags } from "@/lib/feature-flags";
-import atelierAsset from "@/assets/parxis-atelier-v15-camelo-4k.webp.asset.json";
-import atelierMobileAsset from "@/assets/parxis-atelier-v15-camelo-mobile.webp.asset.json";
+import atelierAsset from "@/assets/login-crm-zero-desktop.png.asset.json";
+import atelierMobileAsset from "@/assets/login-crm-zero-mobile.png.asset.json";
+import paxmedWordmarkAsset from "@/assets/paxmed_wordmark.png.asset.json";
 const atelierUrl = atelierAsset.url;
 const atelierMobileUrl = atelierMobileAsset.url;
 import padconLogoAsset from "@/assets/padcon-logo-cropped.png.asset.json";
@@ -603,7 +604,7 @@ function LoginPage() {
       <header className="relative z-20 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-4 sm:px-6 md:px-10 py-5 sm:py-6">
         <Link to="/" className="flex min-w-0 items-center gap-2 sm:gap-3 group">
           <PaxterMedalhao size={44} />
-          <span className="font-serif text-[22px] sm:text-[26px] font-semibold tracking-[0.18em] sm:tracking-[0.22em] parxis-gold-text whitespace-nowrap">PAXMED</span>
+          <img src={paxmedWordmarkAsset.url} alt="PAXMED" width={1830} height={316} className="w-[136px] sm:w-[164px] h-auto object-contain shrink-0" draggable={false} />
         </Link>
         <div className="flex items-center gap-3">
           {storedSession && (
@@ -677,10 +678,8 @@ function LoginPage() {
         {/* Coluna direita — cartão de acesso flutuante */}
         <div className="relative w-full max-w-[460px] mx-auto lg:ml-auto">
           <div className="parxis-login-card rounded-xl p-5 sm:p-8 md:p-10 relative">
-            <p className="text-[11px] uppercase tracking-[0.42em] text-[color:var(--gold)] text-center">
-              {tr(COPY.brand, lang)}
-            </p>
-            <h2 className="mt-3 font-serif text-[28px] md:text-[32px] text-center leading-tight">
+            <img src={paxmedWordmarkAsset.url} alt="PAXMED" width={1830} height={316} className="w-[190px] sm:w-[220px] max-w-full h-auto object-contain mx-auto" draggable={false} />
+            <h2 className="mt-3 font-serif text-[36px] md:text-[42px] text-center leading-tight">
               {tr(COPY.tabIn, lang)}
             </h2>
             <div className="parxis-gold-rule w-16 mx-auto my-5" />

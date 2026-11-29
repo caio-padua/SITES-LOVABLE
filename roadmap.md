@@ -1,4 +1,5 @@
 # Revisão PAXMED — 27/11/2026
+- [x] Ajustar apenas o CRM do carimbo, marcas renderizadas e proporção do título da tela de entrada (29/11/2026).
 - [x] Identificar versão inicial e mapear páginas, botões, formulários e autenticação.
 - [x] Verificar prévia desktop/mobile e destinos públicos do Manager sem gravar dados.
 - [x] Aplicar correções comprovadas e reversíveis; preservar páginas, Cloud e design.
