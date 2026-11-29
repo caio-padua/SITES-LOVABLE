@@ -1,3 +1,5 @@
+import { EntryBackdrop } from "@/components/EntryBackdrop";
+import { EntryPlatformFooter } from "@/components/EntryPlatformFooter";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useServerFn } from "@tanstack/react-start";
 import { useState } from "react";
@@ -91,8 +93,9 @@ function ConvitePage() {
   const etapa = status?.status ? etapas[status.status] ?? { label: status.status, desc: "" } : null;
 
   return (
-    <main className="min-h-screen bg-black text-foreground px-4 sm:px-6 py-12">
-      <div className="mx-auto max-w-[1040px]">
+    <main className="parxis-app parxis-login-page relative min-h-screen text-foreground px-4 sm:px-6 py-12">
+      <EntryBackdrop />
+      <div className="relative z-10 mx-auto max-w-[1040px]">
         <header className="flex flex-wrap items-center justify-between gap-4">
           <Link to="/" aria-label="PAXMED — início"><PaxmedStaticLogo /></Link>
           <Link to="/" className="text-[11px] uppercase tracking-[0.32em] text-[color:var(--gold)] hover:underline">← Voltar ao início</Link>
@@ -173,6 +176,7 @@ function ConvitePage() {
           </section>
         </div>
       </div>
+      <EntryPlatformFooter />
     </main>
   );
 }

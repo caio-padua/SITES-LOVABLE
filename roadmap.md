@@ -1,4 +1,5 @@
 # Revisão PAXMED — 27/11/2026
+- [x] Suavizar ouro PADCON e compartilhar rodapé/padrão visual nas entradas; trocar acessos de paciente por médico/clínica e colaborador, preservando páginas existentes.
 - [x] Padronizar marcas estáticas nas entradas de login, demonstração, convite e painel; reutilizar o carimbo corrigido nas cenas existentes.
 - [x] Ajustar apenas o CRM do carimbo, marcas renderizadas e proporção do título da tela de entrada (29/11/2026).
 - [x] Identificar versão inicial e mapear páginas, botões, formulários e autenticação.

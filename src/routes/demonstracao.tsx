@@ -1,6 +1,7 @@
 import { createFileRoute, Link, Outlet } from "@tanstack/react-router";
 import { useLang } from "@/contexts/LanguageContext";
 import { LangSwitcher } from "@/components/LangSwitcher";
+import { EntryPlatformFooter } from "@/components/EntryPlatformFooter";
 import { PaxmedStaticLogo } from "@/components/PaxmedStaticLogo";
 import atelierAsset from "@/assets/login-stamp-refined-desktop.png.asset.json";
 import atelierMobileAsset from "@/assets/login-stamp-refined-mobile.png.asset.json";
@@ -61,6 +62,7 @@ function DemonstracaoLayout() {
       </header>
 
       <Outlet />
+      <EntryPlatformFooter />
     </main>
   );
 }

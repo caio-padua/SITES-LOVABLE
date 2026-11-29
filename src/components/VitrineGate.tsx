@@ -19,10 +19,11 @@ import {
 
 interface VitrineGateProps {
   tipo: "paciente" | "clinica";
+  heading?: string;
   children: React.ReactNode;
 }
 
-export function VitrineGate({ tipo, children }: VitrineGateProps) {
+export function VitrineGate({ tipo, children, heading }: VitrineGateProps) {
   const { lang } = useLang();
   const c = content.vitrine.form;
   const [granted, setGranted] = useState(() => isAccessGranted(tipo));
@@ -41,8 +42,8 @@ export function VitrineGate({ tipo, children }: VitrineGateProps) {
   }, [tipo]);
 
   const title = useMemo(
-    () => (tipo === "paciente" ? tr(c.patientTitle, lang) : tr(c.clinicTitle, lang)),
-    [c, tipo, lang],
+    () => heading ?? (tipo === "paciente" ? tr(c.patientTitle, lang) : tr(c.clinicTitle, lang)),
+    [c, tipo, lang, heading],
   );
 
   const handleSubmit = async (e: React.FormEvent) => {

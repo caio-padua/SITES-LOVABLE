@@ -31,7 +31,9 @@ import atelierMobileAsset from "@/assets/login-stamp-refined-mobile.png.asset.js
 import paxmedWordmarkAsset from "@/assets/paxmed_wordmark.png.asset.json";
 const atelierUrl = atelierAsset.url;
 const atelierMobileUrl = atelierMobileAsset.url;
-import padconLogoAsset from "@/assets/padcon-login-brushed.png.asset.json";
+import { EntryPlatformFooter } from "@/components/EntryPlatformFooter";
+import { parseEntryProfile, type EntryProfile } from "@/lib/entry-access";
+import { Button } from "@/components/ui/button";
 import { PaxmedStaticLogo } from "@/components/PaxmedStaticLogo";
 
 // ------------------------------------------------------------------
@@ -47,7 +49,7 @@ const API_URL =
 /** Sem VITE_API_BASE_URL definida, a tela opera em modo demonstração (nenhuma chamada de rede). */
 const API_CONFIGURED = API_URL.length > 0;
 
-type Perfil = "medico" | "paciente";
+type Perfil = EntryProfile;
 
 type Professional = StoredProfessional;
 
@@ -171,7 +173,7 @@ export const Route = createFileRoute("/login")({
       {
         name: "description",
         content:
-          "Entrada privada ao motor clínico PAXMED. Acesso para médicos, clínicas e pacientes, com autenticação segura.",
+          "Entrada privada ao motor clínico PAXMED. Acesso para médicos, clínicas e colaboradores, com autenticação segura.",
       },
       { property: "og:title", content: "PAXMED · Acesso Clínico Reservado" },
       {
@@ -184,7 +186,7 @@ export const Route = createFileRoute("/login")({
     ],
   }),
   validateSearch: (search: Record<string, unknown>): { perfil?: Perfil } =>
-    search.perfil === "paciente" || search.perfil === "medico" ? { perfil: search.perfil } : {},
+    ({ perfil: parseEntryProfile(search.perfil) }),
   component: LoginPage,
 });
 
@@ -196,8 +198,8 @@ const COPY = {
     en: "Enter the clinical engine.",
   },
   lead: {
-    pt: "Acesso privado para médicos, clínicas e pacientes. Conexão criptografada, contas criadas pelo administrador e proteção contra tentativas repetidas.",
-    en: "Private access for physicians, clinics and patients. Encrypted connection, administrator-created accounts and protection against repeated attempts.",
+    pt: "Acesso privado para médicos, clínicas e colaboradores. Conexão criptografada, contas criadas pelo administrador e proteção contra tentativas repetidas.",
+    en: "Private access for physicians, clinics and collaborators. Encrypted connection, administrator-created accounts and protection against repeated attempts.",
   },
   tabIn: { pt: "Entrar", en: "Sign in" },
   email: { pt: "E-mail ou CPF", en: "Email or CPF" },
@@ -460,27 +462,6 @@ function LoginPage() {
       });
       return;
     }
-    if (perfil === "paciente") {
-      setLoading(true);
-      try {
-        const res = await fetch(`${API_URL}/api/patient/login`, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ identifier: email.trim(), password }),
-        });
-        if (!res.ok) throw new Error(String(res.status));
-        toast.success(lang === "pt" ? "Bem-vindo ao Portal do Paciente." : "Welcome to the Patient Portal.");
-      } catch {
-        toast.error(
-          lang === "pt"
-            ? "Não foi possível entrar no Portal do Paciente. Confira seus dados ou tente mais tarde."
-            : "Could not sign in to the Patient Portal. Check your details or try later.",
-        );
-      } finally {
-        setLoading(false);
-      }
-      return;
-    }
     // Lockout local — barra ANTES da rede quando o usuário local já
     // ultrapassou a janela de tentativas. Server-side rate-limit é
     // responsabilidade do api-server; este é apenas o guard-rail cliente.
@@ -685,10 +666,11 @@ function LoginPage() {
 
             <div role="tablist" aria-label={lang === "pt" ? "Tipo de acesso" : "Access type"} className="grid grid-cols-2 gap-2 mb-6">
               {([
-                ["medico", lang === "pt" ? "Sou Médico ou Clínica" : "I'm a Physician or Clinic"],
-                ["paciente", lang === "pt" ? "Sou Paciente" : "I'm a Patient"],
+                ["medico", lang === "pt" ? "Sou médico / Clínica" : "I'm a physician / Clinic"],
+                ["colaborador", lang === "pt" ? "Sou colaborador" : "I'm a collaborator"],
               ] as const).map(([key, label]) => (
-                <button
+                <Button
+                  variant="ghost"
                   key={key}
                   type="button"
                   role="tab"
@@ -702,7 +684,7 @@ function LoginPage() {
                   )}
                 >
                   {label}
-                </button>
+                </Button>
               ))}
             </div>
             {!API_CONFIGURED && (
@@ -724,7 +706,7 @@ function LoginPage() {
                     required
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
-                    placeholder={perfil === "paciente" ? "seu@email.com ou CPF" : "voce@clinica.com.br"}
+                    placeholder={perfil === "colaborador" ? "seu usuário ou e-mail" : "voce@clinica.com.br"}
                   />
                 </div>
               </label>
@@ -772,9 +754,7 @@ function LoginPage() {
                 <span>
                   {loading
                     ? tr(COPY.loading, lang)
-                    : perfil === "paciente"
-                      ? lang === "pt" ? "Entrar no Portal do Paciente" : "Enter Patient Portal"
-                      : tr(COPY.submitIn, lang)}
+                    : tr(COPY.submitIn, lang)}
                 </span>
               </button>
             </form>
@@ -788,38 +768,7 @@ function LoginPage() {
         </div>
       </section>
 
-      {/* Rodapé da tela de login — marca PADCON com símbolo renderizado + texto escrito */}
-      <section className="relative z-10 px-4 sm:px-6 md:px-10 pt-8 pb-4 sm:pb-5 border-t border-border/20">
-        <div className="padcon-login-footer mr-auto flex w-fit items-center">
-          {/* Texto escrito à esquerda do logo */}
-          <div className="padcon-login-copy flex flex-col items-center justify-center gap-1 text-center leading-tight font-serif">
-            <div className="padcon-login-eyebrow font-sans uppercase">
-              {lang === "pt" ? "Desenvolvido sob a Plataforma" : "Developed on the Platform"}
-            </div>
-            <div className="flex items-baseline justify-center gap-1">
-              <div className="padcon-login-name font-serif font-semibold leading-none">
-                PADCON<span className="padcon-login-registered align-super ml-0.5">®</span>
-              </div>
-              <div className="padcon-login-platform font-serif italic leading-none">
-                Platform
-              </div>
-            </div>
-            <div className="padcon-login-subtitle font-serif whitespace-nowrap">
-              Advanced Systems Architecture
-            </div>
-          </div>
-
-          {/* Logo PADCON renderizado */}
-          <div className="padcon-login-image flex items-center justify-center shrink-0">
-            <img
-              src={padconLogoAsset.url}
-              alt="PADCON"
-              className="h-full w-auto shrink-0 select-none object-contain"
-              draggable={false}
-            />
-          </div>
-        </div>
-      </section>
+      <EntryPlatformFooter />
     </main>
   );
 }

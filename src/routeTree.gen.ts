@@ -18,6 +18,7 @@ import { Route as ReleasesRouteImport } from './routes/releases'
 import { Route as StatusRouteImport } from './routes/status'
 import { Route as DemonstracaoIndexRouteImport } from './routes/demonstracao.index'
 import { Route as DemonstracaoClinicaRouteImport } from './routes/demonstracao.clinica'
+import { Route as DemonstracaoColaboradorRouteImport } from './routes/demonstracao.colaborador'
 import { Route as DemonstracaoPacienteRouteImport } from './routes/demonstracao.paciente'
 import { Route as LoginDiagRouteImport } from './routes/login_.diag'
 import { Route as ApiPublicHealthRouteImport } from './routes/api/public/health'
@@ -67,6 +68,11 @@ const DemonstracaoClinicaRoute = DemonstracaoClinicaRouteImport.update({
   path: '/clinica',
   getParentRoute: () => DemonstracaoRoute,
 } as any)
+const DemonstracaoColaboradorRoute = DemonstracaoColaboradorRouteImport.update({
+  id: '/colaborador',
+  path: '/colaborador',
+  getParentRoute: () => DemonstracaoRoute,
+} as any)
 const DemonstracaoPacienteRoute = DemonstracaoPacienteRouteImport.update({
   id: '/paciente',
   path: '/paciente',
@@ -92,6 +98,7 @@ export interface FileRoutesByFullPath {
   '/releases': typeof ReleasesRoute
   '/status': typeof StatusRoute
   '/demonstracao/clinica': typeof DemonstracaoClinicaRoute
+  '/demonstracao/colaborador': typeof DemonstracaoColaboradorRoute
   '/demonstracao/paciente': typeof DemonstracaoPacienteRoute
   '/login/diag': typeof LoginDiagRoute
   '/demonstracao/': typeof DemonstracaoIndexRoute
@@ -105,6 +112,7 @@ export interface FileRoutesByTo {
   '/releases': typeof ReleasesRoute
   '/status': typeof StatusRoute
   '/demonstracao/clinica': typeof DemonstracaoClinicaRoute
+  '/demonstracao/colaborador': typeof DemonstracaoColaboradorRoute
   '/demonstracao/paciente': typeof DemonstracaoPacienteRoute
   '/login/diag': typeof LoginDiagRoute
   '/demonstracao': typeof DemonstracaoIndexRoute
@@ -120,6 +128,7 @@ export interface FileRoutesById {
   '/releases': typeof ReleasesRoute
   '/status': typeof StatusRoute
   '/demonstracao/clinica': typeof DemonstracaoClinicaRoute
+  '/demonstracao/colaborador': typeof DemonstracaoColaboradorRoute
   '/demonstracao/paciente': typeof DemonstracaoPacienteRoute
   '/login_/diag': typeof LoginDiagRoute
   '/demonstracao/': typeof DemonstracaoIndexRoute
@@ -136,6 +145,7 @@ export interface FileRouteTypes {
     | '/releases'
     | '/status'
     | '/demonstracao/clinica'
+    | '/demonstracao/colaborador'
     | '/demonstracao/paciente'
     | '/login/diag'
     | '/demonstracao/'
@@ -149,6 +159,7 @@ export interface FileRouteTypes {
     | '/releases'
     | '/status'
     | '/demonstracao/clinica'
+    | '/demonstracao/colaborador'
     | '/demonstracao/paciente'
     | '/login/diag'
     | '/demonstracao'
@@ -163,6 +174,7 @@ export interface FileRouteTypes {
     | '/releases'
     | '/status'
     | '/demonstracao/clinica'
+    | '/demonstracao/colaborador'
     | '/demonstracao/paciente'
     | '/login_/diag'
     | '/demonstracao/'
@@ -246,6 +258,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DemonstracaoClinicaRouteImport
       parentRoute: typeof DemonstracaoRoute
     }
+    '/demonstracao/colaborador': {
+      id: '/demonstracao/colaborador'
+      path: '/colaborador'
+      fullPath: '/demonstracao/colaborador'
+      preLoaderRoute: typeof DemonstracaoColaboradorRouteImport
+      parentRoute: typeof DemonstracaoRoute
+    }
     '/demonstracao/paciente': {
       id: '/demonstracao/paciente'
       path: '/paciente'
@@ -272,12 +291,14 @@ declare module '@tanstack/react-router' {
 
 interface DemonstracaoRouteChildren {
   DemonstracaoClinicaRoute: typeof DemonstracaoClinicaRoute
+  DemonstracaoColaboradorRoute: typeof DemonstracaoColaboradorRoute
   DemonstracaoPacienteRoute: typeof DemonstracaoPacienteRoute
   DemonstracaoIndexRoute: typeof DemonstracaoIndexRoute
 }
 
 const DemonstracaoRouteChildren: DemonstracaoRouteChildren = {
   DemonstracaoClinicaRoute: DemonstracaoClinicaRoute,
+  DemonstracaoColaboradorRoute: DemonstracaoColaboradorRoute,
   DemonstracaoPacienteRoute: DemonstracaoPacienteRoute,
   DemonstracaoIndexRoute: DemonstracaoIndexRoute,
 }

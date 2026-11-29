@@ -53,20 +53,20 @@ async def main():
         await page.goto("http://localhost:8080/login/diag", wait_until="networkidle")
         await page.get_by_role("heading", name="DIAGNÓSTICO · LOGIN").wait_for()
         await page.get_by_role("link", name="voltar ao login").click()
-        assert page.url.endswith("/login")
+        assert page.url.split("?")[0].endswith("/login")
         print("Diagnostics: correct page renders and returns to preserved legacy login.")
         await page.goto("http://localhost:8080", wait_until="networkidle")
-        await page.get_by_role("link", name="Área do Médico / Clínica").first.click()
+        await page.get_by_role("link", name=re.compile(r"Sou médico \/ Clínica", re.I)).first.click()
         await page.get_by_role("button", name=re.compile(r"^entrar$", re.I)).wait_for(timeout=45000)
         assert page.url == "https://paxmed.com.br/login"
         await page.screenshot(path=str(screenshots / "clicked-manager-login.png"))
         print("Doctor link: navigation reaches Manager credential screen; no login submitted.")
         await page.goto("http://localhost:8080", wait_until="networkidle")
-        await page.get_by_role("link", name="Portal do Paciente").first.click()
-        await page.get_by_placeholder("000.000.000-00").wait_for(timeout=45000)
-        assert page.url == "https://paxmed.com.br/area"
-        await page.screenshot(path=str(screenshots / "clicked-manager-area.png"))
-        print("Patient link: navigation reaches Manager CPF/date-of-birth screen; no login submitted.")
+        await page.get_by_role("link", name=re.compile("Sou colaborador", re.I)).first.click()
+        await page.get_by_role("button", name=re.compile(r"^entrar$", re.I)).wait_for(timeout=45000)
+        assert page.url == "https://paxmed.com.br/login?perfil=colaborador"
+        await page.screenshot(path=str(screenshots / "clicked-manager-collaborator.png"))
+        print("Collaborator link: reaches Manager professional login; no credentials submitted.")
         await browser.close()
 
 asyncio.run(main())

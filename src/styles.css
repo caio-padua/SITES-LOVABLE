@@ -6,18 +6,25 @@
 
 /* Compact platform signature with a shared center axis for all three lines. */
 .padcon-login-footer { gap: 12px; }
-.padcon-login-copy { color: var(--paxmed-champagne-mid); letter-spacing: 0; }
+.padcon-login-copy { color: var(--entry-gold-mid); letter-spacing: 0; }
 .padcon-login-eyebrow { font-size: 6.4px; line-height: 1; }
 .padcon-login-name { font-size: 14.4px; }
 .padcon-login-registered { font-size: 7.2px; }
 .padcon-login-platform { font-size: 12.8px; }
 .padcon-login-subtitle { font-size: 8px; line-height: 1; }
 .padcon-login-name, .padcon-login-platform {
-  background: var(--paxmed-champagne-brushed);
+  background: var(--entry-gold-brushed);
   background-clip: text;
   color: transparent;
 }
 .padcon-login-image { height: 44px; }
+.entry-backdrop { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
+:root {
+  --entry-gold-top: #C3B59D;
+  --entry-gold-mid: #9D8965;
+  --entry-gold-deep: #66563E;
+  --entry-gold-brushed: linear-gradient(180deg, var(--entry-gold-top), var(--entry-gold-mid) 52%, var(--entry-gold-deep));
+}
 @media (min-width: 640px) {
   .padcon-login-eyebrow { font-size: 7.2px; }
   .padcon-login-name { font-size: 16px; }

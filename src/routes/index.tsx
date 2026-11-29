@@ -1,3 +1,4 @@
+import { managerEntryUrl } from "@/lib/entry-access";
 import paxmedWordmarkArt from "@/assets/paxmed_wordmark.png.asset.json";
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
@@ -130,7 +131,7 @@ function Nav() {
         <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-10 py-2 grid grid-cols-2 sm:flex items-center sm:justify-end gap-2 sm:gap-3">
           <AccessLinks />
           <a href="#contato" className="parxis-btn parxis-btn-primary parxis-btn-sm !hidden md:!inline-flex">
-            <span className="parxis-btn-inner whitespace-nowrap">{tr(c.cta, lang)}</span>
+            <span className="parxis-btn-inner whitespace-normal text-center">{tr(c.cta, lang)}</span>
           </a>
         </div>
       </div>
@@ -147,20 +148,20 @@ function AccessLinks({ large = false }: { large?: boolean }) {
     (large ? "" : "parxis-btn-sm !px-2 sm:!px-4 !tracking-[0.08em] sm:!tracking-[0.2em]");
   return (
     <>
-      <a href="https://paxmed.com.br/login" className={cls}>
-        <span className="parxis-btn-inner whitespace-nowrap">
+      <a href={managerEntryUrl("medico")} className={cls}>
+        <span className="parxis-btn-inner whitespace-normal text-center">
           {large ? (
             tr(c.doctor, lang)
           ) : (
             <>
-              <span className="sm:hidden">{lang === "pt" ? "Médico / Clínica" : "Physician / Clinic"}</span>
+              <span className="sm:hidden">{lang === "pt" ? "Sou médico / Clínica" : "I’m a physician / Clinic"}</span>
               <span className="hidden sm:inline">{tr(c.doctor, lang)}</span>
             </>
           )}
         </span>
       </a>
-      <a href="https://paxmed.com.br/area" className={cls}>
-        <span className="parxis-btn-inner whitespace-nowrap">{tr(c.patient, lang)}</span>
+      <a href={managerEntryUrl("colaborador")} className={cls}>
+        <span className="parxis-btn-inner whitespace-normal text-center">{tr(c.collaborator, lang)}</span>
       </a>
     </>
   );

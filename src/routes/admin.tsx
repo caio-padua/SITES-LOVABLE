@@ -1,3 +1,5 @@
+import { EntryBackdrop } from "@/components/EntryBackdrop";
+import { EntryPlatformFooter } from "@/components/EntryPlatformFooter";
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useMemo, useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
@@ -82,8 +84,10 @@ function SignIn() {
   }
 
   return (
-    <section className="parxis-hero-bg min-h-screen flex items-center justify-center px-6 py-20">
-      <div className="w-full max-w-md parxis-card rounded-lg p-10">
+    <section className="parxis-app parxis-login-page relative min-h-screen flex flex-col text-foreground">
+      <EntryBackdrop />
+      <div className="relative z-10 flex flex-1 items-center justify-center px-6 py-20">
+      <div className="w-full max-w-md parxis-login-card rounded-lg p-10">
         <PaxmedStaticLogo className="justify-center mb-6" />
         <p className="text-[10px] uppercase tracking-[0.42em] text-[color:var(--gold)] mb-4 text-center">
           PAXMED · Painel
@@ -123,6 +127,8 @@ function SignIn() {
           {mode === "in" ? "Primeiro acesso · criar conta" : "Já tenho conta · entrar"}
         </button>
       </div>
+      </div>
+      <EntryPlatformFooter />
     </section>
   );
 }
