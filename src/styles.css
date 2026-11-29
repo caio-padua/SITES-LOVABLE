@@ -4,6 +4,36 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* Discreet login platform signature: 80% of the original dimensions. */
+.padcon-login-footer { gap: 16px; }
+.padcon-login-copy { color: var(--paxmed-champagne-mid); letter-spacing: 0; }
+.padcon-login-eyebrow { font-size: 6.4px; line-height: 1; }
+.padcon-login-name { font-size: 14.4px; }
+.padcon-login-registered { font-size: 7.2px; }
+.padcon-login-platform { font-size: 12.8px; }
+.padcon-login-subtitle { font-size: 8px; line-height: 1; }
+.padcon-login-name, .padcon-login-platform {
+  background: var(--paxmed-champagne-brushed);
+  background-clip: text;
+  color: transparent;
+}
+.padcon-login-image { height: 62.4px; }
+@media (min-width: 640px) {
+  .padcon-login-eyebrow { font-size: 7.2px; }
+  .padcon-login-name { font-size: 16px; }
+  .padcon-login-registered { font-size: 8px; }
+  .padcon-login-platform { font-size: 14.4px; }
+  .padcon-login-subtitle { font-size: 8.8px; }
+  .padcon-login-image { height: 73.6px; }
+}
+@media (min-width: 768px) {
+  .padcon-login-footer { gap: 25.6px; }
+  .padcon-login-name { font-size: 19.2px; }
+  .padcon-login-platform { font-size: 17.6px; }
+  .padcon-login-subtitle { font-size: 9.6px; }
+  .padcon-login-image { height: 84.8px; }
+}
+
 /* ========== Atelier médico privado (ampolas + luxo clínico discreto) ========== */
 .parxis-bordo-fabric {
   position: relative;

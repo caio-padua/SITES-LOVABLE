@@ -31,7 +31,7 @@ import atelierMobileAsset from "@/assets/login-stamp-refined-mobile.png.asset.js
 import paxmedWordmarkAsset from "@/assets/paxmed_wordmark.png.asset.json";
 const atelierUrl = atelierAsset.url;
 const atelierMobileUrl = atelierMobileAsset.url;
-import padconLogoAsset from "@/assets/padcon-logo-cropped.png.asset.json";
+import padconLogoAsset from "@/assets/padcon-login-champagne.png.asset.json";
 import { PaxmedStaticLogo } from "@/components/PaxmedStaticLogo";
 
 // ------------------------------------------------------------------
@@ -789,28 +789,28 @@ function LoginPage() {
       </section>
 
       {/* Rodapé da tela de login — marca PADCON com símbolo renderizado + texto escrito */}
-      <section className="relative z-10 px-4 sm:px-6 md:px-10 py-10 sm:py-12 border-t border-[rgba(242,184,23,0.18)]">
-        <div className="mx-auto max-w-5xl flex items-center justify-center md:justify-start gap-5 md:gap-8">
+      <section className="relative z-10 px-4 sm:px-6 md:px-10 pt-8 pb-4 sm:pb-5 border-t border-border/20">
+        <div className="padcon-login-footer ml-auto flex w-fit items-stretch">
           {/* Texto escrito à esquerda do logo */}
-          <div className="flex flex-col items-center md:items-end text-center md:text-right leading-tight font-serif">
-            <div className="font-sans text-[8px] sm:text-[9px] uppercase tracking-[0.32em] text-muted-foreground/70 mb-2">
+          <div className="padcon-login-copy flex flex-col items-end justify-between text-right leading-tight font-serif">
+            <div className="padcon-login-eyebrow font-sans uppercase">
               {lang === "pt" ? "Desenvolvido sob a Plataforma" : "Developed on the Platform"}
             </div>
-            <div className="flex items-baseline justify-center md:justify-end gap-1.5">
-              <div className="font-serif font-semibold text-[18px] sm:text-[20px] md:text-[24px] tracking-[0.14em] bg-gradient-to-b from-[#F2E1B8] via-[#C9A96E] to-[#8C6E2E] bg-clip-text text-transparent drop-shadow-[0_1px_10px_rgba(201,169,110,0.35)] leading-none">
-                PADCON<span className="align-super text-[9px] sm:text-[10px] ml-0.5 text-[#C9A96E]">®</span>
+            <div className="flex items-baseline justify-end gap-1">
+              <div className="padcon-login-name font-serif font-semibold leading-none">
+                PADCON<span className="padcon-login-registered align-super ml-0.5">®</span>
               </div>
-              <div className="font-serif italic text-[16px] sm:text-[18px] md:text-[22px] tracking-[0.06em] bg-gradient-to-b from-[#F2E1B8] via-[#C9A96E] to-[#8C6E2E] bg-clip-text text-transparent leading-none">
+              <div className="padcon-login-platform font-serif italic leading-none">
                 Platform
               </div>
             </div>
-            <div className="font-serif text-[10px] sm:text-[11px] md:text-[12px] tracking-[0.08em] text-[#C9A96E]/75 whitespace-nowrap mt-1">
+            <div className="padcon-login-subtitle font-serif whitespace-nowrap">
               Advanced Systems Architecture
             </div>
           </div>
 
           {/* Logo PADCON renderizado */}
-          <div className="h-[78px] sm:h-[92px] md:h-[106px] flex items-center justify-center shrink-0">
+          <div className="padcon-login-image flex items-center justify-center shrink-0">
             <img
               src={padconLogoAsset.url}
               alt="PADCON"
