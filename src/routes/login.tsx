@@ -26,8 +26,8 @@ import {
   formatRemaining,
 } from "@/lib/login-lockout";
 import { getFlags } from "@/lib/feature-flags";
-import atelierAsset from "@/assets/login-crm-zero-desktop.png.asset.json";
-import atelierMobileAsset from "@/assets/login-crm-zero-mobile.png.asset.json";
+import atelierAsset from "@/assets/login-stamp-refined-desktop.png.asset.json";
+import atelierMobileAsset from "@/assets/login-stamp-refined-mobile.png.asset.json";
 import paxmedWordmarkAsset from "@/assets/paxmed_wordmark.png.asset.json";
 const atelierUrl = atelierAsset.url;
 const atelierMobileUrl = atelierMobileAsset.url;
