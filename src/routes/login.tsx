@@ -31,7 +31,7 @@ import atelierMobileAsset from "@/assets/login-stamp-refined-mobile.png.asset.js
 import paxmedWordmarkAsset from "@/assets/paxmed_wordmark.png.asset.json";
 const atelierUrl = atelierAsset.url;
 const atelierMobileUrl = atelierMobileAsset.url;
-import padconLogoAsset from "@/assets/padcon-login-champagne.png.asset.json";
+import padconLogoAsset from "@/assets/padcon-login-brushed.png.asset.json";
 import { PaxmedStaticLogo } from "@/components/PaxmedStaticLogo";
 
 // ------------------------------------------------------------------
@@ -790,13 +790,13 @@ function LoginPage() {
 
       {/* Rodapé da tela de login — marca PADCON com símbolo renderizado + texto escrito */}
       <section className="relative z-10 px-4 sm:px-6 md:px-10 pt-8 pb-4 sm:pb-5 border-t border-border/20">
-        <div className="padcon-login-footer ml-auto flex w-fit items-stretch">
+        <div className="padcon-login-footer mr-auto flex w-fit items-center">
           {/* Texto escrito à esquerda do logo */}
-          <div className="padcon-login-copy flex flex-col items-end justify-between text-right leading-tight font-serif">
+          <div className="padcon-login-copy flex flex-col items-center justify-center gap-1 text-center leading-tight font-serif">
             <div className="padcon-login-eyebrow font-sans uppercase">
               {lang === "pt" ? "Desenvolvido sob a Plataforma" : "Developed on the Platform"}
             </div>
-            <div className="flex items-baseline justify-end gap-1">
+            <div className="flex items-baseline justify-center gap-1">
               <div className="padcon-login-name font-serif font-semibold leading-none">
                 PADCON<span className="padcon-login-registered align-super ml-0.5">®</span>
               </div>
