@@ -3,6 +3,7 @@ import { useEffect, useMemo, useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
 import { toast } from "sonner";
 import type { Session } from "@supabase/supabase-js";
+import { PaxmedStaticLogo } from "@/components/PaxmedStaticLogo";
 
 export const Route = createFileRoute("/admin")({
   head: () => ({
@@ -83,6 +84,7 @@ function SignIn() {
   return (
     <section className="parxis-hero-bg min-h-screen flex items-center justify-center px-6 py-20">
       <div className="w-full max-w-md parxis-card rounded-lg p-10">
+        <PaxmedStaticLogo className="justify-center mb-6" />
         <p className="text-[10px] uppercase tracking-[0.42em] text-[color:var(--gold)] mb-4 text-center">
           PAXMED · Painel
         </p>

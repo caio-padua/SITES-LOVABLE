@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useLang, tr } from "@/contexts/LanguageContext";
 import { content } from "@/content/parxis";
+import { PaxmedStaticLogo } from "@/components/PaxmedStaticLogo";
 
 export const Route = createFileRoute("/demonstracao/")({
   head: () => ({
@@ -23,6 +24,7 @@ function DemonstracaoIndexPage() {
   return (
     <section className="relative z-10 px-4 sm:px-6 md:px-10 lg:px-16 pb-20 pt-4 sm:pt-8">
       <div className="parxis-login-card rounded-xl p-6 sm:p-10 md:p-12 relative w-full max-w-[720px] mx-auto">
+        <PaxmedStaticLogo symbol={false} className="justify-center mb-6" />
         <p className="text-[11px] uppercase tracking-[0.42em] text-[color:var(--gold)] text-center">
           {tr(c.eyebrow, lang)}
         </p>

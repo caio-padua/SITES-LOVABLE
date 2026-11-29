@@ -3,6 +3,7 @@ import { useServerFn } from "@tanstack/react-start";
 import { useState } from "react";
 import { toast } from "sonner";
 import { solicitarConvite, consultarConvite, conviteSchema } from "@/lib/convite.functions";
+import { PaxmedStaticLogo } from "@/components/PaxmedStaticLogo";
 
 export const Route = createFileRoute("/convite")({
   head: () => ({
@@ -92,7 +93,10 @@ function ConvitePage() {
   return (
     <main className="min-h-screen bg-black text-foreground px-4 sm:px-6 py-12">
       <div className="mx-auto max-w-[1040px]">
-        <Link to="/" className="text-[11px] uppercase tracking-[0.32em] text-[color:var(--gold)] hover:underline">← Voltar ao início</Link>
+        <header className="flex flex-wrap items-center justify-between gap-4">
+          <Link to="/" aria-label="PAXMED — início"><PaxmedStaticLogo /></Link>
+          <Link to="/" className="text-[11px] uppercase tracking-[0.32em] text-[color:var(--gold)] hover:underline">← Voltar ao início</Link>
+        </header>
         <p className="mt-8 text-[11px] uppercase tracking-[0.42em] text-[color:var(--gold)]">Programa de convites PAXMED</p>
         <h1 className="mt-3 font-serif text-[34px] md:text-[48px] leading-tight">Solicite seu convite</h1>
         <p className="mt-4 max-w-[680px] text-foreground/80 leading-relaxed">
@@ -112,6 +116,7 @@ function ConvitePage() {
 
         <div className="mt-6 grid gap-6 md:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
           <section className="parxis-login-card rounded-xl p-6 sm:p-8">
+            <PaxmedStaticLogo symbol={false} className="justify-center mb-6" />
             <h2 className="font-serif text-[24px]">Formulário</h2>
             {protocolo ? (
               <div className="mt-4 space-y-3" role="status">
@@ -144,6 +149,7 @@ function ConvitePage() {
           </section>
 
           <section className="parxis-login-card rounded-xl p-6 sm:p-8">
+            <PaxmedStaticLogo symbol={false} className="justify-center mb-6" />
             <h2 className="font-serif text-[24px]">Consultar status</h2>
             <form onSubmit={onConsultar} className="mt-4 space-y-4">
               <Field name="q-protocolo" label="Protocolo" value={q.protocolo} onChange={(v) => setQ((s) => ({ ...s, protocolo: v }))} required max={20} />

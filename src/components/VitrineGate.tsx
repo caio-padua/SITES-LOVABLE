@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { toast } from "sonner";
 import { useLang, tr } from "@/contexts/LanguageContext";
 import { content } from "@/content/parxis";
+import { PaxmedStaticLogo } from "@/components/PaxmedStaticLogo";
 import {
   formatCpf,
   formatCnpj,
@@ -141,6 +142,7 @@ export function VitrineGate({ tipo, children }: VitrineGateProps) {
 
   return (
     <div className="parxis-login-card rounded-xl p-5 sm:p-8 md:p-10 relative w-full max-w-[460px] mx-auto">
+      <PaxmedStaticLogo symbol={false} className="justify-center mb-6" />
       <p className="text-[11px] uppercase tracking-[0.42em] text-[color:var(--gold)] text-center">
         {tr(content.vitrine.gate.eyebrow, lang)}
       </p>

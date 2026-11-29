@@ -32,7 +32,7 @@ import paxmedWordmarkAsset from "@/assets/paxmed_wordmark.png.asset.json";
 const atelierUrl = atelierAsset.url;
 const atelierMobileUrl = atelierMobileAsset.url;
 import padconLogoAsset from "@/assets/padcon-logo-cropped.png.asset.json";
-import { PaxterMedalhao } from "@/components/PaxterMedalhao";
+import { PaxmedStaticLogo } from "@/components/PaxmedStaticLogo";
 
 // ------------------------------------------------------------------
 // Backend PAXMED (api-server) — autenticação de colaboradores.
@@ -603,8 +603,7 @@ function LoginPage() {
 
       <header className="relative z-20 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-4 sm:px-6 md:px-10 py-5 sm:py-6">
         <Link to="/" className="flex min-w-0 items-center gap-2 sm:gap-3 group">
-          <PaxterMedalhao size={44} />
-          <img src={paxmedWordmarkAsset.url} alt="PAXMED" width={1830} height={316} className="w-[136px] sm:w-[164px] h-auto object-contain shrink-0" draggable={false} />
+          <PaxmedStaticLogo />
         </Link>
         <div className="flex items-center gap-3">
           {storedSession && (
