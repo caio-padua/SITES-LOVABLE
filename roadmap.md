@@ -3,7 +3,7 @@
 - [x] Classificar telas operacionais, demonstrações e testes; propor reorganização sem excluir funcionalidades.
 - [x] Criar mapa visual simples e capturas das telas para leitura pelo Replit.
 - [x] Documentar contratos e prioridades de backend no Replit/Manager, sem implementar backend paralelo.
-- [ ] Montar e inspecionar ZIP limpo, atualizar documentação no Git e verificar prévia/build.
+- [x] Montar e inspecionar ZIP limpo, atualizar documentação no Git e verificar prévia/build.
 
 # Portal do paciente — pacote recebido em 01/12/2026
 - [x] Inspecionar os 13 documentos e registrar o inventário completo do login antes das mudanças.
