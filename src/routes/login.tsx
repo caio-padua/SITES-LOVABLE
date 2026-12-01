@@ -666,8 +666,8 @@ function LoginPage() {
 
             <div role="tablist" aria-label={lang === "pt" ? "Tipo de acesso" : "Access type"} className="grid grid-cols-2 gap-2 mb-6">
               {([
-                ["medico", lang === "pt" ? "Sou médico / Clínica" : "I'm a physician / Clinic"],
-                ["colaborador", lang === "pt" ? "Sou colaborador" : "I'm a collaborator"],
+                ["medico", lang === "pt" ? "Clínica / Colaborador" : "Clinic / Collaborator"],
+                ["cliente", lang === "pt" ? "Cliente" : "Client"],
               ] as const).map(([key, label]) => (
                 <Button
                   variant="ghost"
@@ -706,7 +706,7 @@ function LoginPage() {
                     required
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
-                    placeholder={perfil === "colaborador" ? "seu usuário ou e-mail" : "voce@clinica.com.br"}
+                    placeholder={perfil === "cliente" ? "seu e-mail ou CPF" : "voce@clinica.com.br"}
                   />
                 </div>
               </label>

@@ -1,7 +1,7 @@
-export type EntryProfile = "medico" | "colaborador";
+export type EntryProfile = "medico" | "cliente";
 export function parseEntryProfile(value: unknown): EntryProfile {
-  return value === "colaborador" ? "colaborador" : "medico";
+  return value === "cliente" || value === "paciente" ? "cliente" : "medico";
 }
 export function managerEntryUrl(profile: EntryProfile): string {
-  return profile === "colaborador" ? "https://paxmed.com.br/login?perfil=colaborador" : "https://paxmed.com.br/login";
+  return profile === "cliente" ? "https://paxmed.com.br/area" : "https://paxmed.com.br/login";
 }

@@ -154,13 +154,13 @@ function AccessLinks({ large = false }: { large?: boolean }) {
             tr(c.doctor, lang)
           ) : (
             <>
-              <span className="sm:hidden">{lang === "pt" ? "Sou médico / Clínica" : "I’m a physician / Clinic"}</span>
+              <span className="sm:hidden">{tr(c.doctor, lang)}</span>
               <span className="hidden sm:inline">{tr(c.doctor, lang)}</span>
             </>
           )}
         </span>
       </a>
-      <a href={managerEntryUrl("colaborador")} className={cls}>
+      <a href={managerEntryUrl("cliente")} className={cls}>
         <span className="parxis-btn-inner whitespace-normal text-center">{tr(c.collaborator, lang)}</span>
       </a>
     </>

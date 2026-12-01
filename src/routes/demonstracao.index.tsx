@@ -7,9 +7,9 @@ export const Route = createFileRoute("/demonstracao/")({
   head: () => ({
     meta: [
       { title: "PAXMED · Escolha sua Demonstração" },
-      { name: "description", content: "Escolha a demonstração PAXMED para médicos, clínicas e colaboradores." },
+      { name: "description", content: "Escolha a demonstração PAXMED para clínicas, colaboradores e clientes." },
       { property: "og:title", content: "PAXMED · Escolha sua Demonstração" },
-      { property: "og:description", content: "Escolha a demonstração PAXMED para médicos, clínicas e colaboradores." },
+      { property: "og:description", content: "Escolha a demonstração PAXMED para clínicas, colaboradores e clientes." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -44,15 +44,15 @@ function DemonstracaoIndexPage() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
           <Link
-            to="/demonstracao/colaborador"
+            to="/demonstracao/paciente"
             className="parxis-btn parxis-btn-ghost group flex-col items-start text-left h-auto py-8 px-7"
           >
             <span className="parxis-btn-inner flex-col items-start gap-3">
               <span className="font-serif text-[22px] not-italic tracking-normal normal-case">
-                {tr(c.collaboratorCard, lang)}
+                {tr(c.patientCard, lang)}
               </span>
               <span className="text-[12px] leading-relaxed text-muted-foreground font-light normal-case tracking-normal">
-                {tr(c.collaboratorLead, lang)}
+                {tr(c.patientLead, lang)}
               </span>
               <span aria-hidden className="mt-1 transition-transform group-hover:translate-x-1">
                 →
