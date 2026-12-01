@@ -8,7 +8,7 @@ import { useIsMobile } from "@/hooks/use-mobile";
 import parxisSymbolAsset from "@/assets/paxmed-symbol-hero-champagne.png.asset.json";
 import parxisWordmarkAsset from "@/assets/parxis-wordmark.png.asset.json";
 import padconLogoAsset from "@/assets/padcon-logo-cropped.png.asset.json";
-import paxmedSymbolFooterAsset from "@/assets/paxmed-symbol-champagne.png.asset.json";
+import paxmedSymbolFooterAsset from "@/assets/paxmed-symbol-complete.png.asset.json";
 import atelierWideAsset from "@/assets/parxis-atelier-wide-padcon.png.asset.json";
 import ampoulesWideAsset from "@/assets/parxis-ampoules-wide-padcon.png.asset.json";
 const ampoulesAtelierUrl = atelierWideAsset.url;
