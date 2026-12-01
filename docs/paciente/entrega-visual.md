@@ -31,7 +31,8 @@ A demonstração oferece os estados normal, erro, carregando, sucesso e bloquead
 - Não há autenticação, banco, envio de e-mail, armazenamento ou chamadas de rede nas telas do paciente.
 - Dados e nomes são fictícios; o aviso de demonstração deixa isso visível.
 - O texto jurídico continua “Texto jurídico será inserido aqui”, acompanhado de aviso de revisão; o rascunho jurídico não foi publicado como termo final.
-- A regra de senha usa provisoriamente 8 caracteres porque o pacote não informou o número. A primeira letra maiúscula, caractere especial e confirmação são verificados visualmente.
+- A regra de senha exige no mínimo 8 caracteres, confirmada pelo proprietário em 01/12/2026. A primeira letra maiúscula, caractere especial e confirmação são verificados visualmente.
+- Todo backend dos fluxos do paciente será implementado no Replit/Manager; esta entrega continua somente visual e não cria backend paralelo no Lovable.
 - As afirmações HIBP, TLS 1.3 e RLS foram preservadas no desenho, mas não foram certificadas no Manager. A nota do pacote informa que HIBP/RLS não foram encontrados pelo Dr. Replit e TLS depende da hospedagem.
 - A demonstração não prova segurança, conformidade, entrega de código ou funcionamento do Manager.
 
