@@ -1,0 +1,26 @@
+[
+  {
+    "pagina": "/demonstracao/clinica",
+    "metodo": "POST",
+    "url": "http://localhost:8080/__lovable/error-collector",
+    "status": 204
+  },
+  {
+    "pagina": "/demonstracao/colaborador",
+    "metodo": "POST",
+    "url": "http://localhost:8080/__lovable/error-collector",
+    "status": 204
+  },
+  {
+    "pagina": "/demonstracao/colaborador",
+    "metodo": "POST",
+    "url": "http://localhost:8080/__lovable/error-collector",
+    "status": 204
+  },
+  {
+    "pagina": "/demonstracao/paciente",
+    "metodo": "POST",
+    "url": "http://localhost:8080/__lovable/error-collector",
+    "status": 204
+  }
+]

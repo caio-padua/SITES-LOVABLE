@@ -1,0 +1,618 @@
+{
+  "projeto": "PAXMED",
+  "dataAuditoria": "2026-12-01",
+  "commitBase": "a3ea526",
+  "backendAlvo": "Replit/Manager",
+  "regra": "Atual descreve código; propostas não são endpoints confirmados.",
+  "rotas": [
+    {
+      "arquivo": "01-home",
+      "rota": "/",
+      "grupo": "Vitrine",
+      "http": 200,
+      "titulo": "PAXMED — Inteligência Clínica para Protocolos Injetáveis",
+      "url_final": "http://localhost:8080/",
+      "tituloCurto": "Vitrine e candidatura",
+      "classe": "Pública · REAL",
+      "tipo": "real",
+      "observacao": "Dois destinos de gravação; entradas externas oficiais.",
+      "captura": "capturas/01-home.webp"
+    },
+    {
+      "arquivo": "02-login",
+      "rota": "/login",
+      "grupo": "Acesso profissional",
+      "http": 200,
+      "titulo": "PAXMED · Acesso Clínico Reservado",
+      "url_final": "http://localhost:8080/login",
+      "tituloCurto": "Login profissional",
+      "classe": "Entrada · REAL",
+      "tipo": "real",
+      "observacao": "Autentica Railway; recuperação precisa ser unificada.",
+      "captura": "capturas/02-login.webp"
+    },
+    {
+      "arquivo": "03-convite",
+      "rota": "/convite",
+      "grupo": "Convite",
+      "http": 200,
+      "titulo": "PAXMED · Solicitar convite",
+      "url_final": "http://localhost:8080/convite",
+      "tituloCurto": "Convite e status",
+      "classe": "Entrada · REAL",
+      "tipo": "real",
+      "observacao": "Backend atual; migrar com reconciliação.",
+      "captura": "capturas/03-convite.webp"
+    },
+    {
+      "arquivo": "04-admin",
+      "rota": "/admin",
+      "grupo": "Interno",
+      "http": 200,
+      "titulo": "PAXMED · Painel de Leads",
+      "url_final": "http://localhost:8080/admin",
+      "tituloCurto": "Administração de leads",
+      "classe": "Interno · REAL",
+      "tipo": "interno",
+      "observacao": "Sem acesso autenticado nesta auditoria.",
+      "captura": "capturas/04-admin.webp"
+    },
+    {
+      "arquivo": "05-demonstracao",
+      "rota": "/demonstracao/",
+      "grupo": "Demonstração",
+      "http": 200,
+      "titulo": "PAXMED · Escolha sua Demonstração",
+      "url_final": "http://localhost:8080/demonstracao",
+      "tituloCurto": "Escolha da apresentação",
+      "classe": "Demonstração",
+      "tipo": "demo",
+      "observacao": "Cliente ou Clínica/Colaborador.",
+      "captura": "capturas/05-demonstracao.webp"
+    },
+    {
+      "arquivo": "06-demonstracao-clinica",
+      "rota": "/demonstracao/clinica",
+      "grupo": "Demonstração",
+      "http": 200,
+      "titulo": "PAXMED · Demonstração para Clínicas",
+      "url_final": "http://localhost:8080/demonstracao/clinica",
+      "tituloCurto": "Portão de clínica",
+      "classe": "Demonstração · REAL",
+      "tipo": "demo",
+      "observacao": "Lead + liberação local; erro de hidratação.",
+      "captura": "capturas/06-demonstracao-clinica.webp"
+    },
+    {
+      "arquivo": "07-demonstracao-colaborador",
+      "rota": "/demonstracao/colaborador",
+      "grupo": "Demonstração",
+      "http": 200,
+      "titulo": "PAXMED · Demonstração para Colaboradores",
+      "url_final": "http://localhost:8080/demonstracao/colaborador",
+      "tituloCurto": "Portão de colaborador",
+      "classe": "Demonstração · REAL",
+      "tipo": "demo",
+      "observacao": "Duplicado e sem link no seletor.",
+      "captura": "capturas/07-demonstracao-colaborador.webp"
+    },
+    {
+      "arquivo": "08-demonstracao-paciente",
+      "rota": "/demonstracao/paciente",
+      "grupo": "Demonstração",
+      "http": 200,
+      "titulo": "PAXMED · Demonstração para Pacientes",
+      "url_final": "http://localhost:8080/demonstracao/paciente",
+      "tituloCurto": "Apresentação para cliente",
+      "classe": "Demonstração · REAL",
+      "tipo": "demo",
+      "observacao": "Não é o portal do paciente.",
+      "captura": "capturas/08-demonstracao-paciente.webp"
+    },
+    {
+      "arquivo": "09-paciente",
+      "rota": "/paciente/",
+      "grupo": "Visual do paciente",
+      "http": 200,
+      "titulo": "PAXMED · Portal do Paciente",
+      "url_final": "http://localhost:8080/paciente",
+      "tituloCurto": "Entrada do paciente",
+      "classe": "Visual",
+      "tipo": "visual",
+      "observacao": "Duas etapas; sem rede ou sessão.",
+      "captura": "capturas/09-paciente.webp"
+    },
+    {
+      "arquivo": "10-paciente-cadastro",
+      "rota": "/paciente/cadastro",
+      "grupo": "Visual do paciente",
+      "http": 200,
+      "titulo": "PAXMED · Primeiro acesso do paciente",
+      "url_final": "http://localhost:8080/paciente/cadastro",
+      "tituloCurto": "Primeiro acesso",
+      "classe": "Visual",
+      "tipo": "visual",
+      "observacao": "Campos completos; sem persistência.",
+      "captura": "capturas/10-paciente-cadastro.webp"
+    },
+    {
+      "arquivo": "11-paciente-confirmar",
+      "rota": "/paciente/confirmar",
+      "grupo": "Visual do paciente",
+      "http": 200,
+      "titulo": "PAXMED · Confirme seu acesso",
+      "url_final": "http://localhost:8080/paciente/confirmar",
+      "tituloCurto": "Confirmação de código",
+      "classe": "Visual",
+      "tipo": "visual",
+      "observacao": "Seis dígitos; sem OTP real.",
+      "captura": "capturas/11-paciente-confirmar.webp"
+    },
+    {
+      "arquivo": "12-paciente-nova-senha",
+      "rota": "/paciente/nova-senha",
+      "grupo": "Visual do paciente",
+      "http": 200,
+      "titulo": "PAXMED · Crie sua senha",
+      "url_final": "http://localhost:8080/paciente/nova-senha",
+      "tituloCurto": "Nova senha",
+      "classe": "Visual",
+      "tipo": "visual",
+      "observacao": "Mínimo 8; não salva.",
+      "captura": "capturas/12-paciente-nova-senha.webp"
+    },
+    {
+      "arquivo": "13-paciente-recuperar",
+      "rota": "/paciente/recuperar",
+      "grupo": "Visual do paciente",
+      "http": 200,
+      "titulo": "PAXMED · Recuperar acesso do paciente",
+      "url_final": "http://localhost:8080/paciente/recuperar",
+      "tituloCurto": "Recuperação de acesso",
+      "classe": "Visual",
+      "tipo": "visual",
+      "observacao": "Sem envio de código.",
+      "captura": "capturas/13-paciente-recuperar.webp"
+    },
+    {
+      "arquivo": "14-paciente-anamnese",
+      "rota": "/paciente/anamnese",
+      "grupo": "Visual do paciente",
+      "http": 200,
+      "titulo": "PAXMED · Sua anamnese",
+      "url_final": "http://localhost:8080/paciente/anamnese",
+      "tituloCurto": "Capa da anamnese",
+      "classe": "Visual",
+      "tipo": "visual",
+      "observacao": "Sem perguntas ou rascunho real.",
+      "captura": "capturas/14-paciente-anamnese.webp"
+    },
+    {
+      "arquivo": "15-paciente-meu-acesso",
+      "rota": "/paciente/meu-acesso",
+      "grupo": "Visual do paciente",
+      "http": 200,
+      "titulo": "PAXMED · Meu acesso",
+      "url_final": "http://localhost:8080/paciente/meu-acesso",
+      "tituloCurto": "Preferência de acesso",
+      "classe": "Visual",
+      "tipo": "visual",
+      "observacao": "Termo e troca apenas fictícios.",
+      "captura": "capturas/15-paciente-meu-acesso.webp"
+    },
+    {
+      "arquivo": "16-paciente-demo",
+      "rota": "/paciente-demo",
+      "grupo": "Revisão interna",
+      "http": 200,
+      "titulo": "PAXMED · Demonstração do portal do paciente",
+      "url_final": "http://localhost:8080/paciente-demo",
+      "tituloCurto": "Laboratório visual",
+      "classe": "Interno · VISUAL",
+      "tipo": "interno",
+      "observacao": "Oito telas × cinco estados.",
+      "captura": "capturas/16-paciente-demo.webp"
+    },
+    {
+      "arquivo": "17-status",
+      "rota": "/status",
+      "grupo": "Diagnóstico",
+      "http": 200,
+      "titulo": "Status — PAXMED",
+      "url_final": "http://localhost:8080/status",
+      "tituloCurto": "Status dos serviços",
+      "classe": "Interno · REAL",
+      "tipo": "interno",
+      "observacao": "Health atual misto; proteger.",
+      "captura": "capturas/17-status.webp"
+    },
+    {
+      "arquivo": "18-releases",
+      "rota": "/releases",
+      "grupo": "Diagnóstico",
+      "http": 200,
+      "titulo": "Releases — PAXMED",
+      "url_final": "http://localhost:8080/releases",
+      "tituloCurto": "Histórico de versões",
+      "classe": "Interno",
+      "tipo": "interno",
+      "observacao": "Lê o changelog gerado pelo Git.",
+      "captura": "capturas/18-releases.webp"
+    },
+    {
+      "arquivo": "19-login-diag",
+      "rota": "/login/diag",
+      "grupo": "Diagnóstico",
+      "http": 200,
+      "titulo": "Diagnóstico de Login — PAXMED",
+      "url_final": "http://localhost:8080/login/diag",
+      "tituloCurto": "Diagnóstico do login",
+      "classe": "Interno · REAL",
+      "tipo": "interno",
+      "observacao": "Health CORS falhou na prévia local.",
+      "captura": "capturas/19-login-diag.webp"
+    }
+  ],
+  "entradasExternas": [
+    {
+      "rotulo": "Clínica / Colaborador",
+      "url": "https://paxmed.com.br/login"
+    },
+    {
+      "rotulo": "Cliente",
+      "url": "https://paxmed.com.br/area"
+    },
+    {
+      "rotulo": "PADCON Platform",
+      "url": "https://padcon.replit.app/"
+    }
+  ],
+  "formularios": {
+    "home_candidatura": [
+      {
+        "campo": "nome",
+        "tipo": "text",
+        "obrigatorio": true,
+        "validade": "2–120 caracteres",
+        "atual": "FormData → leads + /api/vitrine-contatos"
+      },
+      {
+        "campo": "email",
+        "tipo": "email",
+        "obrigatorio": true,
+        "validade": "formato de e-mail",
+        "atual": "FormData → leads + /api/vitrine-contatos"
+      },
+      {
+        "campo": "telefone",
+        "tipo": "tel",
+        "obrigatorio": false,
+        "validade": "vazio vira null",
+        "atual": "FormData → leads + /api/vitrine-contatos"
+      },
+      {
+        "campo": "clinica",
+        "tipo": "text",
+        "obrigatorio": true,
+        "validade": "mínimo 2",
+        "atual": "FormData → leads + /api/vitrine-contatos"
+      },
+      {
+        "campo": "especialidade",
+        "tipo": "select",
+        "obrigatorio": true,
+        "validade": "opção traduzida",
+        "atual": "FormData → leads + /api/vitrine-contatos"
+      },
+      {
+        "campo": "volume_protocolos",
+        "tipo": "select",
+        "obrigatorio": false,
+        "validade": "cinco faixas; vazio vira null",
+        "atual": "FormData → leads + /api/vitrine-contatos"
+      },
+      {
+        "campo": "necessidade",
+        "tipo": "textarea",
+        "obrigatorio": true,
+        "validade": "5–2000 caracteres",
+        "atual": "FormData → leads + /api/vitrine-contatos"
+      },
+      {
+        "campo": "consent",
+        "tipo": "checkbox",
+        "obrigatorio": true,
+        "validade": "marcado",
+        "atual": "somente estado React; não versionado no payload"
+      }
+    ],
+    "login_profissional": [
+      {
+        "campo": "email",
+        "tipo": "text",
+        "estadoReact": "email",
+        "saida": "username",
+        "validade": "não vazio no login; e-mail na recuperação"
+      },
+      {
+        "campo": "password",
+        "tipo": "password",
+        "estadoReact": "password",
+        "saida": "password",
+        "validade": "sem regra local no login"
+      },
+      {
+        "campo": "requestId",
+        "tipo": "header",
+        "saida": "X-Request-Id",
+        "validade": "UUID; servidor pode ecoar"
+      }
+    ],
+    "convite_solicitacao": [
+      {
+        "campo": "nome",
+        "regra": "trim, 3–120"
+      },
+      {
+        "campo": "email",
+        "regra": "e-mail, máx. 255, minúsculas"
+      },
+      {
+        "campo": "crm",
+        "regra": "3–8 dígitos"
+      },
+      {
+        "campo": "uf",
+        "regra": "2 letras, maiúsculas"
+      },
+      {
+        "campo": "especialidade",
+        "regra": "2–120"
+      },
+      {
+        "campo": "clinica",
+        "regra": "opcional, máx. 160"
+      },
+      {
+        "campo": "cidade",
+        "regra": "2–120"
+      },
+      {
+        "campo": "mensagem",
+        "regra": "opcional, máx. 1000"
+      },
+      {
+        "campo": "consent",
+        "regra": "obrigatório na UI; não gravado como versão/data"
+      }
+    ],
+    "convite_consulta": [
+      {
+        "campo": "protocolo",
+        "regra": "máx. 20; maiúsculas"
+      },
+      {
+        "campo": "email",
+        "regra": "e-mail; minúsculas"
+      }
+    ],
+    "portao_clinica": [
+      {
+        "campo": "nome",
+        "regra": "3–120"
+      },
+      {
+        "campo": "cpf",
+        "regra": "11 dígitos + DV"
+      },
+      {
+        "campo": "cnpj",
+        "regra": "14 dígitos + DV"
+      },
+      {
+        "campo": "telefone",
+        "regra": "10–11 dígitos"
+      },
+      {
+        "campo": "consent",
+        "regra": "obrigatório"
+      },
+      {
+        "campo": "utm",
+        "regra": "cinco UTMs opcionais"
+      },
+      {
+        "campo": "website",
+        "regra": "honeypot; não enviado"
+      }
+    ],
+    "portao_paciente": [
+      {
+        "campo": "nome",
+        "regra": "3–120"
+      },
+      {
+        "campo": "cpf",
+        "regra": "11 dígitos + DV"
+      },
+      {
+        "campo": "telefone",
+        "regra": "10–11 dígitos"
+      },
+      {
+        "campo": "consent",
+        "regra": "obrigatório"
+      },
+      {
+        "campo": "utm",
+        "regra": "cinco UTMs opcionais"
+      },
+      {
+        "campo": "website",
+        "regra": "honeypot; não enviado"
+      }
+    ],
+    "paciente_entrada": [
+      {
+        "campo": "identificador",
+        "estadoReact": "identificador",
+        "regra": "não vazio; sem rede"
+      },
+      {
+        "campo": "credencial",
+        "estadoReact": "credencial",
+        "regra": "senha ou nascimento; entrada real fixa senha; sem rede"
+      }
+    ],
+    "paciente_cadastro": [
+      {
+        "campo": "nome",
+        "estadoReact": "dados.nome",
+        "regra": "preenchido"
+      },
+      {
+        "campo": "cpf",
+        "estadoReact": "dados.cpf",
+        "regra": "máscara 11; sem DV"
+      },
+      {
+        "campo": "nascimento",
+        "estadoReact": "dados.nascimento",
+        "regra": "máscara dd/mm/aaaa"
+      },
+      {
+        "campo": "email",
+        "estadoReact": "dados.email",
+        "regra": "preenchido"
+      },
+      {
+        "campo": "telefone",
+        "estadoReact": "dados.telefone",
+        "regra": "máscara até 11"
+      },
+      {
+        "campo": "sexo",
+        "estadoReact": "dados.sexo",
+        "regra": "feminino|masculino"
+      },
+      {
+        "campo": "senha",
+        "estadoReact": "dados.senha",
+        "regra": "preenchida; submit não aplica regras"
+      },
+      {
+        "campo": "confirmarSenha",
+        "estadoReact": "dados.confirmarSenha",
+        "regra": "preenchida; submit não compara"
+      },
+      {
+        "campo": "metodoAcesso",
+        "regra": "senha|nascimento; termo ao escolher nascimento"
+      },
+      {
+        "campo": "canal",
+        "regra": "email|whatsapp|telegram"
+      },
+      {
+        "campo": "consentimento",
+        "regra": "obrigatório; sem rede"
+      }
+    ],
+    "paciente_confirmar": [
+      {
+        "campo": "codigo",
+        "regra": "6 dígitos; sucesso fictício"
+      },
+      {
+        "campo": "canal",
+        "regra": "email|whatsapp|telegram"
+      }
+    ],
+    "paciente_nova_senha": [
+      {
+        "campo": "senha",
+        "regra": "mínimo 8, inicial maiúscula, especial"
+      },
+      {
+        "campo": "confirmacao",
+        "regra": "igual à senha"
+      }
+    ],
+    "paciente_recuperar": [
+      {
+        "campo": "identificador",
+        "regra": "não vazio; sem rede"
+      },
+      {
+        "campo": "canal",
+        "regra": "email|whatsapp|telegram"
+      }
+    ],
+    "paciente_anamnese": [
+      {
+        "campo": "props",
+        "regra": "nome, minutos, progresso, rascunho; sem perguntas ou rede"
+      }
+    ],
+    "paciente_meu_acesso": [
+      {
+        "campo": "metodoAtual/selecionado",
+        "regra": "senha|nascimento"
+      },
+      {
+        "campo": "codigo",
+        "regra": "6 dígitos; fictício"
+      },
+      {
+        "campo": "aceitoEm",
+        "regra": "data local fictícia"
+      }
+    ],
+    "admin": [
+      {
+        "campo": "email",
+        "regra": "login/cadastro backend atual"
+      },
+      {
+        "campo": "password",
+        "regra": "mínimo HTML 8"
+      },
+      {
+        "campo": "q",
+        "regra": "filtro local de leads"
+      }
+    ]
+  },
+  "problemas": [
+    {
+      "prioridade": "P0",
+      "item": "dupla_gravacao_home",
+      "arquivo": "src/routes/index.tsx:905-929"
+    },
+    {
+      "prioridade": "P0",
+      "item": "recuperacao_profissional_dividida_e_rota_ausente",
+      "arquivo": "src/routes/login.tsx:400-409"
+    },
+    {
+      "prioridade": "P0",
+      "item": "hidratacao_portoes",
+      "arquivo": "src/components/VitrineGate.tsx:27-42"
+    },
+    {
+      "prioridade": "P0",
+      "item": "contador_reinicia_em_14_dias",
+      "arquivo": "src/routes/index.tsx:764-786"
+    },
+    {
+      "prioridade": "P0",
+      "item": "migracao_convite_ausente_no_git",
+      "arquivo": "supabase/migrations/"
+    },
+    {
+      "prioridade": "P1",
+      "item": "botoes_video_sem_acao",
+      "arquivo": "src/routes/index.tsx:682-693"
+    }
+  ]
+}

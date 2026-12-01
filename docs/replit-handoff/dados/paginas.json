@@ -1,0 +1,154 @@
+[
+  {
+    "arquivo": "01-home",
+    "rota": "/",
+    "grupo": "Vitrine",
+    "http": 200,
+    "titulo": "PAXMED — Inteligência Clínica para Protocolos Injetáveis",
+    "url_final": "http://localhost:8080/"
+  },
+  {
+    "arquivo": "02-login",
+    "rota": "/login",
+    "grupo": "Acesso profissional",
+    "http": 200,
+    "titulo": "PAXMED · Acesso Clínico Reservado",
+    "url_final": "http://localhost:8080/login"
+  },
+  {
+    "arquivo": "03-convite",
+    "rota": "/convite",
+    "grupo": "Convite",
+    "http": 200,
+    "titulo": "PAXMED · Solicitar convite",
+    "url_final": "http://localhost:8080/convite"
+  },
+  {
+    "arquivo": "04-admin",
+    "rota": "/admin",
+    "grupo": "Interno",
+    "http": 200,
+    "titulo": "PAXMED · Painel de Leads",
+    "url_final": "http://localhost:8080/admin"
+  },
+  {
+    "arquivo": "05-demonstracao",
+    "rota": "/demonstracao/",
+    "grupo": "Demonstração",
+    "http": 200,
+    "titulo": "PAXMED · Escolha sua Demonstração",
+    "url_final": "http://localhost:8080/demonstracao"
+  },
+  {
+    "arquivo": "06-demonstracao-clinica",
+    "rota": "/demonstracao/clinica",
+    "grupo": "Demonstração",
+    "http": 200,
+    "titulo": "PAXMED · Demonstração para Clínicas",
+    "url_final": "http://localhost:8080/demonstracao/clinica"
+  },
+  {
+    "arquivo": "07-demonstracao-colaborador",
+    "rota": "/demonstracao/colaborador",
+    "grupo": "Demonstração",
+    "http": 200,
+    "titulo": "PAXMED · Demonstração para Colaboradores",
+    "url_final": "http://localhost:8080/demonstracao/colaborador"
+  },
+  {
+    "arquivo": "08-demonstracao-paciente",
+    "rota": "/demonstracao/paciente",
+    "grupo": "Demonstração",
+    "http": 200,
+    "titulo": "PAXMED · Demonstração para Pacientes",
+    "url_final": "http://localhost:8080/demonstracao/paciente"
+  },
+  {
+    "arquivo": "09-paciente",
+    "rota": "/paciente/",
+    "grupo": "Visual do paciente",
+    "http": 200,
+    "titulo": "PAXMED · Portal do Paciente",
+    "url_final": "http://localhost:8080/paciente"
+  },
+  {
+    "arquivo": "10-paciente-cadastro",
+    "rota": "/paciente/cadastro",
+    "grupo": "Visual do paciente",
+    "http": 200,
+    "titulo": "PAXMED · Primeiro acesso do paciente",
+    "url_final": "http://localhost:8080/paciente/cadastro"
+  },
+  {
+    "arquivo": "11-paciente-confirmar",
+    "rota": "/paciente/confirmar",
+    "grupo": "Visual do paciente",
+    "http": 200,
+    "titulo": "PAXMED · Confirme seu acesso",
+    "url_final": "http://localhost:8080/paciente/confirmar"
+  },
+  {
+    "arquivo": "12-paciente-nova-senha",
+    "rota": "/paciente/nova-senha",
+    "grupo": "Visual do paciente",
+    "http": 200,
+    "titulo": "PAXMED · Crie sua senha",
+    "url_final": "http://localhost:8080/paciente/nova-senha"
+  },
+  {
+    "arquivo": "13-paciente-recuperar",
+    "rota": "/paciente/recuperar",
+    "grupo": "Visual do paciente",
+    "http": 200,
+    "titulo": "PAXMED · Recuperar acesso do paciente",
+    "url_final": "http://localhost:8080/paciente/recuperar"
+  },
+  {
+    "arquivo": "14-paciente-anamnese",
+    "rota": "/paciente/anamnese",
+    "grupo": "Visual do paciente",
+    "http": 200,
+    "titulo": "PAXMED · Sua anamnese",
+    "url_final": "http://localhost:8080/paciente/anamnese"
+  },
+  {
+    "arquivo": "15-paciente-meu-acesso",
+    "rota": "/paciente/meu-acesso",
+    "grupo": "Visual do paciente",
+    "http": 200,
+    "titulo": "PAXMED · Meu acesso",
+    "url_final": "http://localhost:8080/paciente/meu-acesso"
+  },
+  {
+    "arquivo": "16-paciente-demo",
+    "rota": "/paciente-demo",
+    "grupo": "Revisão interna",
+    "http": 200,
+    "titulo": "PAXMED · Demonstração do portal do paciente",
+    "url_final": "http://localhost:8080/paciente-demo"
+  },
+  {
+    "arquivo": "17-status",
+    "rota": "/status",
+    "grupo": "Diagnóstico",
+    "http": 200,
+    "titulo": "Status — PAXMED",
+    "url_final": "http://localhost:8080/status"
+  },
+  {
+    "arquivo": "18-releases",
+    "rota": "/releases",
+    "grupo": "Diagnóstico",
+    "http": 200,
+    "titulo": "Releases — PAXMED",
+    "url_final": "http://localhost:8080/releases"
+  },
+  {
+    "arquivo": "19-login-diag",
+    "rota": "/login/diag",
+    "grupo": "Diagnóstico",
+    "http": 200,
+    "titulo": "Diagnóstico de Login — PAXMED",
+    "url_final": "http://localhost:8080/login/diag"
+  }
+]

@@ -1,17 +1,1707 @@
 {
-  "generatedAt": "2026-07-27T04:03:34.283Z",
+  "generatedAt": "2026-12-01T17:31:11.778Z",
   "releases": [
     {
-      "commit": "7c647a2",
-      "date": "2026-07-27",
-      "title": "Changes",
+      "commit": "a3ea526",
+      "date": "2026-12-01",
+      "title": "Confirma senha mínima e backend do paciente no Replit",
       "messages": [
+        "Confirma senha mínima e backend do paciente no Replit"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "docs/paciente/entrega-visual.md"
+        }
+      ]
+    },
+    {
+      "commit": "3bbe995",
+      "date": "2026-12-01",
+      "title": "Cria portal visual bilíngue do paciente e demonstração completa",
+      "messages": [
+        "Cria portal visual bilíngue do paciente e demonstração completa"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "AGENTS.md"
+        },
+        {
+          "status": "A",
+          "path": "docs/paciente/entrega-visual.md"
+        },
+        {
+          "status": "M",
+          "path": "roadmap.md"
+        },
+        {
+          "status": "A",
+          "path": "src/components/paciente/AnamnesePaciente.tsx"
+        },
+        {
+          "status": "A",
+          "path": "src/components/paciente/CadastroPaciente.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/components/paciente/CampoSenha.tsx"
+        },
+        {
+          "status": "A",
+          "path": "src/components/paciente/ConfirmarPaciente.tsx"
+        },
+        {
+          "status": "A",
+          "path": "src/components/paciente/EntradaPaciente.tsx"
+        },
+        {
+          "status": "A",
+          "path": "src/components/paciente/MeuAcessoPaciente.tsx"
+        },
+        {
+          "status": "A",
+          "path": "src/components/paciente/NovaSenhaPaciente.tsx"
+        },
+        {
+          "status": "A",
+          "path": "src/components/paciente/README.md"
+        },
+        {
+          "status": "A",
+          "path": "src/components/paciente/RecuperarPaciente.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/components/paciente/TermoOpcaoNascimento.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/components/paciente/paciente.css"
+        },
+        {
+          "status": "M",
+          "path": "src/components/paciente/paciente.textos.ts"
+        },
+        {
+          "status": "M",
+          "path": "src/routeTree.gen.ts"
+        },
+        {
+          "status": "A",
+          "path": "src/routes/paciente-demo.tsx"
+        },
+        {
+          "status": "A",
+          "path": "src/routes/paciente.anamnese.tsx"
+        },
+        {
+          "status": "A",
+          "path": "src/routes/paciente.cadastro.tsx"
+        },
+        {
+          "status": "A",
+          "path": "src/routes/paciente.confirmar.tsx"
+        },
+        {
+          "status": "A",
+          "path": "src/routes/paciente.index.tsx"
+        },
+        {
+          "status": "A",
+          "path": "src/routes/paciente.meu-acesso.tsx"
+        },
+        {
+          "status": "A",
+          "path": "src/routes/paciente.nova-senha.tsx"
+        },
+        {
+          "status": "A",
+          "path": "src/routes/paciente.recuperar.tsx"
+        },
+        {
+          "status": "A",
+          "path": "src/routes/paciente.tsx"
+        },
+        {
+          "status": "A",
+          "path": "tests/paciente-portal.spec.py"
+        },
+        {
+          "status": "A",
+          "path": "tests/paciente-utils.test.ts"
+        },
+        {
+          "status": "M",
+          "path": "tests/vitrine-access-links.spec.py"
+        }
+      ]
+    },
+    {
+      "commit": "1c7b065",
+      "date": "2026-12-01",
+      "title": "Separa login profissional e preserva cartões de segurança",
+      "messages": [
+        "Separa login profissional e preserva cartões de segurança"
+      ],
+      "files": [
+        {
+          "status": "A",
+          "path": "docs/paciente/login-inventario-antes.md"
+        },
+        {
+          "status": "M",
+          "path": "roadmap.md"
+        },
+        {
+          "status": "A",
+          "path": "src/components/paciente/CampoSenha.tsx"
+        },
+        {
+          "status": "A",
+          "path": "src/components/paciente/CartoesSegurancaPaxmed.tsx"
+        },
+        {
+          "status": "A",
+          "path": "src/components/paciente/CodigoAcesso.tsx"
+        },
+        {
+          "status": "A",
+          "path": "src/components/paciente/LoginProfissional.tsx"
+        },
+        {
+          "status": "A",
+          "path": "src/components/paciente/PacienteBasicos.tsx"
+        },
+        {
+          "status": "A",
+          "path": "src/components/paciente/PacienteShell.tsx"
+        },
+        {
+          "status": "A",
+          "path": "src/components/paciente/SelecaoPaciente.tsx"
+        },
+        {
+          "status": "A",
+          "path": "src/components/paciente/TermoOpcaoNascimento.tsx"
+        },
+        {
+          "status": "A",
+          "path": "src/components/paciente/paciente.css"
+        },
+        {
+          "status": "A",
+          "path": "src/components/paciente/paciente.textos.ts"
+        },
+        {
+          "status": "A",
+          "path": "src/components/paciente/paciente.utils.ts"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/login.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/styles.css"
+        },
+        {
+          "status": "M",
+          "path": "tests/login-forgot-and-cleanup.spec.mjs"
+        }
+      ]
+    },
+    {
+      "commit": "de403ce",
+      "date": "2026-12-01",
+      "title": "Usa símbolo completo do R no logotipo vivo do cabeçalho",
+      "messages": [
+        "Usa símbolo completo do R no logotipo vivo do cabeçalho"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "src/components/paxter-fx/PaxterSymbolPremium.tsx"
+        }
+      ]
+    },
+    {
+      "commit": "d364ce6",
+      "date": "2026-12-01",
+      "title": "Usa o símbolo PAXMED completo no rodapé da página inicial",
+      "messages": [
+        "Usa o símbolo PAXMED completo no rodapé da página inicial"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "src/routes/index.tsx"
+        }
+      ]
+    },
+    {
+      "commit": "c1beec8",
+      "date": "2026-12-01",
+      "title": "Volta entradas para Clínica / Colaborador e Cliente",
+      "messages": [
+        "Volta entradas para Clínica / Colaborador e Cliente"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "src/content/parxis.ts"
+        },
+        {
+          "status": "M",
+          "path": "src/lib/entry-access.ts"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/demonstracao.index.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/index.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/login.tsx"
+        }
+      ]
+    },
+    {
+      "commit": "02f903e",
+      "date": "2026-12-01",
+      "title": "Work in progress",
+      "messages": [
+        "Work in progress"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "src/integrations/supabase/previewAuthStorage.ts"
+        }
+      ]
+    },
+    {
+      "commit": "75c6512",
+      "date": "2026-11-29",
+      "title": "Padroniza entradas PAXMED para médicos e colaboradores com ouro discreto",
+      "messages": [
+        "Padroniza entradas PAXMED para médicos e colaboradores com ouro discreto"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "AGENTS.md"
+        },
+        {
+          "status": "M",
+          "path": "roadmap.md"
+        },
+        {
+          "status": "A",
+          "path": "src/assets/padcon-login-muted.png.asset.json"
+        },
+        {
+          "status": "A",
+          "path": "src/components/EntryBackdrop.tsx"
+        },
+        {
+          "status": "A",
+          "path": "src/components/EntryPlatformFooter.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/components/VitrineGate.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/content/parxis.ts"
+        },
+        {
+          "status": "A",
+          "path": "src/lib/entry-access.ts"
+        },
+        {
+          "status": "M",
+          "path": "src/routeTree.gen.ts"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/admin.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/convite.tsx"
+        },
+        {
+          "status": "A",
+          "path": "src/routes/demonstracao.colaborador.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/demonstracao.index.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/demonstracao.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/index.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/login.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/styles.css"
+        },
+        {
+          "status": "A",
+          "path": "tests/entry-access.test.ts"
+        },
+        {
+          "status": "M",
+          "path": "tests/paxmed-integration-audit.spec.py"
+        },
+        {
+          "status": "M",
+          "path": "tests/vitrine-access-links.spec.py"
+        }
+      ]
+    },
+    {
+      "commit": "b62dfbd",
+      "date": "2026-11-29",
+      "title": "Refina ouro PADCON e compacta frases centralizadas à esquerda",
+      "messages": [
+        "Refina ouro PADCON e compacta frases centralizadas à esquerda"
+      ],
+      "files": [
+        {
+          "status": "A",
+          "path": "src/assets/padcon-login-brushed.png.asset.json"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/login.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/styles.css"
+        }
+      ]
+    },
+    {
+      "commit": "872a62b",
+      "date": "2026-11-29",
+      "title": "Harmoniza ouro e reduz rodapé PADCON do login em 20 por cento",
+      "messages": [
+        "Harmoniza ouro e reduz rodapé PADCON do login em 20 por cento"
+      ],
+      "files": [
+        {
+          "status": "A",
+          "path": "src/assets/padcon-login-champagne.png.asset.json"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/login.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/styles.css"
+        }
+      ]
+    },
+    {
+      "commit": "cddfe91",
+      "date": "2026-11-29",
+      "title": "Recupera símbolo completo com curva interna do R nas entradas",
+      "messages": [
+        "Recupera símbolo completo com curva interna do R nas entradas"
+      ],
+      "files": [
+        {
+          "status": "A",
+          "path": "src/assets/paxmed-symbol-complete.png.asset.json"
+        },
+        {
+          "status": "M",
+          "path": "src/components/PaxmedStaticLogo.tsx"
+        }
+      ]
+    },
+    {
+      "commit": "7ba250e",
+      "date": "2026-11-29",
+      "title": "Padroniza marcas renderizadas estáticas e carimbo nas telas de entrada",
+      "messages": [
+        "Padroniza marcas renderizadas estáticas e carimbo nas telas de entrada"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "AGENTS.md"
+        },
+        {
+          "status": "M",
+          "path": "roadmap.md"
+        },
+        {
+          "status": "A",
+          "path": "src/components/PaxmedStaticLogo.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/components/VitrineGate.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/admin.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/convite.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/demonstracao.index.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/demonstracao.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/login.tsx"
+        }
+      ]
+    },
+    {
+      "commit": "b309837",
+      "date": "2026-11-29",
+      "title": "Refaz inscrição do carimbo CRM com tipografia e perspectiva coerentes",
+      "messages": [
+        "Refaz inscrição do carimbo CRM com tipografia e perspectiva coerentes"
+      ],
+      "files": [
+        {
+          "status": "A",
+          "path": "src/assets/login-stamp-refined-desktop.png.asset.json"
+        },
+        {
+          "status": "A",
+          "path": "src/assets/login-stamp-refined-mobile.png.asset.json"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/login.tsx"
+        }
+      ]
+    },
+    {
+      "commit": "bd2e422",
+      "date": "2026-11-29",
+      "title": "Ajusta CRM do carimbo e marcas douradas na tela de entrada",
+      "messages": [
+        "Ajusta CRM do carimbo e marcas douradas na tela de entrada"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "roadmap.md"
+        },
+        {
+          "status": "A",
+          "path": "src/assets/login-crm-zero-desktop.png.asset.json"
+        },
+        {
+          "status": "A",
+          "path": "src/assets/login-crm-zero-mobile.png.asset.json"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/login.tsx"
+        }
+      ]
+    },
+    {
+      "commit": "a31a42a",
+      "date": "2026-11-27",
+      "title": "Revisa integrações PAXMED, corrige acessos ao Manager e diagnóstico de status",
+      "messages": [
+        "Revisa integrações PAXMED, corrige acessos ao Manager e diagnóstico de status"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "AGENTS.md"
+        },
+        {
+          "status": "A",
+          "path": "docs/audits/2026-11-27-paxmed-controls.csv"
+        },
+        {
+          "status": "A",
+          "path": "docs/audits/2026-11-27-paxmed-manager.md"
+        },
+        {
+          "status": "A",
+          "path": "roadmap.md"
+        },
+        {
+          "status": "A",
+          "path": "src/lib/service-health.ts"
+        },
+        {
+          "status": "M",
+          "path": "src/routeTree.gen.ts"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/api/public/health.ts"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/index.tsx"
+        },
+        {
+          "status": "R099",
+          "path": "src/routes/login.diag.tsx src/routes/login_.diag.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/status.tsx"
+        },
+        {
+          "status": "A",
+          "path": "tests/paxmed-integration-audit.spec.py"
+        },
+        {
+          "status": "A",
+          "path": "tests/service-health.test.ts"
+        },
+        {
+          "status": "M",
+          "path": "tests/vitrine-access-links.spec.py"
+        }
+      ]
+    },
+    {
+      "commit": "72dfc09",
+      "date": "2026-11-27",
+      "title": "Troca marca PADAXOR por PAXMED no rodapé, e-mails e acessos para /login e /area",
+      "messages": [
+        "Troca marca PADAXOR por PAXMED no rodapé, e-mails e acessos para /login e /area"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "docs/api-contract/openapi.yaml"
+        },
+        {
+          "status": "M",
+          "path": "docs/incidents/2026-07-caio-login-401.md"
+        },
+        {
+          "status": "D",
+          "path": "src/assets/padaxor-logo.png.asset.json"
+        },
+        {
+          "status": "M",
+          "path": "src/components/ApiHealthBanner.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/components/VitrineGate.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/content/parxis.ts"
+        },
+        {
+          "status": "M",
+          "path": "src/content/releases.generated.json"
+        },
+        {
+          "status": "M",
+          "path": "src/lib/auth-session.ts"
+        },
+        {
+          "status": "M",
+          "path": "src/lib/feature-flags.ts"
+        },
+        {
+          "status": "M",
+          "path": "src/lib/login-lockout.ts"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/index.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/login.tsx"
+        },
+        {
+          "status": "M",
+          "path": "tests/login-auth.spec.mjs"
+        },
+        {
+          "status": "M",
+          "path": "tests/login-forgot-and-cleanup.spec.mjs"
+        },
+        {
+          "status": "M",
+          "path": "tests/vitrine-access-links.spec.py"
+        }
+      ]
+    },
+    {
+      "commit": "bef65e1",
+      "date": "2026-11-27",
+      "title": "Add invite request page with criteria, benefits and status lookup",
+      "messages": [
+        "Add invite request page with criteria, benefits and status lookup"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "bun.lock"
+        },
+        {
+          "status": "A",
+          "path": "drizzle.config.ts"
+        },
+        {
+          "status": "A",
+          "path": "drizzle/migrations/0000_migration.sql"
+        },
+        {
+          "status": "A",
+          "path": "drizzle/migrations/meta/0000_snapshot.json"
+        },
+        {
+          "status": "A",
+          "path": "drizzle/migrations/meta/_journal.json"
+        },
+        {
+          "status": "A",
+          "path": "drizzle/schema.ts"
+        },
+        {
+          "status": "M",
+          "path": "package.json"
+        },
+        {
+          "status": "M",
+          "path": "src/integrations/supabase/types.ts"
+        },
+        {
+          "status": "A",
+          "path": "src/lib/convite.functions.ts"
+        },
+        {
+          "status": "M",
+          "path": "src/routeTree.gen.ts"
+        },
+        {
+          "status": "A",
+          "path": "src/routes/convite.tsx"
+        }
+      ]
+    },
+    {
+      "commit": "7dcdc56",
+      "date": "2026-11-27",
+      "title": "Save pending project changes",
+      "messages": [
+        "Save pending project changes"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "bun.lock"
+        }
+      ]
+    },
+    {
+      "commit": "ac5fc0a",
+      "date": "2026-11-27",
+      "title": "Work in progress",
+      "messages": [
+        "Work in progress"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "package.json"
+        }
+      ]
+    },
+    {
+      "commit": "b1f6f03",
+      "date": "2026-11-26",
+      "title": "Atualiza acessos da vitrine para paxmed.com.br",
+      "messages": [
+        "Atualiza acessos da vitrine para paxmed.com.br"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "src/routes/index.tsx"
+        },
+        {
+          "status": "A",
+          "path": "tests/vitrine-access-links.spec.py"
+        }
+      ]
+    },
+    {
+      "commit": "0493474",
+      "date": "2026-11-25",
+      "title": "Code edited in Lovable Code Editor",
+      "messages": [
+        "Code edited in Lovable Code Editor"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "src/routes/index.tsx"
+        }
+      ]
+    },
+    {
+      "commit": "7437662",
+      "date": "2026-11-25",
+      "title": "Revisou cena do Hero e arte",
+      "messages": [
+        "Revisou cena do Hero e arte"
+      ],
+      "files": [
+        {
+          "status": "A",
+          "path": "src/assets/paxmed-symbol-hero-champagne.png.asset.json"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/index.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/styles.css"
+        }
+      ]
+    },
+    {
+      "commit": "dc50c73",
+      "date": "2026-11-25",
+      "title": "Instala logotipo vivo oficial PAXMED no cabeçalho com luz sincronizada",
+      "messages": [
+        "Instala logotipo vivo oficial PAXMED no cabeçalho com luz sincronizada"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "AGENTS.md"
+        },
+        {
+          "status": "A",
+          "path": "src/assets/paxmed-symbol-champagne.png.asset.json"
+        },
+        {
+          "status": "A",
+          "path": "src/components/PaxmedLiveLogo.tsx"
+        },
+        {
+          "status": "A",
+          "path": "src/components/paxter-fx/PaxterRasterGlow.tsx"
+        },
+        {
+          "status": "A",
+          "path": "src/components/paxter-fx/PaxterSymbolGlass.css"
+        },
+        {
+          "status": "A",
+          "path": "src/components/paxter-fx/PaxterSymbolGlass.tsx"
+        },
+        {
+          "status": "A",
+          "path": "src/components/paxter-fx/PaxterSymbolPremium.tsx"
+        },
+        {
+          "status": "A",
+          "path": "src/components/paxter-fx/paxterSymbolPath.ts"
+        },
+        {
+          "status": "A",
+          "path": "src/components/paxter-fx/traceFlash.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/admin.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/demonstracao.index.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/index.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/login.diag.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/releases.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/status.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/styles.css"
+        },
+        {
+          "status": "A",
+          "path": "tests/paxmed-live-logo.spec.py"
+        }
+      ]
+    },
+    {
+      "commit": "85e510d",
+      "date": "2026-11-25",
+      "title": "Wordmark PAXMED sob o símbolo usa a arte original PAXMED_3 recortada",
+      "messages": [
+        "Wordmark PAXMED sob o símbolo usa a arte original PAXMED_3 recortada"
+      ],
+      "files": [
+        {
+          "status": "A",
+          "path": "src/assets/paxmed_wordmark.png.asset.json"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/index.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/styles.css"
+        }
+      ]
+    },
+    {
+      "commit": "5decfc3",
+      "date": "2026-11-25",
+      "title": "Restaura símbolo geométrico original e levitação; wordmark PAXMED em ouro escovado; medalhão original no cabeçalho",
+      "messages": [
+        "Restaura símbolo geométrico original e levitação; wordmark PAXMED em ouro escovado; medalhão original no cabeçalho"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "src/routes/__root.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/index.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/login.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/styles.css"
+        }
+      ]
+    },
+    {
+      "commit": "2d8e428",
+      "date": "2026-11-25",
+      "title": "Rebrand para PAXMED: cabeçalho, hero sem texto flutuante, copy e idioma padrão PT",
+      "messages": [
+        "Rebrand para PAXMED: cabeçalho, hero sem texto flutuante, copy e idioma padrão PT"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "src/components/ApiHealthBanner.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/components/PaxMedMonogram.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/content/parxis.ts"
+        },
+        {
+          "status": "M",
+          "path": "src/content/releases.ts"
+        },
+        {
+          "status": "M",
+          "path": "src/contexts/LanguageContext.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/lib/auth-session.ts"
+        },
+        {
+          "status": "M",
+          "path": "src/lib/feature-flags.ts"
+        },
+        {
+          "status": "M",
+          "path": "src/lib/vitrine-gate.ts"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/__root.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/admin.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/demonstracao.clinica.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/demonstracao.paciente.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/demonstracao.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/index.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/login.diag.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/login.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/releases.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/status.tsx"
+        }
+      ]
+    },
+    {
+      "commit": "8e8f10b",
+      "date": "2026-11-25",
+      "title": "Rebrand para PAX MED, acessos médico/paciente no cabeçalho e login com duas abas",
+      "messages": [
+        "Rebrand para PAX MED, acessos médico/paciente no cabeçalho e login com duas abas"
+      ],
+      "files": [
+        {
+          "status": "A",
+          "path": ".lovable/north-star/north-star.md"
+        }
+      ]
+    },
+    {
+      "commit": "e8784bc",
+      "date": "2026-11-25",
+      "title": "Rebrand para PAX MED, acessos médico/paciente no cabeçalho e login com duas abas",
+      "messages": [
+        "Rebrand para PAX MED, acessos médico/paciente no cabeçalho e login com duas abas"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "bun.lock"
+        },
+        {
+          "status": "M",
+          "path": "package.json"
+        },
+        {
+          "status": "M",
+          "path": "src/components/ApiHealthBanner.tsx"
+        },
+        {
+          "status": "A",
+          "path": "src/components/PaxMedMonogram.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/content/parxis.ts"
+        },
+        {
+          "status": "M",
+          "path": "src/content/releases.ts"
+        },
+        {
+          "status": "M",
+          "path": "src/lib/auth-session.ts"
+        },
+        {
+          "status": "M",
+          "path": "src/lib/vitrine-gate.ts"
+        },
+        {
+          "status": "M",
+          "path": "src/routeTree.gen.ts"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/__root.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/admin.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/demonstracao.clinica.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/demonstracao.paciente.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/demonstracao.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/index.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/login.diag.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/login.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/releases.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/status.tsx"
+        },
+        {
+          "status": "M",
+          "path": "tests/login-forgot-and-cleanup.spec.mjs"
+        }
+      ]
+    },
+    {
+      "commit": "25ee833",
+      "date": "2026-11-25",
+      "title": "Work in progress",
+      "messages": [
+        "Work in progress"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "package.json"
+        },
+        {
+          "status": "M",
+          "path": "src/integrations/supabase/client.ts"
+        },
+        {
+          "status": "A",
+          "path": "src/integrations/supabase/previewAuthStorage.ts"
+        },
+        {
+          "status": "M",
+          "path": "src/integrations/supabase/types.ts"
+        }
+      ]
+    },
+    {
+      "commit": "8df5841",
+      "date": "2026-07-29",
+      "title": "Implentou os 6 novos itens",
+      "messages": [
+        "Implentou os 6 novos itens",
+        "Changes",
+        "Changes",
+        "Changes",
+        "Changes",
+        "Changes",
+        "Changes",
         "Changes"
       ],
       "files": [
         {
           "status": "A",
+          "path": "docs/api-contract/openapi.yaml"
+        },
+        {
+          "status": "A",
+          "path": "src/lib/feature-flags.ts"
+        },
+        {
+          "status": "A",
+          "path": "src/lib/login-lockout.ts"
+        },
+        {
+          "status": "M",
+          "path": "src/routeTree.gen.ts"
+        },
+        {
+          "status": "A",
+          "path": "src/routes/login.diag.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/login.tsx"
+        },
+        {
+          "status": "A",
+          "path": "tests/canary-login.spec.mjs"
+        }
+      ]
+    },
+    {
+      "commit": "53d7791",
+      "date": "2026-07-29",
+      "title": "Adicionou logs estruturados",
+      "messages": [
+        "Adicionou logs estruturados",
+        "Changes",
+        "Changes"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "src/components/ApiHealthBanner.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/login.tsx"
+        }
+      ]
+    },
+    {
+      "commit": "4b05d1b",
+      "date": "2026-07-29",
+      "title": "Implementou 1, 4 e 8 da rodada",
+      "messages": [
+        "Implementou 1, 4 e 8 da rodada",
+        "Changes",
+        "Changes",
+        "Changes",
+        "Changes",
+        "Changes"
+      ],
+      "files": [
+        {
+          "status": "A",
+          "path": "docs/incidents/2026-07-caio-login-401.md"
+        },
+        {
+          "status": "A",
+          "path": "src/components/ApiHealthBanner.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/lib/auth-session.ts"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/login.tsx"
+        }
+      ]
+    },
+    {
+      "commit": "0d99ea0",
+      "date": "2026-07-29",
+      "title": "Criou testes de login/forgot",
+      "messages": [
+        "Criou testes de login/forgot",
+        "Changes",
+        "Changes"
+      ],
+      "files": [
+        {
+          "status": "A",
+          "path": "tests/login-forgot-and-cleanup.spec.mjs"
+        }
+      ]
+    },
+    {
+      "commit": "e0a2652",
+      "date": "2026-07-29",
+      "title": "Removeu código morto do auth",
+      "messages": [
+        "Removeu código morto do auth",
+        "Changes",
+        "Changes",
+        "Changes",
+        "Changes"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "src/routes/login.tsx"
+        }
+      ]
+    },
+    {
+      "commit": "36455f7",
+      "date": "2026-07-29",
+      "title": "Implementou copy 401 no login",
+      "messages": [
+        "Implementou copy 401 no login",
+        "Changes",
+        "Changes",
+        "Changes"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "src/routes/login.tsx"
+        }
+      ]
+    },
+    {
+      "commit": "37d3ab9",
+      "date": "2026-07-29",
+      "title": "Removeu toggle e botão Google",
+      "messages": [
+        "Removeu toggle e botão Google",
+        "Changes"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "src/routes/login.tsx"
+        }
+      ]
+    },
+    {
+      "commit": "7317446",
+      "date": "2026-07-29",
+      "title": "Corrigiu APP_URL e remoção",
+      "messages": [
+        "Corrigiu APP_URL e remoção",
+        "Changes"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "src/routes/login.tsx"
+        }
+      ]
+    },
+    {
+      "commit": "47b060b",
+      "date": "2026-07-29",
+      "title": "Descomentou APP_URL com placeholder",
+      "messages": [
+        "Descomentou APP_URL com placeholder",
+        "Changes"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "src/routes/login.tsx"
+        }
+      ]
+    },
+    {
+      "commit": "938bdf6",
+      "date": "2026-07-29",
+      "title": "Corrigiu 4 problemas de app",
+      "messages": [
+        "Corrigiu 4 problemas de app",
+        "Changes"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": ".env"
+        },
+        {
+          "status": "M",
+          "path": "src/content/parxis.ts"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/__root.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/admin.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/demonstracao.clinica.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/demonstracao.paciente.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/index.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/login.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/status.tsx"
+        }
+      ]
+    },
+    {
+      "commit": "919f20f",
+      "date": "2026-07-28",
+      "title": "Corrigiu instabilidade da vitrine",
+      "messages": [
+        "Corrigiu instabilidade da vitrine",
+        "Changes",
+        "Changes",
+        "Changes"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "src/styles.css"
+        }
+      ]
+    },
+    {
+      "commit": "5c5334e",
+      "date": "2026-07-27",
+      "title": "Adicionou teste reset vitrine",
+      "messages": [
+        "Adicionou teste reset vitrine",
+        "Changes",
+        "Changes",
+        "Changes",
+        "Changes",
+        "Changes",
+        "Changes",
+        "Changes",
+        "Changes",
+        "Changes"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "src/routeTree.gen.ts"
+        },
+        {
+          "status": "M",
+          "path": "tests/vitrine-gate-reset.spec.mjs"
+        }
+      ]
+    },
+    {
+      "commit": "c6bce9d",
+      "date": "2026-07-27",
+      "title": "Work in progress",
+      "messages": [
+        "Work in progress"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": ".env"
+        },
+        {
+          "status": "M",
+          "path": "src/routeTree.gen.ts"
+        },
+        {
+          "status": "A",
+          "path": "tests/vitrine-gate-reset.spec.mjs"
+        }
+      ]
+    },
+    {
+      "commit": "834ea63",
+      "date": "2026-07-27",
+      "title": "Adicionou teste rate limit 429",
+      "messages": [
+        "Adicionou teste rate limit 429",
+        "Changes"
+      ],
+      "files": [
+        {
+          "status": "A",
+          "path": "tests/vitrine-gate-rate-limit.spec.mjs"
+        }
+      ]
+    },
+    {
+      "commit": "046e60e",
+      "date": "2026-07-27",
+      "title": "Adicionou anti-spam simples",
+      "messages": [
+        "Adicionou anti-spam simples",
+        "Changes",
+        "Changes",
+        "Changes",
+        "Changes"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "src/components/VitrineGate.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/content/parxis.ts"
+        },
+        {
+          "status": "M",
+          "path": "tests/vitrine-gate.spec.mjs"
+        }
+      ]
+    },
+    {
+      "commit": "f72ea4d",
+      "date": "2026-07-27",
+      "title": "Melhorias vitrine-gate aplicadas",
+      "messages": [
+        "Melhorias vitrine-gate aplicadas",
+        "Changes",
+        "Changes",
+        "Changes",
+        "Changes",
+        "Changes",
+        "Changes",
+        "Changes"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "src/components/VitrineGate.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/content/parxis.ts"
+        },
+        {
+          "status": "M",
+          "path": "src/lib/vitrine-gate.ts"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/login.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/status.tsx"
+        },
+        {
+          "status": "A",
+          "path": "tests/vitrine-gate.spec.mjs"
+        }
+      ]
+    },
+    {
+      "commit": "cd1d8f7",
+      "date": "2026-07-27",
+      "title": "Criou vitrine demo com portão",
+      "messages": [
+        "Criou vitrine demo com portão"
+      ],
+      "files": []
+    },
+    {
+      "commit": "b501c09",
+      "date": "2026-07-27",
+      "title": "Work in progress",
+      "messages": [
+        "Work in progress"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": ".env"
+        },
+        {
+          "status": "A",
+          "path": "src/components/VitrineGate.tsx"
+        },
+        {
+          "status": "M",
+          "path": "src/content/parxis.ts"
+        },
+        {
+          "status": "A",
+          "path": "src/lib/vitrine-gate.ts"
+        },
+        {
+          "status": "M",
+          "path": "src/routeTree.gen.ts"
+        },
+        {
+          "status": "A",
+          "path": "src/routes/demonstracao.clinica.tsx"
+        },
+        {
+          "status": "A",
+          "path": "src/routes/demonstracao.index.tsx"
+        },
+        {
+          "status": "A",
+          "path": "src/routes/demonstracao.paciente.tsx"
+        },
+        {
+          "status": "A",
+          "path": "src/routes/demonstracao.tsx"
+        }
+      ]
+    },
+    {
+      "commit": "6031234",
+      "date": "2026-07-27",
+      "title": "Atualizou toast de sessão expirada",
+      "messages": [
+        "Atualizou toast de sessão expirada",
+        "Changes",
+        "Changes",
+        "Changes",
+        "Changes"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "src/routes/login.tsx"
+        }
+      ]
+    },
+    {
+      "commit": "e99b94a",
+      "date": "2026-07-27",
+      "title": "Adicionou testes de login",
+      "messages": [
+        "Adicionou testes de login",
+        "Changes",
+        "Changes",
+        "Changes",
+        "Changes",
+        "Changes",
+        "Changes",
+        "Changes"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "tests/login-auth.spec.mjs"
+        }
+      ]
+    },
+    {
+      "commit": "35d22b5",
+      "date": "2026-07-27",
+      "title": "Work in progress",
+      "messages": [
+        "Work in progress"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "package.json"
+        },
+        {
+          "status": "A",
+          "path": "tests/login-auth.spec.mjs"
+        }
+      ]
+    },
+    {
+      "commit": "a27bf1e",
+      "date": "2026-07-27",
+      "title": "Adicionou botão logout e expiry",
+      "messages": [
+        "Adicionou botão logout e expiry",
+        "Changes",
+        "Changes",
+        "Changes",
+        "Changes",
+        "Changes"
+      ],
+      "files": [
+        {
+          "status": "A",
+          "path": "src/lib/auth-session.ts"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/login.tsx"
+        }
+      ]
+    },
+    {
+      "commit": "fc3f2f8",
+      "date": "2026-07-27",
+      "title": "Trocou login para api-server",
+      "messages": [
+        "Trocou login para api-server",
+        "Changes",
+        "Changes",
+        "Changes",
+        "Changes"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "src/routes/login.tsx"
+        }
+      ]
+    },
+    {
+      "commit": "9f2f6a0",
+      "date": "2026-07-27",
+      "title": "Adicionou changelog automático",
+      "messages": [
+        "Adicionou changelog automático",
+        "Changes",
+        "Changes",
+        "Changes",
+        "Changes"
+      ],
+      "files": [
+        {
+          "status": "M",
+          "path": "package.json"
+        },
+        {
+          "status": "A",
           "path": "scripts/generate-changelog.mjs"
+        },
+        {
+          "status": "A",
+          "path": "src/content/releases.generated.json"
+        },
+        {
+          "status": "M",
+          "path": "src/routes/releases.tsx"
         }
       ]
     },
@@ -259,9 +1949,9 @@
     {
       "commit": "2438aed",
       "date": "2026-07-26",
-      "title": "Corrigiu bloco do PAXMED",
+      "title": "Corrigiu bloco do PADAXOR",
       "messages": [
-        "Corrigiu bloco do PAXMED",
+        "Corrigiu bloco do PADAXOR",
         "Changes"
       ],
       "files": [
@@ -314,7 +2004,7 @@
       "files": [
         {
           "status": "A",
-          "path": "src/assets/paxmed-logo.png.asset.json"
+          "path": "src/assets/padaxor-logo.png.asset.json"
         },
         {
           "status": "M",
@@ -478,872 +2168,6 @@
         {
           "status": "M",
           "path": "src/routes/index.tsx"
-        }
-      ]
-    },
-    {
-      "commit": "222e701",
-      "date": "2026-07-26",
-      "title": "Ajustou carimbo ao lado de ampolas",
-      "messages": [
-        "Ajustou carimbo ao lado de ampolas",
-        "Changes",
-        "Changes"
-      ],
-      "files": [
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v14-4k.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v14-fhd.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v14-mobile.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v14-qhd.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v14-tablet.webp.asset.json"
-        },
-        {
-          "status": "M",
-          "path": "src/routes/index.tsx"
-        },
-        {
-          "status": "M",
-          "path": "src/routes/login.tsx"
-        }
-      ]
-    },
-    {
-      "commit": "0b27682",
-      "date": "2026-07-26",
-      "title": "Adicionou modo claro igual ao login",
-      "messages": [
-        "Adicionou modo claro igual ao login",
-        "Changes",
-        "Changes"
-      ],
-      "files": [
-        {
-          "status": "M",
-          "path": "src/routes/index.tsx"
-        },
-        {
-          "status": "M",
-          "path": "src/styles.css"
-        }
-      ]
-    },
-    {
-      "commit": "442a9be",
-      "date": "2026-07-26",
-      "title": "Ajustou perspectiva do notebook",
-      "messages": [
-        "Ajustou perspectiva do notebook",
-        "Changes",
-        "Changes",
-        "Changes"
-      ],
-      "files": [
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v13-4k.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v13-fhd.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v13-mobile.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v13-qhd.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v13-tablet.webp.asset.json"
-        },
-        {
-          "status": "M",
-          "path": "src/routes/index.tsx"
-        },
-        {
-          "status": "M",
-          "path": "src/routes/login.tsx"
-        }
-      ]
-    },
-    {
-      "commit": "4eda25c",
-      "date": "2026-07-26",
-      "title": "Ajustou background mobile",
-      "messages": [
-        "Ajustou background mobile",
-        "Changes"
-      ],
-      "files": [
-        {
-          "status": "M",
-          "path": "src/styles.css"
-        }
-      ]
-    },
-    {
-      "commit": "5615435",
-      "date": "2026-07-26",
-      "title": "Corrigiu fundo do login",
-      "messages": [
-        "Corrigiu fundo do login",
-        "Changes"
-      ],
-      "files": [
-        {
-          "status": "M",
-          "path": "src/routes/login.tsx"
-        }
-      ]
-    },
-    {
-      "commit": "180d390",
-      "date": "2026-07-26",
-      "title": "Corrigiu distorção do padcon",
-      "messages": [
-        "Corrigiu distorção do padcon",
-        "Changes"
-      ],
-      "files": [
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v12-4k.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v12-fhd.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v12-mobile.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v12-qhd.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v12-tablet.webp.asset.json"
-        },
-        {
-          "status": "M",
-          "path": "src/routes/index.tsx"
-        },
-        {
-          "status": "M",
-          "path": "src/routes/login.tsx"
-        }
-      ]
-    },
-    {
-      "commit": "f515070",
-      "date": "2026-07-26",
-      "title": "Melhorou renderização v11",
-      "messages": [
-        "Melhorou renderização v11",
-        "Changes",
-        "Changes"
-      ],
-      "files": [
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v11-4k.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v11-fhd.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v11-mobile.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v11-qhd.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v11-tablet.webp.asset.json"
-        },
-        {
-          "status": "M",
-          "path": "src/routes/index.tsx"
-        },
-        {
-          "status": "M",
-          "path": "src/routes/login.tsx"
-        }
-      ]
-    },
-    {
-      "commit": "05cdd4a",
-      "date": "2026-07-26",
-      "title": "Reduziu carimbo e refatorou IA",
-      "messages": [
-        "Reduziu carimbo e refatorou IA",
-        "Changes",
-        "Changes",
-        "Changes"
-      ],
-      "files": [
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v10-4k.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v10-fhd.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v10-mobile.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v10-qhd.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v10-tablet.webp.asset.json"
-        },
-        {
-          "status": "M",
-          "path": "src/routes/index.tsx"
-        },
-        {
-          "status": "M",
-          "path": "src/routes/login.tsx"
-        }
-      ]
-    },
-    {
-      "commit": "fd450b1",
-      "date": "2026-07-26",
-      "title": "Ajustou carimbo e nitidez",
-      "messages": [
-        "Ajustou carimbo e nitidez",
-        "Changes",
-        "Changes",
-        "Changes"
-      ],
-      "files": [
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v9-4k.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v9-fhd.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v9-mobile.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v9-qhd.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v9-tablet.webp.asset.json"
-        },
-        {
-          "status": "M",
-          "path": "src/routes/index.tsx"
-        },
-        {
-          "status": "M",
-          "path": "src/routes/login.tsx"
-        }
-      ]
-    },
-    {
-      "commit": "2d0eb1a",
-      "date": "2026-07-26",
-      "title": "Corrigiu layout da cena v8",
-      "messages": [
-        "Corrigiu layout da cena v8",
-        "Changes",
-        "Changes",
-        "Changes"
-      ],
-      "files": [
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v8-4k.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v8-fhd.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v8-mobile.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v8-qhd.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v8-tablet.webp.asset.json"
-        },
-        {
-          "status": "M",
-          "path": "src/routes/index.tsx"
-        },
-        {
-          "status": "M",
-          "path": "src/routes/login.tsx"
-        }
-      ]
-    },
-    {
-      "commit": "7fe1ca9",
-      "date": "2026-07-26",
-      "title": "Ajustou carimbo discreto v7",
-      "messages": [
-        "Ajustou carimbo discreto v7",
-        "Changes",
-        "Changes",
-        "Changes",
-        "Changes",
-        "Changes"
-      ],
-      "files": [
-        {
-          "status": "D",
-          "path": "src/assets/parxis-padcon-v6-4k.webp.asset.json"
-        },
-        {
-          "status": "D",
-          "path": "src/assets/parxis-padcon-v6-fhd.webp.asset.json"
-        },
-        {
-          "status": "D",
-          "path": "src/assets/parxis-padcon-v6-mobile.webp.asset.json"
-        },
-        {
-          "status": "D",
-          "path": "src/assets/parxis-padcon-v6-qhd.webp.asset.json"
-        },
-        {
-          "status": "D",
-          "path": "src/assets/parxis-padcon-v6-tablet.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v7-4k.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v7-fhd.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v7-mobile.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v7-qhd.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v7-tablet.webp.asset.json"
-        },
-        {
-          "status": "M",
-          "path": "src/routes/index.tsx"
-        },
-        {
-          "status": "M",
-          "path": "src/routes/login.tsx"
-        }
-      ]
-    },
-    {
-      "commit": "f327f7e",
-      "date": "2026-07-26",
-      "title": "Substituiu almofariz por carimbo",
-      "messages": [
-        "Substituiu almofariz por carimbo",
-        "Changes",
-        "Changes",
-        "Changes"
-      ],
-      "files": [
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v6-4k.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v6-fhd.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v6-mobile.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v6-qhd.webp.asset.json"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v6-tablet.webp.asset.json"
-        },
-        {
-          "status": "M",
-          "path": "src/routes/index.tsx"
-        },
-        {
-          "status": "M",
-          "path": "src/routes/login.tsx"
-        }
-      ]
-    },
-    {
-      "commit": "2f85c13",
-      "date": "2026-07-26",
-      "title": "Adicionou carimbo de médico",
-      "messages": [
-        "Adicionou carimbo de médico",
-        "Changes",
-        "Changes",
-        "Changes",
-        "Changes",
-        "Changes",
-        "Changes"
-      ],
-      "files": [
-        {
-          "status": "D",
-          "path": "src/assets/parxis-padcon-v4.png"
-        },
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v5.png.asset.json"
-        },
-        {
-          "status": "M",
-          "path": "src/routes/index.tsx"
-        },
-        {
-          "status": "M",
-          "path": "src/routes/login.tsx"
-        }
-      ]
-    },
-    {
-      "commit": "de18109",
-      "date": "2026-07-26",
-      "title": "Adicionou tooltip acessível aos selos",
-      "messages": [
-        "Adicionou tooltip acessível aos selos",
-        "Changes",
-        "Changes",
-        "Changes",
-        "Changes",
-        "Changes"
-      ],
-      "files": [
-        {
-          "status": "M",
-          "path": "src/routes/login.tsx"
-        },
-        {
-          "status": "M",
-          "path": "src/styles.css"
-        }
-      ]
-    },
-    {
-      "commit": "9db91de",
-      "date": "2026-07-26",
-      "title": "Adicionou navegação por teclado",
-      "messages": [
-        "Adicionou navegação por teclado",
-        "Changes",
-        "Changes",
-        "Changes",
-        "Changes"
-      ],
-      "files": [
-        {
-          "status": "M",
-          "path": "src/routes/login.tsx"
-        },
-        {
-          "status": "M",
-          "path": "src/styles.css"
-        }
-      ]
-    },
-    {
-      "commit": "5e766e0",
-      "date": "2026-07-26",
-      "title": "Ajustou certificações e fundo",
-      "messages": [
-        "Ajustou certificações e fundo",
-        "Changes",
-        "Changes",
-        "Changes",
-        "Changes",
-        "Changes"
-      ],
-      "files": [
-        {
-          "status": "A",
-          "path": "src/assets/parxis-padcon-v4.png"
-        },
-        {
-          "status": "M",
-          "path": "src/routes/index.tsx"
-        },
-        {
-          "status": "M",
-          "path": "src/routes/login.tsx"
-        },
-        {
-          "status": "M",
-          "path": "src/styles.css"
-        }
-      ]
-    },
-    {
-      "commit": "7555571",
-      "date": "2026-07-26",
-      "title": "Adicionou selos e detalhes",
-      "messages": [
-        "Adicionou selos e detalhes",
-        "Changes",
-        "Changes",
-        "Changes",
-        "Changes",
-        "Changes"
-      ],
-      "files": [
-        {
-          "status": "M",
-          "path": "src/components/LangSwitcher.tsx"
-        },
-        {
-          "status": "M",
-          "path": "src/routes/login.tsx"
-        },
-        {
-          "status": "M",
-          "path": "src/styles.css"
-        }
-      ]
-    },
-    {
-      "commit": "d1c47ba",
-      "date": "2026-07-26",
-      "title": "Ajustou bevel do painel mobile",
-      "messages": [
-        "Ajustou bevel do painel mobile",
-        "Changes",
-        "Changes",
-        "Changes",
-        "Changes"
-      ],
-      "files": [
-        {
-          "status": "M",
-          "path": "src/routes/login.tsx"
-        },
-        {
-          "status": "M",
-          "path": "src/styles.css"
-        }
-      ]
-    },
-    {
-      "commit": "10575c7",
-      "date": "2026-07-26",
-      "title": "Bevel 3D no painel de login",
-      "messages": [
-        "Bevel 3D no painel de login",
-        "Changes",
-        "Changes"
-      ],
-      "files": [
-        {
-          "status": "M",
-          "path": "src/styles.css"
-        }
-      ]
-    },
-    {
-      "commit": "5a41562",
-      "date": "2026-07-26",
-      "title": "Refinou login com 3D leve e claridade",
-      "messages": [
-        "Refinou login com 3D leve e claridade",
-        "Changes",
-        "Changes",
-        "Changes",
-        "Changes",
-        "Changes",
-        "Changes",
-        "Changes",
-        "Changes",
-        "Changes",
-        "Changes",
-        "Changes",
-        "Changes",
-        "Changes",
-        "Changes",
-        "Changes"
-      ],
-      "files": [
-        {
-          "status": "M",
-          "path": "src/routes/login.tsx"
-        },
-        {
-          "status": "M",
-          "path": "src/styles.css"
-        }
-      ]
-    },
-    {
-      "commit": "485fe65",
-      "date": "2026-07-26",
-      "title": "Ajustou bevel e sombras da placa",
-      "messages": [
-        "Ajustou bevel e sombras da placa",
-        "Changes"
-      ],
-      "files": [
-        {
-          "status": "M",
-          "path": "src/styles.css"
-        }
-      ]
-    },
-    {
-      "commit": "07a011b",
-      "date": "2026-07-26",
-      "title": "Adicionou medalhão e bevel",
-      "messages": [
-        "Adicionou medalhão e bevel",
-        "Changes",
-        "Changes"
-      ],
-      "files": [
-        {
-          "status": "M",
-          "path": "src/routes/login.tsx"
-        },
-        {
-          "status": "M",
-          "path": "src/styles.css"
-        }
-      ]
-    },
-    {
-      "commit": "712311c",
-      "date": "2026-07-26",
-      "title": "Criou login Parxis com Google",
-      "messages": [
-        "Criou login Parxis com Google",
-        "Changes",
-        "Changes",
-        "Changes",
-        "Changes",
-        "Changes"
-      ],
-      "files": [
-        {
-          "status": "M",
-          "path": "bun.lock"
-        },
-        {
-          "status": "A",
-          "path": "package-lock.json"
-        },
-        {
-          "status": "M",
-          "path": "package.json"
-        },
-        {
-          "status": "A",
-          "path": "src/integrations/lovable/index.ts"
-        },
-        {
-          "status": "M",
-          "path": "src/routeTree.gen.ts"
-        },
-        {
-          "status": "A",
-          "path": "src/routes/login.tsx"
-        }
-      ]
-    },
-    {
-      "commit": "560a9c0",
-      "date": "2026-07-26",
-      "title": "Validou frames do glint",
-      "messages": [
-        "Validou frames do glint",
-        "Changes",
-        "Changes"
-      ],
-      "files": [
-        {
-          "status": "M",
-          "path": "tests/visual-regression-glint.mjs"
-        }
-      ]
-    },
-    {
-      "commit": "ce6aafa",
-      "date": "2026-07-25",
-      "title": "Adicionou checagem radial no GLINT",
-      "messages": [
-        "Adicionou checagem radial no GLINT",
-        "Changes",
-        "Changes"
-      ],
-      "files": [
-        {
-          "status": "M",
-          "path": "tests/visual-regression-glint.mjs"
-        }
-      ]
-    },
-    {
-      "commit": "0517b2f",
-      "date": "2026-07-25",
-      "title": "Corrigiu glint para efeito de caneta",
-      "messages": [
-        "Corrigiu glint para efeito de caneta",
-        "Changes",
-        "Changes"
-      ],
-      "files": [
-        {
-          "status": "M",
-          "path": "src/components/PaxterMedalhao.tsx"
-        },
-        {
-          "status": "M",
-          "path": "tests/visual-regression-glint.mjs"
-        }
-      ]
-    },
-    {
-      "commit": "07de932",
-      "date": "2026-07-25",
-      "title": "Corrigiu o teste de regressão",
-      "messages": [
-        "Corrigiu o teste de regressão",
-        "Changes",
-        "Changes"
-      ],
-      "files": [
-        {
-          "status": "M",
-          "path": "src/components/PaxterMedalhao.tsx"
-        },
-        {
-          "status": "M",
-          "path": "tests/visual-regression-glint.mjs"
-        }
-      ]
-    },
-    {
-      "commit": "55d895c",
-      "date": "2026-07-25",
-      "title": "Adicionou snapshot do glint",
-      "messages": [
-        "Adicionou snapshot do glint",
-        "Changes",
-        "Changes",
-        "Changes"
-      ],
-      "files": [
-        {
-          "status": "M",
-          "path": ".github/workflows/visual-regression.yml"
-        },
-        {
-          "status": "M",
-          "path": "tests/README.md"
-        },
-        {
-          "status": "A",
-          "path": "tests/visual-regression-glint.mjs"
-        }
-      ]
-    },
-    {
-      "commit": "2a12dbd",
-      "date": "2026-07-25",
-      "title": "Ajustou glint ao monograma",
-      "messages": [
-        "Ajustou glint ao monograma",
-        "Changes"
-      ],
-      "files": [
-        {
-          "status": "M",
-          "path": "src/components/PaxterMedalhao.tsx"
-        }
-      ]
-    },
-    {
-      "commit": "0ab3f7a",
-      "date": "2026-07-25",
-      "title": "Adicionou path da letra P",
-      "messages": [
-        "Adicionou path da letra P",
-        "Changes"
-      ],
-      "files": [
-        {
-          "status": "M",
-          "path": "src/components/PaxterMedalhao.tsx"
-        }
-      ]
-    },
-    {
-      "commit": "bb85251",
-      "date": "2026-07-25",
-      "title": "Corrigiu sweep width do medalhão",
-      "messages": [
-        "Corrigiu sweep width do medalhão"
-      ],
-      "files": [
-        {
-          "status": "M",
-          "path": "src/components/PaxterMedalhao.tsx"
-        },
-        {
-          "status": "D",
-          "path": "src/components/PaxterMedallion.tsx"
-        },
-        {
-          "status": "M",
-          "path": "src/styles.css"
         }
       ]
     }

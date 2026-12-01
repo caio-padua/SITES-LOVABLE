@@ -1,0 +1,249 @@
+﻿pagina,cenario,elemento,rotulo,destino,nome_campo,tipo,obrigatorio,desabilitado,texto
+/,inicial,A,Pular para o conteúdo,#top,,a,False,False,Pular para o conteúdo
+/,inicial,A,PAXMED — ir para o topo,#top,,a,False,False,UMA EMPRESA PADCOM
+/,inicial,A,MANIFESTO,#manifesto,,a,False,False,MANIFESTO
+/,inicial,A,RECURSOS,#recursos,,a,False,False,RECURSOS
+/,inicial,A,INTELIGÊNCIA,#tecnologia,,a,False,False,INTELIGÊNCIA
+/,inicial,A,O CÍRCULO,#clinicas,,a,False,False,O CÍRCULO
+/,inicial,A,ECOSSISTEMA,#ecossistema,,a,False,False,ECOSSISTEMA
+/,inicial,BUTTON,Idioma EN,,,button,False,False,EN
+/,inicial,BUTTON,Idioma PT,,,button,False,False,PT
+/,inicial,A,CLÍNICA / COLABORADOR,https://paxmed.com.br/login,,a,False,False,CLÍNICA / COLABORADOR
+/,inicial,A,CLIENTE,https://paxmed.com.br/area,,a,False,False,CLIENTE
+/,inicial,A,CONHECER PLANOS / SOLICITAR DEMONSTRAÇÃO,#contato,,a,False,False,CONHECER PLANOS / SOLICITAR DEMONSTRAÇÃO
+/,inicial,A,CONHECER PLANOS / SOLICITAR DEMONSTRAÇÃO →,#contato,,a,False,False,CONHECER PLANOS / SOLICITAR DEMONSTRAÇÃO →
+/,inicial,A,CLÍNICA / COLABORADOR,https://paxmed.com.br/login,,a,False,False,CLÍNICA / COLABORADOR
+/,inicial,A,CLIENTE,https://paxmed.com.br/area,,a,False,False,CLIENTE
+/,inicial,BUTTON,Reproduzir Depoimento 01,,,button,False,False,
+/,inicial,BUTTON,Reproduzir Depoimento 02,,,button,False,False,
+/,inicial,BUTTON,Reproduzir Depoimento 03,,,button,False,False,
+/,inicial,BUTTON,Ir para depoimento 1,,,button,False,False,
+/,inicial,BUTTON,Ir para depoimento 2,,,button,False,False,
+/,inicial,BUTTON,Ir para depoimento 3,,,button,False,False,
+/,inicial,A,CONHEÇA A PADCON PLATFORM® →,https://padcon.replit.app/,,a,False,False,CONHEÇA A PADCON PLATFORM® →
+/,inicial,A,SOLICITAR DEMONSTRAÇÃO →,#contato,,a,False,False,SOLICITAR DEMONSTRAÇÃO →
+/,inicial,INPUT,Dr(a). Nome Sobrenome,,nome,text,True,False,
+/,inicial,A,SOLICITAR DEMONSTRAÇÃO →,#contato,,a,False,False,SOLICITAR DEMONSTRAÇÃO →
+/,inicial,INPUT,Dr(a). Nome Sobrenome,,nome,text,True,False,
+/,inicial,INPUT,voce@clinica.com.br,,email,email,True,False,
+/,inicial,INPUT,(11) 90000-0000,,telefone,tel,False,False,
+/,inicial,INPUT,Maison Clínica Integrativa,,clinica,text,True,False,
+/,inicial,SELECT,Selecione… Medicina Integrativa Estética / Injetáveis Longevidade / Anti-Aging Ortomolecular Endocrinologia Nutrologia Ginecologia Integrativa Outra,,especialidade,select,True,False,Selecione… Medicina Integrativa Estética / Injetáveis Longevidade / Anti-Aging Ortomolecular Endocrinologia Nutrologia Ginecologia Integrativa Outra
+/,inicial,SELECT,Selecione (opcional)… 1 a 10 11 a 30 31 a 80 81 a 200 Mais de 200,,volume_protocolos,select,False,False,Selecione (opcional)… 1 a 10 11 a 30 31 a 80 81 a 200 Mais de 200
+/,inicial,TEXTAREA,"Conte-nos sobre sua clínica: protocolos realizados, volume mensal e o que deseja alcançar com o PAXMED.",,necessidade,textarea,True,False,
+/login,inicial,A,,/,,a,False,False,
+/login,inicial,A,← VOLTAR AO SITE,/,,a,False,False,← VOLTAR AO SITE
+/login,inicial,BUTTON,Idioma EN,,,button,False,False,EN
+/login,inicial,BUTTON,Idioma PT,,,button,False,False,PT
+/login,inicial,INPUT,E-MAIL OU CPF,,login-username,text,True,False,
+/login,inicial,BUTTON,SENHA ESQUECI MINHA SENHA VER,,,button,False,False,ESQUECI MINHA SENHA
+/login,inicial,INPUT,••••••••••••,,,password,True,False,
+/login,inicial,BUTTON,Mostrar senha,,,button,False,False,VER
+/login,inicial,BUTTON,ACESSAR PAXMED,,,submit,False,False,ACESSAR PAXMED
+/login,inicial,BUTTON,OAuth 2.1 — OAuth 2.1 · Sign in with Google,,,button,False,False,OAuth 2.1 OAuth 2.1 · Sign in with Google
+/login,inicial,BUTTON,HIBP — HIBP · verificação de vazamentos,,,button,False,False,HIBP HIBP · verificação de vazamentos
+/login,inicial,BUTTON,TLS 1.3 — TLS 1.3 · canal cifrado moderno,,,button,False,False,TLS 1.3 TLS 1.3 · canal cifrado moderno
+/login,inicial,BUTTON,LGPD · RLS — LGPD · isolamento por Row-Level Security,,,button,False,False,LGPD · RLS LGPD · isolamento por Row-Level Security
+/convite,inicial,A,PAXMED — início,/,,a,False,False,
+/convite,inicial,A,← VOLTAR AO INÍCIO,/,,a,False,False,← VOLTAR AO INÍCIO
+/convite,inicial,INPUT,NOME COMPLETO *,,nome,text,True,False,
+/convite,inicial,INPUT,E-MAIL *,,email,email,True,False,
+/convite,inicial,INPUT,CRM *,,crm,text,True,False,
+/convite,inicial,INPUT,UF *,,uf,text,True,False,
+/convite,inicial,INPUT,ESPECIALIDADE *,,especialidade,text,True,False,
+/convite,inicial,INPUT,CLÍNICA (OPCIONAL),,clinica,text,False,False,
+/convite,inicial,INPUT,CIDADE *,,cidade,text,True,False,
+/convite,inicial,TEXTAREA,MENSAGEM (OPCIONAL),,mensagem,textarea,False,False,
+/convite,inicial,INPUT,"Autorizo a PAXMED a usar estes dados apenas para analisar minha solicitação, conforme a LGPD.",,,checkbox,False,False,
+/convite,inicial,BUTTON,ENVIAR SOLICITAÇÃO,,,submit,False,False,ENVIAR SOLICITAÇÃO
+/convite,inicial,INPUT,PROTOCOLO *,,q-protocolo,text,True,False,
+/convite,inicial,INPUT,E-MAIL *,,q-email,email,True,False,
+/convite,inicial,BUTTON,CONSULTAR,,,submit,False,False,CONSULTAR
+/admin,inicial,INPUT,,,,email,True,False,
+/admin,inicial,INPUT,,,,password,True,False,
+/admin,inicial,BUTTON,ENTRAR,,,submit,False,False,ENTRAR
+/admin,inicial,BUTTON,PRIMEIRO ACESSO · CRIAR CONTA,,,button,False,False,PRIMEIRO ACESSO · CRIAR CONTA
+/demonstracao/,inicial,A,,/,,a,False,False,
+/demonstracao/,inicial,A,← VOLTAR AO SITE,/,,a,False,False,← VOLTAR AO SITE
+/demonstracao/,inicial,BUTTON,Idioma EN,,,button,False,False,EN
+/demonstracao/,inicial,BUTTON,Idioma PT,,,button,False,False,PT
+/demonstracao/,inicial,A,"Cliente Veja como sua jornada clínica fica mais simples, segura e elegante. →",/demonstracao/paciente,,a,False,False,"Cliente Veja como sua jornada clínica fica mais simples, segura e elegante. →"
+/demonstracao/,inicial,A,"Clínica / Colaborador Veja como o motor clínico opera prescrições, protocolos e documentos. →",/demonstracao/clinica,,a,False,False,"Clínica / Colaborador Veja como o motor clínico opera prescrições, protocolos e documentos. →"
+/demonstracao/clinica,inicial,A,,/,,a,False,False,
+/demonstracao/clinica,inicial,A,← VOLTAR AO SITE,/,,a,False,False,← VOLTAR AO SITE
+/demonstracao/clinica,inicial,BUTTON,Idioma EN,,,button,False,False,EN
+/demonstracao/clinica,inicial,BUTTON,Idioma PT,,,button,False,False,PT
+/demonstracao/clinica,inicial,INPUT,Website,,,text,False,False,
+/demonstracao/clinica,inicial,INPUT,NOME COMPLETO,,,text,True,False,
+/demonstracao/clinica,inicial,INPUT,CPF,,,text,True,False,
+/demonstracao/clinica,inicial,INPUT,CNPJ,,,text,True,False,
+/demonstracao/clinica,inicial,INPUT,TELEFONE / WHATSAPP,,,text,True,False,
+/demonstracao/clinica,inicial,INPUT,Concordo em ser contactado sobre a demonstração PAXMED e no tratamento dos meus dados conforme a LGPD.,,,checkbox,False,False,
+/demonstracao/clinica,inicial,BUTTON,ABRIR A PORTA,,,submit,False,False,ABRIR A PORTA
+/demonstracao/clinica,conteúdo liberado,A,,/,,a,False,False,
+/demonstracao/clinica,conteúdo liberado,A,← VOLTAR AO SITE,/,,a,False,False,← VOLTAR AO SITE
+/demonstracao/clinica,conteúdo liberado,BUTTON,Idioma EN,,,button,False,False,EN
+/demonstracao/clinica,conteúdo liberado,BUTTON,Idioma PT,,,button,False,False,PT
+/demonstracao/clinica,conteúdo liberado,A,SOLICITAR DEMONSTRAÇÃO →,/#contato,,a,False,False,SOLICITAR DEMONSTRAÇÃO →
+/demonstracao/clinica,conteúdo liberado,BUTTON,Limpar acesso neste dispositivo,,,button,False,False,Limpar acesso neste dispositivo
+/demonstracao/colaborador,inicial,A,,/,,a,False,False,
+/demonstracao/colaborador,inicial,A,← VOLTAR AO SITE,/,,a,False,False,← VOLTAR AO SITE
+/demonstracao/colaborador,inicial,BUTTON,Idioma EN,,,button,False,False,EN
+/demonstracao/colaborador,inicial,BUTTON,Idioma PT,,,button,False,False,PT
+/demonstracao/colaborador,inicial,BUTTON,Limpar acesso neste dispositivo,,,button,False,False,Limpar acesso neste dispositivo
+/demonstracao/colaborador,conteúdo liberado,A,,/,,a,False,False,
+/demonstracao/colaborador,conteúdo liberado,A,← VOLTAR AO SITE,/,,a,False,False,← VOLTAR AO SITE
+/demonstracao/colaborador,conteúdo liberado,BUTTON,Idioma EN,,,button,False,False,EN
+/demonstracao/colaborador,conteúdo liberado,BUTTON,Idioma PT,,,button,False,False,PT
+/demonstracao/colaborador,conteúdo liberado,BUTTON,Limpar acesso neste dispositivo,,,button,False,False,Limpar acesso neste dispositivo
+/demonstracao/paciente,inicial,A,,/,,a,False,False,
+/demonstracao/paciente,inicial,A,← VOLTAR AO SITE,/,,a,False,False,← VOLTAR AO SITE
+/demonstracao/paciente,inicial,BUTTON,Idioma EN,,,button,False,False,EN
+/demonstracao/paciente,inicial,BUTTON,Idioma PT,,,button,False,False,PT
+/demonstracao/paciente,inicial,INPUT,Website,,,text,False,False,
+/demonstracao/paciente,inicial,INPUT,NOME COMPLETO,,,text,True,False,
+/demonstracao/paciente,inicial,INPUT,CPF,,,text,True,False,
+/demonstracao/paciente,inicial,INPUT,TELEFONE / WHATSAPP,,,text,True,False,
+/demonstracao/paciente,inicial,INPUT,Concordo em ser contactado sobre a demonstração PAXMED e no tratamento dos meus dados conforme a LGPD.,,,checkbox,False,False,
+/demonstracao/paciente,inicial,BUTTON,ABRIR A PORTA,,,submit,False,False,ABRIR A PORTA
+/demonstracao/paciente,conteúdo liberado,A,,/,,a,False,False,
+/demonstracao/paciente,conteúdo liberado,A,← VOLTAR AO SITE,/,,a,False,False,← VOLTAR AO SITE
+/demonstracao/paciente,conteúdo liberado,BUTTON,Idioma EN,,,button,False,False,EN
+/demonstracao/paciente,conteúdo liberado,BUTTON,Idioma PT,,,button,False,False,PT
+/demonstracao/paciente,conteúdo liberado,A,AGENDAR UMA APRESENTAÇÃO PRIVADA →,/#contato,,a,False,False,AGENDAR UMA APRESENTAÇÃO PRIVADA →
+/demonstracao/paciente,conteúdo liberado,BUTTON,Limpar acesso neste dispositivo,,,button,False,False,Limpar acesso neste dispositivo
+/paciente/,inicial,A,PAXMED — início,/,,a,False,False,
+/paciente/,inicial,A,← VOLTAR À PÁGINA INICIAL,/,,a,False,False,← VOLTAR À PÁGINA INICIAL
+/paciente/,inicial,BUTTON,Idioma EN,,,button,False,False,EN
+/paciente/,inicial,BUTTON,Idioma PT,,,button,False,False,PT
+/paciente/,inicial,INPUT,CPF OU E-MAIL,,pax-pac-identificador,text,True,False,
+/paciente/,inicial,BUTTON,CONTINUAR,,,submit,False,False,CONTINUAR
+/paciente/,inicial,BUTTON,Primeiro acesso? Criar meu cadastro,,,button,False,False,Primeiro acesso? Criar meu cadastro
+/paciente/,inicial,BUTTON,Voltar à página inicial,,,button,False,False,Voltar à página inicial
+/paciente/,inicial,BUTTON,OAuth 2.1 — OAuth 2.1 · Sign in with Google,,,button,False,False,OAuth 2.1 OAuth 2.1 · Sign in with Google
+/paciente/,inicial,BUTTON,HIBP — HIBP · verificação de vazamentos,,,button,False,False,HIBP HIBP · verificação de vazamentos
+/paciente/,inicial,BUTTON,TLS 1.3 — TLS 1.3 · canal cifrado moderno,,,button,False,False,TLS 1.3 TLS 1.3 · canal cifrado moderno
+/paciente/,inicial,BUTTON,LGPD · RLS — LGPD · isolamento por Row-Level Security,,,button,False,False,LGPD · RLS LGPD · isolamento por Row-Level Security
+/paciente/,etapa 2 — senha,A,PAXMED — início,/,,a,False,False,
+/paciente/,etapa 2 — senha,A,← VOLTAR À PÁGINA INICIAL,/,,a,False,False,← VOLTAR À PÁGINA INICIAL
+/paciente/,etapa 2 — senha,BUTTON,Idioma EN,,,button,False,False,EN
+/paciente/,etapa 2 — senha,BUTTON,Idioma PT,,,button,False,False,PT
+/paciente/,etapa 2 — senha,BUTTON,Esqueci minha senha,,,button,False,False,Esqueci minha senha
+/paciente/,etapa 2 — senha,INPUT,Senha VER,,_r_0_,password,False,False,
+/paciente/,etapa 2 — senha,BUTTON,Mostrar senha,,,button,False,False,VER
+/paciente/,etapa 2 — senha,BUTTON,ENTRAR,,,submit,False,False,ENTRAR
+/paciente/,etapa 2 — senha,BUTTON,Primeiro acesso? Criar meu cadastro,,,button,False,False,Primeiro acesso? Criar meu cadastro
+/paciente/,etapa 2 — senha,BUTTON,Voltar à página inicial,,,button,False,False,Voltar à página inicial
+/paciente/,etapa 2 — senha,BUTTON,OAuth 2.1 — OAuth 2.1 · Sign in with Google,,,button,False,False,OAuth 2.1 OAuth 2.1 · Sign in with Google
+/paciente/,etapa 2 — senha,BUTTON,HIBP — HIBP · verificação de vazamentos,,,button,False,False,HIBP HIBP · verificação de vazamentos
+/paciente/,etapa 2 — senha,BUTTON,TLS 1.3 — TLS 1.3 · canal cifrado moderno,,,button,False,False,TLS 1.3 TLS 1.3 · canal cifrado moderno
+/paciente/,etapa 2 — senha,BUTTON,LGPD · RLS — LGPD · isolamento por Row-Level Security,,,button,False,False,LGPD · RLS LGPD · isolamento por Row-Level Security
+/paciente/cadastro,inicial,A,PAXMED — início,/,,a,False,False,
+/paciente/cadastro,inicial,A,← VOLTAR À PÁGINA INICIAL,/,,a,False,False,← VOLTAR À PÁGINA INICIAL
+/paciente/cadastro,inicial,BUTTON,Idioma EN,,,button,False,False,EN
+/paciente/cadastro,inicial,BUTTON,Idioma PT,,,button,False,False,PT
+/paciente/cadastro,inicial,INPUT,NOME COMPLETO,,pax-pac-nome,text,False,False,
+/paciente/cadastro,inicial,INPUT,CPF,,pax-pac-cpf,text,False,False,
+/paciente/cadastro,inicial,INPUT,DATA DE NASCIMENTO,,pax-pac-nascimento,text,False,False,
+/paciente/cadastro,inicial,INPUT,E-MAIL,,pax-pac-email,email,False,False,
+/paciente/cadastro,inicial,INPUT,TELEFONE COM DDD,,pax-pac-telefone,text,False,False,
+/paciente/cadastro,inicial,BUTTON,Feminino,,,button,False,False,Feminino
+/paciente/cadastro,inicial,BUTTON,Masculino,,,button,False,False,Masculino
+/paciente/cadastro,inicial,INPUT,SENHA VER,,_R_eahhaq_,password,False,False,
+/paciente/cadastro,inicial,BUTTON,Mostrar senha,,,button,False,False,VER
+/paciente/cadastro,inicial,INPUT,CONFIRMAR SENHA VER,,_R_gahhaq_,password,False,False,
+/paciente/cadastro,inicial,BUTTON,Mostrar senha,,,button,False,False,VER
+/paciente/cadastro,inicial,BUTTON,Senha MAIS SEGURO,,,button,False,False,Senha MAIS SEGURO
+/paciente/cadastro,inicial,BUTTON,"Data de nascimento MAIS PRÁTICO, MENOS SEGURO",,,button,False,False,"Data de nascimento MAIS PRÁTICO, MENOS SEGURO"
+/paciente/cadastro,inicial,BUTTON,E-mail,,,button,False,False,E-mail
+/paciente/cadastro,inicial,BUTTON,WhatsApp,,,button,False,False,WhatsApp
+/paciente/cadastro,inicial,BUTTON,Telegram,,,button,False,False,Telegram
+/paciente/cadastro,inicial,INPUT,Li e aceito o tratamento dos meus dados conforme a Lei Geral de Proteção de Dados,,,checkbox,False,False,
+/paciente/cadastro,inicial,BUTTON,ENVIAR CÓDIGO,,,submit,False,False,ENVIAR CÓDIGO
+/paciente/cadastro,inicial,BUTTON,Já tenho cadastro,,,button,False,False,Já tenho cadastro
+/paciente/confirmar,inicial,A,PAXMED — início,/,,a,False,False,
+/paciente/confirmar,inicial,A,← VOLTAR À PÁGINA INICIAL,/,,a,False,False,← VOLTAR À PÁGINA INICIAL
+/paciente/confirmar,inicial,BUTTON,Idioma EN,,,button,False,False,EN
+/paciente/confirmar,inicial,BUTTON,Idioma PT,,,button,False,False,PT
+/paciente/confirmar,inicial,INPUT,Dígito 1,,,text,False,False,
+/paciente/confirmar,inicial,INPUT,Dígito 2,,,text,False,False,
+/paciente/confirmar,inicial,INPUT,Dígito 3,,,text,False,False,
+/paciente/confirmar,inicial,INPUT,Dígito 4,,,text,False,False,
+/paciente/confirmar,inicial,INPUT,Dígito 5,,,text,False,False,
+/paciente/confirmar,inicial,INPUT,Dígito 6,,,text,False,False,
+/paciente/confirmar,inicial,BUTTON,CONFIRMAR,,,submit,False,False,CONFIRMAR
+/paciente/confirmar,inicial,BUTTON,Reenviar código em 60 segundos,,,button,False,True,Reenviar código em 60 segundos
+/paciente/confirmar,inicial,BUTTON,E-mail,,,button,False,False,E-mail
+/paciente/confirmar,inicial,BUTTON,WhatsApp,,,button,False,False,WhatsApp
+/paciente/confirmar,inicial,BUTTON,Telegram,,,button,False,False,Telegram
+/paciente/nova-senha,inicial,A,PAXMED — início,/,,a,False,False,
+/paciente/nova-senha,inicial,A,← VOLTAR À PÁGINA INICIAL,/,,a,False,False,← VOLTAR À PÁGINA INICIAL
+/paciente/nova-senha,inicial,BUTTON,Idioma EN,,,button,False,False,EN
+/paciente/nova-senha,inicial,BUTTON,Idioma PT,,,button,False,False,PT
+/paciente/nova-senha,inicial,INPUT,NOVA SENHA VER,,_R_bhhaq_,password,False,False,
+/paciente/nova-senha,inicial,BUTTON,Mostrar senha,,,button,False,False,VER
+/paciente/nova-senha,inicial,INPUT,CONFIRMAR NOVA SENHA VER,,_R_jhhaq_,password,False,False,
+/paciente/nova-senha,inicial,BUTTON,Mostrar senha,,,button,False,False,VER
+/paciente/nova-senha,inicial,BUTTON,SALVAR SENHA,,,submit,False,False,SALVAR SENHA
+/paciente/recuperar,inicial,A,PAXMED — início,/,,a,False,False,
+/paciente/recuperar,inicial,A,← VOLTAR À PÁGINA INICIAL,/,,a,False,False,← VOLTAR À PÁGINA INICIAL
+/paciente/recuperar,inicial,BUTTON,Idioma EN,,,button,False,False,EN
+/paciente/recuperar,inicial,BUTTON,Idioma PT,,,button,False,False,PT
+/paciente/recuperar,inicial,INPUT,CPF OU E-MAIL,,pax-pac-recuperar-identificador,text,False,False,
+/paciente/recuperar,inicial,BUTTON,E-mail,,,button,False,False,E-mail
+/paciente/recuperar,inicial,BUTTON,WhatsApp,,,button,False,False,WhatsApp
+/paciente/recuperar,inicial,BUTTON,Telegram,,,button,False,False,Telegram
+/paciente/recuperar,inicial,BUTTON,ENVIAR CÓDIGO,,,submit,False,False,ENVIAR CÓDIGO
+/paciente/recuperar,inicial,BUTTON,Voltar,,,button,False,False,Voltar
+/paciente/anamnese,inicial,A,PAXMED — início,/,,a,False,False,
+/paciente/anamnese,inicial,A,← VOLTAR À PÁGINA INICIAL,/,,a,False,False,← VOLTAR À PÁGINA INICIAL
+/paciente/anamnese,inicial,BUTTON,Idioma EN,,,button,False,False,EN
+/paciente/anamnese,inicial,BUTTON,Idioma PT,,,button,False,False,PT
+/paciente/anamnese,inicial,BUTTON,COMEÇAR ANAMNESE,,,button,False,False,COMEÇAR ANAMNESE
+/paciente/anamnese,inicial,BUTTON,Ir para minha área,,,button,False,False,Ir para minha área
+/paciente/meu-acesso,inicial,A,PAXMED — início,/,,a,False,False,
+/paciente/meu-acesso,inicial,A,← VOLTAR À PÁGINA INICIAL,/,,a,False,False,← VOLTAR À PÁGINA INICIAL
+/paciente/meu-acesso,inicial,BUTTON,Idioma EN,,,button,False,False,EN
+/paciente/meu-acesso,inicial,BUTTON,Idioma PT,,,button,False,False,PT
+/paciente/meu-acesso,inicial,BUTTON,Entrar com senha,,,button,False,False,Entrar com senha
+/paciente/meu-acesso,inicial,BUTTON,"Entrar com data de nascimento MAIS PRÁTICO, PORÉM MENOS SEGURO.",,,button,False,False,"Entrar com data de nascimento MAIS PRÁTICO, PORÉM MENOS SEGURO."
+/paciente/meu-acesso,inicial,BUTTON,Ler o termo completo,,,button,False,False,Ler o termo completo
+/paciente/meu-acesso,inicial,BUTTON,Voltar à minha área,,,button,False,False,Voltar à minha área
+/paciente-demo,inicial,A,PAXMED — início,/,,a,False,False,
+/paciente-demo,inicial,A,← VOLTAR À PÁGINA INICIAL,/,,a,False,False,← VOLTAR À PÁGINA INICIAL
+/paciente-demo,inicial,BUTTON,Idioma EN,,,button,False,False,EN
+/paciente-demo,inicial,BUTTON,Idioma PT,,,button,False,False,PT
+/paciente-demo,inicial,BUTTON,Entrada,,,button,False,False,Entrada
+/paciente-demo,inicial,BUTTON,Primeiro acesso,,,button,False,False,Primeiro acesso
+/paciente-demo,inicial,BUTTON,Confirmar código,,,button,False,False,Confirmar código
+/paciente-demo,inicial,BUTTON,Nova senha,,,button,False,False,Nova senha
+/paciente-demo,inicial,BUTTON,Recuperar acesso,,,button,False,False,Recuperar acesso
+/paciente-demo,inicial,BUTTON,Início da anamnese,,,button,False,False,Início da anamnese
+/paciente-demo,inicial,BUTTON,Meu acesso,,,button,False,False,Meu acesso
+/paciente-demo,inicial,BUTTON,Pop-up do termo,,,button,False,False,Pop-up do termo
+/paciente-demo,inicial,BUTTON,Normal,,,button,False,False,Normal
+/paciente-demo,inicial,BUTTON,Erro,,,button,False,False,Erro
+/paciente-demo,inicial,BUTTON,Carregando,,,button,False,False,Carregando
+/paciente-demo,inicial,BUTTON,Sucesso,,,button,False,False,Sucesso
+/paciente-demo,inicial,BUTTON,Bloqueado,,,button,False,False,Bloqueado
+/paciente-demo,inicial,BUTTON,1 · Continuar,,,button,False,False,1 · Continuar
+/paciente-demo,inicial,BUTTON,2 · Senha,,,button,False,False,2 · Senha
+/paciente-demo,inicial,BUTTON,2 · Data de nascimento,,,button,False,False,2 · Data de nascimento
+/paciente-demo,inicial,INPUT,CPF OU E-MAIL,,pax-pac-identificador,text,True,False,
+/paciente-demo,inicial,BUTTON,CONTINUAR,,,submit,False,False,CONTINUAR
+/paciente-demo,inicial,BUTTON,Primeiro acesso? Criar meu cadastro,,,button,False,False,Primeiro acesso? Criar meu cadastro
+/paciente-demo,inicial,BUTTON,Voltar à página inicial,,,button,False,False,Voltar à página inicial
+/paciente-demo,inicial,BUTTON,OAuth 2.1 — OAuth 2.1 · Sign in with Google,,,button,False,False,OAuth 2.1 OAuth 2.1 · Sign in with Google
+/paciente-demo,inicial,BUTTON,HIBP — HIBP · verificação de vazamentos,,,button,False,False,HIBP HIBP · verificação de vazamentos
+/paciente-demo,inicial,BUTTON,TLS 1.3 — TLS 1.3 · canal cifrado moderno,,,button,False,False,TLS 1.3 TLS 1.3 · canal cifrado moderno
+/paciente-demo,inicial,BUTTON,LGPD · RLS — LGPD · isolamento por Row-Level Security,,,button,False,False,LGPD · RLS LGPD · isolamento por Row-Level Security
+/status,inicial,INPUT,Auto-refresh,,,checkbox,False,False,
+/status,inicial,SELECT,10s 30s 1min 5min,,,select,False,False,10s 30s 1min 5min
+/status,inicial,BUTTON,Executar auto-teste,,,button,False,False,Executar auto-teste
+/status,inicial,A,Ir para o site,/,,a,False,False,Ir para o site
+/status,inicial,A,Acessar login,/login,,a,False,False,Acessar login
+/releases,inicial,A,Ir para o site,/,,a,False,False,Ir para o site
+/releases,inicial,A,Ver status,/status,,a,False,False,Ver status
+/login/diag,inicial,A,voltar ao login,/login,,a,False,False,voltar ao login
+/login/diag,inicial,INPUT,usuário para checar lockout (opcional),,,input,False,False,
+/login/diag,inicial,BUTTON,re-executar,,,button,False,False,re-executar
