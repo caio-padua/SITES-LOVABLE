@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
 import { X } from "lucide-react";
-import { termoNascimentoTextos, texto, type Idioma } from "./paciente.textos";
+import { pacienteComumTextos, termoNascimentoTextos, texto, type EstadoVisual, type Idioma } from "./paciente.textos";
+import { EstadoPaciente } from "./PacienteBasicos";
 
 export type TermoOpcaoNascimentoProps = {
   aberto: boolean;
@@ -9,6 +10,7 @@ export type TermoOpcaoNascimentoProps = {
   textos?: typeof termoNascimentoTextos;
   textoTermo?: string;
   somenteLeitura?: boolean;
+  estado?: EstadoVisual;
   onAceitar: () => void;
   onCancelar: () => void;
   onAbrirChange?: (aberto: boolean) => void;
@@ -20,11 +22,13 @@ export function TermoOpcaoNascimento({
   textos = termoNascimentoTextos,
   textoTermo,
   somenteLeitura = false,
+  estado = "normal",
   onAceitar,
   onCancelar,
   onAbrirChange,
 }: TermoOpcaoNascimentoProps) {
   const [aceito, setAceito] = useState(false);
+  const desabilitado = estado === "carregando" || estado === "bloqueado";
   useEffect(() => { if (!aberto) setAceito(false); }, [aberto]);
 
   return (
@@ -43,17 +47,18 @@ export function TermoOpcaoNascimento({
             </div>
           </Dialog.Description>
           <p className="pax-pac-modal-review">{texto(textos.review, idioma)}</p>
+          <EstadoPaciente estado={estado} idioma={idioma} erro={texto(pacienteComumTextos.error, idioma)} />
           {!somenteLeitura && (
             <>
               <label className="pax-pac-check">
-                <input type="checkbox" checked={aceito} onChange={(event) => setAceito(event.target.checked)} />
+                <input type="checkbox" checked={aceito} onChange={(event) => setAceito(event.target.checked)} disabled={desabilitado} />
                 <span>{texto(textos.consent, idioma)}</span>
               </label>
               <div className="pax-pac-modal-actions">
-                <button type="button" className="parxis-btn parxis-btn-primary pax-pac-primary" disabled={!aceito} onClick={() => { setAceito(false); onAceitar(); }}>
-                  <span>{texto(textos.accept, idioma)}</span>
+                <button type="button" className="parxis-btn parxis-btn-primary pax-pac-primary" disabled={!aceito || desabilitado} onClick={() => { setAceito(false); onAceitar(); }}>
+                  <span>{estado === "carregando" ? texto(pacienteComumTextos.loading, idioma) : texto(textos.accept, idioma)}</span>
                 </button>
-                <button type="button" className="pax-pac-link" onClick={onCancelar}>{texto(textos.cancel, idioma)}</button>
+                <button type="button" className="pax-pac-link" onClick={onCancelar} disabled={desabilitado}>{texto(textos.cancel, idioma)}</button>
               </div>
               <p className="pax-pac-modal-notice">{texto(textos.copyNotice, idioma)}</p>
             </>

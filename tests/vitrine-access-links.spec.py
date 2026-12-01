@@ -10,7 +10,7 @@ async def main():
         for width, height in [(1440, 900), (851, 622), (390, 844)]:
             page = await browser.new_page(viewport={"width": width, "height": height})
             await page.goto("http://localhost:8080", wait_until="networkidle")
-            for label, dest in [(r"Sou médico / Clínica", "https://paxmed.com.br/login"), (r"Sou colaborador", "https://paxmed.com.br/login?perfil=colaborador")]:
+            for label, dest in [(r"Clínica / Colaborador", "https://paxmed.com.br/login"), (r"Cliente", "https://paxmed.com.br/area")]:
                 links = page.get_by_role("link", name=re.compile(label.replace("/", r"\/"), re.I))
                 assert await links.count() == 2, f"Missing access position: {label}, {width}"
                 for link in await links.all():

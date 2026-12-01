@@ -14,6 +14,8 @@ import { Route as AdminRouteImport } from './routes/admin'
 import { Route as ConviteRouteImport } from './routes/convite'
 import { Route as DemonstracaoRouteImport } from './routes/demonstracao'
 import { Route as LoginRouteImport } from './routes/login'
+import { Route as PacienteRouteImport } from './routes/paciente'
+import { Route as PacienteDemoRouteImport } from './routes/paciente-demo'
 import { Route as ReleasesRouteImport } from './routes/releases'
 import { Route as StatusRouteImport } from './routes/status'
 import { Route as DemonstracaoIndexRouteImport } from './routes/demonstracao.index'
@@ -21,6 +23,13 @@ import { Route as DemonstracaoClinicaRouteImport } from './routes/demonstracao.c
 import { Route as DemonstracaoColaboradorRouteImport } from './routes/demonstracao.colaborador'
 import { Route as DemonstracaoPacienteRouteImport } from './routes/demonstracao.paciente'
 import { Route as LoginDiagRouteImport } from './routes/login_.diag'
+import { Route as PacienteIndexRouteImport } from './routes/paciente.index'
+import { Route as PacienteAnamneseRouteImport } from './routes/paciente.anamnese'
+import { Route as PacienteCadastroRouteImport } from './routes/paciente.cadastro'
+import { Route as PacienteConfirmarRouteImport } from './routes/paciente.confirmar'
+import { Route as PacienteMeuAcessoRouteImport } from './routes/paciente.meu-acesso'
+import { Route as PacienteNovaSenhaRouteImport } from './routes/paciente.nova-senha'
+import { Route as PacienteRecuperarRouteImport } from './routes/paciente.recuperar'
 import { Route as ApiPublicHealthRouteImport } from './routes/api/public/health'
 
 const IndexRoute = IndexRouteImport.update({
@@ -46,6 +55,16 @@ const DemonstracaoRoute = DemonstracaoRouteImport.update({
 const LoginRoute = LoginRouteImport.update({
   id: '/login',
   path: '/login',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PacienteRoute = PacienteRouteImport.update({
+  id: '/paciente',
+  path: '/paciente',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PacienteDemoRoute = PacienteDemoRouteImport.update({
+  id: '/paciente-demo',
+  path: '/paciente-demo',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ReleasesRoute = ReleasesRouteImport.update({
@@ -83,6 +102,41 @@ const LoginDiagRoute = LoginDiagRouteImport.update({
   path: '/login/diag',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PacienteIndexRoute = PacienteIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => PacienteRoute,
+} as any)
+const PacienteAnamneseRoute = PacienteAnamneseRouteImport.update({
+  id: '/anamnese',
+  path: '/anamnese',
+  getParentRoute: () => PacienteRoute,
+} as any)
+const PacienteCadastroRoute = PacienteCadastroRouteImport.update({
+  id: '/cadastro',
+  path: '/cadastro',
+  getParentRoute: () => PacienteRoute,
+} as any)
+const PacienteConfirmarRoute = PacienteConfirmarRouteImport.update({
+  id: '/confirmar',
+  path: '/confirmar',
+  getParentRoute: () => PacienteRoute,
+} as any)
+const PacienteMeuAcessoRoute = PacienteMeuAcessoRouteImport.update({
+  id: '/meu-acesso',
+  path: '/meu-acesso',
+  getParentRoute: () => PacienteRoute,
+} as any)
+const PacienteNovaSenhaRoute = PacienteNovaSenhaRouteImport.update({
+  id: '/nova-senha',
+  path: '/nova-senha',
+  getParentRoute: () => PacienteRoute,
+} as any)
+const PacienteRecuperarRoute = PacienteRecuperarRouteImport.update({
+  id: '/recuperar',
+  path: '/recuperar',
+  getParentRoute: () => PacienteRoute,
+} as any)
 const ApiPublicHealthRoute = ApiPublicHealthRouteImport.update({
   id: '/api/public/health',
   path: '/api/public/health',
@@ -95,13 +149,22 @@ export interface FileRoutesByFullPath {
   '/convite': typeof ConviteRoute
   '/demonstracao': typeof DemonstracaoRouteWithChildren
   '/login': typeof LoginRoute
+  '/paciente': typeof PacienteRouteWithChildren
+  '/paciente-demo': typeof PacienteDemoRoute
   '/releases': typeof ReleasesRoute
   '/status': typeof StatusRoute
   '/demonstracao/clinica': typeof DemonstracaoClinicaRoute
   '/demonstracao/colaborador': typeof DemonstracaoColaboradorRoute
   '/demonstracao/paciente': typeof DemonstracaoPacienteRoute
   '/login/diag': typeof LoginDiagRoute
+  '/paciente/anamnese': typeof PacienteAnamneseRoute
+  '/paciente/cadastro': typeof PacienteCadastroRoute
+  '/paciente/confirmar': typeof PacienteConfirmarRoute
+  '/paciente/meu-acesso': typeof PacienteMeuAcessoRoute
+  '/paciente/nova-senha': typeof PacienteNovaSenhaRoute
+  '/paciente/recuperar': typeof PacienteRecuperarRoute
   '/demonstracao/': typeof DemonstracaoIndexRoute
+  '/paciente/': typeof PacienteIndexRoute
   '/api/public/health': typeof ApiPublicHealthRoute
 }
 export interface FileRoutesByTo {
@@ -109,13 +172,21 @@ export interface FileRoutesByTo {
   '/admin': typeof AdminRoute
   '/convite': typeof ConviteRoute
   '/login': typeof LoginRoute
+  '/paciente-demo': typeof PacienteDemoRoute
   '/releases': typeof ReleasesRoute
   '/status': typeof StatusRoute
   '/demonstracao/clinica': typeof DemonstracaoClinicaRoute
   '/demonstracao/colaborador': typeof DemonstracaoColaboradorRoute
   '/demonstracao/paciente': typeof DemonstracaoPacienteRoute
   '/login/diag': typeof LoginDiagRoute
+  '/paciente/anamnese': typeof PacienteAnamneseRoute
+  '/paciente/cadastro': typeof PacienteCadastroRoute
+  '/paciente/confirmar': typeof PacienteConfirmarRoute
+  '/paciente/meu-acesso': typeof PacienteMeuAcessoRoute
+  '/paciente/nova-senha': typeof PacienteNovaSenhaRoute
+  '/paciente/recuperar': typeof PacienteRecuperarRoute
   '/demonstracao': typeof DemonstracaoIndexRoute
+  '/paciente': typeof PacienteIndexRoute
   '/api/public/health': typeof ApiPublicHealthRoute
 }
 export interface FileRoutesById {
@@ -125,13 +196,22 @@ export interface FileRoutesById {
   '/convite': typeof ConviteRoute
   '/demonstracao': typeof DemonstracaoRouteWithChildren
   '/login': typeof LoginRoute
+  '/paciente': typeof PacienteRouteWithChildren
+  '/paciente-demo': typeof PacienteDemoRoute
   '/releases': typeof ReleasesRoute
   '/status': typeof StatusRoute
   '/demonstracao/clinica': typeof DemonstracaoClinicaRoute
   '/demonstracao/colaborador': typeof DemonstracaoColaboradorRoute
   '/demonstracao/paciente': typeof DemonstracaoPacienteRoute
   '/login_/diag': typeof LoginDiagRoute
+  '/paciente/anamnese': typeof PacienteAnamneseRoute
+  '/paciente/cadastro': typeof PacienteCadastroRoute
+  '/paciente/confirmar': typeof PacienteConfirmarRoute
+  '/paciente/meu-acesso': typeof PacienteMeuAcessoRoute
+  '/paciente/nova-senha': typeof PacienteNovaSenhaRoute
+  '/paciente/recuperar': typeof PacienteRecuperarRoute
   '/demonstracao/': typeof DemonstracaoIndexRoute
+  '/paciente/': typeof PacienteIndexRoute
   '/api/public/health': typeof ApiPublicHealthRoute
 }
 export interface FileRouteTypes {
@@ -142,13 +222,22 @@ export interface FileRouteTypes {
     | '/convite'
     | '/demonstracao'
     | '/login'
+    | '/paciente'
+    | '/paciente-demo'
     | '/releases'
     | '/status'
     | '/demonstracao/clinica'
     | '/demonstracao/colaborador'
     | '/demonstracao/paciente'
     | '/login/diag'
+    | '/paciente/anamnese'
+    | '/paciente/cadastro'
+    | '/paciente/confirmar'
+    | '/paciente/meu-acesso'
+    | '/paciente/nova-senha'
+    | '/paciente/recuperar'
     | '/demonstracao/'
+    | '/paciente/'
     | '/api/public/health'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -156,13 +245,21 @@ export interface FileRouteTypes {
     | '/admin'
     | '/convite'
     | '/login'
+    | '/paciente-demo'
     | '/releases'
     | '/status'
     | '/demonstracao/clinica'
     | '/demonstracao/colaborador'
     | '/demonstracao/paciente'
     | '/login/diag'
+    | '/paciente/anamnese'
+    | '/paciente/cadastro'
+    | '/paciente/confirmar'
+    | '/paciente/meu-acesso'
+    | '/paciente/nova-senha'
+    | '/paciente/recuperar'
     | '/demonstracao'
+    | '/paciente'
     | '/api/public/health'
   id:
     | '__root__'
@@ -171,13 +268,22 @@ export interface FileRouteTypes {
     | '/convite'
     | '/demonstracao'
     | '/login'
+    | '/paciente'
+    | '/paciente-demo'
     | '/releases'
     | '/status'
     | '/demonstracao/clinica'
     | '/demonstracao/colaborador'
     | '/demonstracao/paciente'
     | '/login_/diag'
+    | '/paciente/anamnese'
+    | '/paciente/cadastro'
+    | '/paciente/confirmar'
+    | '/paciente/meu-acesso'
+    | '/paciente/nova-senha'
+    | '/paciente/recuperar'
     | '/demonstracao/'
+    | '/paciente/'
     | '/api/public/health'
   fileRoutesById: FileRoutesById
 }
@@ -187,6 +293,8 @@ export interface RootRouteChildren {
   ConviteRoute: typeof ConviteRoute
   DemonstracaoRoute: typeof DemonstracaoRouteWithChildren
   LoginRoute: typeof LoginRoute
+  PacienteRoute: typeof PacienteRouteWithChildren
+  PacienteDemoRoute: typeof PacienteDemoRoute
   ReleasesRoute: typeof ReleasesRoute
   StatusRoute: typeof StatusRoute
   LoginDiagRoute: typeof LoginDiagRoute
@@ -228,6 +336,20 @@ declare module '@tanstack/react-router' {
       path: '/login'
       fullPath: '/login'
       preLoaderRoute: typeof LoginRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/paciente': {
+      id: '/paciente'
+      path: '/paciente'
+      fullPath: '/paciente'
+      preLoaderRoute: typeof PacienteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/paciente-demo': {
+      id: '/paciente-demo'
+      path: '/paciente-demo'
+      fullPath: '/paciente-demo'
+      preLoaderRoute: typeof PacienteDemoRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/releases': {
@@ -279,6 +401,55 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LoginDiagRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/paciente/': {
+      id: '/paciente/'
+      path: '/'
+      fullPath: '/paciente/'
+      preLoaderRoute: typeof PacienteIndexRouteImport
+      parentRoute: typeof PacienteRoute
+    }
+    '/paciente/anamnese': {
+      id: '/paciente/anamnese'
+      path: '/anamnese'
+      fullPath: '/paciente/anamnese'
+      preLoaderRoute: typeof PacienteAnamneseRouteImport
+      parentRoute: typeof PacienteRoute
+    }
+    '/paciente/cadastro': {
+      id: '/paciente/cadastro'
+      path: '/cadastro'
+      fullPath: '/paciente/cadastro'
+      preLoaderRoute: typeof PacienteCadastroRouteImport
+      parentRoute: typeof PacienteRoute
+    }
+    '/paciente/confirmar': {
+      id: '/paciente/confirmar'
+      path: '/confirmar'
+      fullPath: '/paciente/confirmar'
+      preLoaderRoute: typeof PacienteConfirmarRouteImport
+      parentRoute: typeof PacienteRoute
+    }
+    '/paciente/meu-acesso': {
+      id: '/paciente/meu-acesso'
+      path: '/meu-acesso'
+      fullPath: '/paciente/meu-acesso'
+      preLoaderRoute: typeof PacienteMeuAcessoRouteImport
+      parentRoute: typeof PacienteRoute
+    }
+    '/paciente/nova-senha': {
+      id: '/paciente/nova-senha'
+      path: '/nova-senha'
+      fullPath: '/paciente/nova-senha'
+      preLoaderRoute: typeof PacienteNovaSenhaRouteImport
+      parentRoute: typeof PacienteRoute
+    }
+    '/paciente/recuperar': {
+      id: '/paciente/recuperar'
+      path: '/recuperar'
+      fullPath: '/paciente/recuperar'
+      preLoaderRoute: typeof PacienteRecuperarRouteImport
+      parentRoute: typeof PacienteRoute
+    }
     '/api/public/health': {
       id: '/api/public/health'
       path: '/api/public/health'
@@ -307,12 +478,38 @@ const DemonstracaoRouteWithChildren = DemonstracaoRoute._addFileChildren(
   DemonstracaoRouteChildren,
 )
 
+interface PacienteRouteChildren {
+  PacienteAnamneseRoute: typeof PacienteAnamneseRoute
+  PacienteCadastroRoute: typeof PacienteCadastroRoute
+  PacienteConfirmarRoute: typeof PacienteConfirmarRoute
+  PacienteMeuAcessoRoute: typeof PacienteMeuAcessoRoute
+  PacienteNovaSenhaRoute: typeof PacienteNovaSenhaRoute
+  PacienteRecuperarRoute: typeof PacienteRecuperarRoute
+  PacienteIndexRoute: typeof PacienteIndexRoute
+}
+
+const PacienteRouteChildren: PacienteRouteChildren = {
+  PacienteAnamneseRoute: PacienteAnamneseRoute,
+  PacienteCadastroRoute: PacienteCadastroRoute,
+  PacienteConfirmarRoute: PacienteConfirmarRoute,
+  PacienteMeuAcessoRoute: PacienteMeuAcessoRoute,
+  PacienteNovaSenhaRoute: PacienteNovaSenhaRoute,
+  PacienteRecuperarRoute: PacienteRecuperarRoute,
+  PacienteIndexRoute: PacienteIndexRoute,
+}
+
+const PacienteRouteWithChildren = PacienteRoute._addFileChildren(
+  PacienteRouteChildren,
+)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AdminRoute: AdminRoute,
   ConviteRoute: ConviteRoute,
   DemonstracaoRoute: DemonstracaoRouteWithChildren,
   LoginRoute: LoginRoute,
+  PacienteRoute: PacienteRouteWithChildren,
+  PacienteDemoRoute: PacienteDemoRoute,
   ReleasesRoute: ReleasesRoute,
   StatusRoute: StatusRoute,
   LoginDiagRoute: LoginDiagRoute,

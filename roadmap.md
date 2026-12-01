@@ -1,10 +1,10 @@
 # Portal do paciente — pacote recebido em 01/12/2026
 - [x] Inspecionar os 13 documentos e registrar o inventário completo do login antes das mudanças.
 - [x] Separar o login profissional em componente neutro, remover apenas as abas e preservar autenticação e textos.
-- [ ] Criar componentes visuais neutros, bilíngues e responsivos para entrada, cadastro, confirmação, senha, recuperação, anamnese e meu acesso.
-- [ ] Criar o pop-up reutilizável do termo, mantendo o texto jurídico como provisório e identificado para revisão.
-- [ ] Criar `/paciente-demo` para conferir cada componente nos estados normal, erro, carregando, sucesso e bloqueado.
-- [ ] Verificar rotas, teclado, celular, PT/EN, ausência de chamadas de rede e tabela Antes × Depois; não publicar.
+- [x] Criar componentes visuais neutros, bilíngues e responsivos para entrada, cadastro, confirmação, senha, recuperação, anamnese e meu acesso.
+- [x] Criar o pop-up reutilizável do termo, mantendo o texto jurídico como provisório e identificado para revisão.
+- [x] Criar `/paciente-demo` para conferir cada componente nos estados normal, erro, carregando, sucesso e bloqueado.
+- [x] Verificar rotas, teclado, celular, PT/EN, ausência de chamadas de rede e tabela Antes × Depois; não publicar.
 
 # Revisão PAXMED — 27/11/2026
 - [x] Suavizar ouro PADCON e compartilhar rodapé/padrão visual nas entradas; trocar acessos de paciente por médico/clínica e colaborador, preservando páginas existentes.

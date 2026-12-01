@@ -14,3 +14,4 @@
 - Use the shared service-health rules for status summaries and HTTP probes; reachability or a rejected request must not certify service health.
 - Use `PaxmedStaticLogo` for entry forms and their headers; shared raster faces keep these screens consistent without loading the live-logo engines.
 - Share entry platform branding through `EntryPlatformFooter` and auxiliary entry scenery through `EntryBackdrop` to avoid visual drift; entry profile selection never grants roles.
+- Keep `/paciente...` screens as prop-driven, network-free visual components under `src/components/paciente/`; the Manager owns real authentication and supplies the final legal term.

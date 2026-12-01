@@ -152,6 +152,7 @@ export const pacienteComumTextos = {
   back: { pt: "Voltar à página inicial", en: "Back to the home page" },
   loading: { pt: "Aguarde…", en: "Please wait…" },
   success: { pt: "Etapa concluída com sucesso.", en: "Step completed successfully." },
+  error: { pt: "Não foi possível concluir esta ação na demonstração.", en: "This action could not be completed in the demonstration." },
   blocked: { pt: "Ação temporariamente bloqueada. Tente novamente mais tarde.", en: "Action temporarily blocked. Please try again later." },
   demoNotice: {
     pt: "Demonstração visual — nenhum dado é enviado ou armazenado.",
