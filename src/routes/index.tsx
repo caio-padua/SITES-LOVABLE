@@ -18,6 +18,7 @@ import { content } from "@/content/parxis";
 import { GoldCorners } from "@/components/GoldCorners";
 import { LangSwitcher } from "@/components/LangSwitcher";
 import { PaxmedLiveLogo } from "@/components/PaxmedLiveLogo";
+import { Button } from "@/components/ui/button";
 
 void ampoulesWideAsset;
 const heroBg4K = atelierWideAsset;
@@ -50,7 +51,7 @@ export const Route = createFileRoute("/")({
 function Index() {
   return (
     <main
-      className="parxis-app relative min-h-screen text-foreground overflow-x-hidden"
+      className="parxis-app paxmed-storefront relative min-h-screen text-foreground overflow-x-hidden"
       style={{
         ["--parxis-symbol-url" as string]: `url(${parxisSymbolUrl})`,
         ["--parxis-wordmark-url" as string]: `url(${parxisWordmarkUrl})`,
@@ -73,6 +74,7 @@ function Index() {
       <div className="parxis-fixed-veil" aria-hidden />
 
       <Nav />
+      <div className="paxmed-storefront-body">
       <Hero />
       <Manifesto />
       <Features />
@@ -83,6 +85,7 @@ function Index() {
       <Ecosystem />
       <Scarcity />
       <CTA />
+      </div>
       <Footer />
     </main>
   );
@@ -194,13 +197,15 @@ function MotionToggle() {
   const title = reduced ? tr(content.nav.a11y.motionOff, lang) : tr(content.nav.a11y.motionOn, lang);
 
   return (
-    <button
+    <Button
+      variant="ghost"
+      size="icon"
       type="button"
       onClick={toggle}
       aria-pressed={reduced}
       aria-label={title}
       title={title}
-      className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-[rgba(242,184,23,0.3)] text-[color:var(--gold)] hover:bg-[rgba(242,184,23,0.08)] transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[color:var(--gold)] focus-visible:ring-offset-2 focus-visible:ring-offset-black"
+      className="paxmed-display-control"
     >
       <svg
         aria-hidden="true"
@@ -232,7 +237,7 @@ function MotionToggle() {
           </>
         )}
       </svg>
-    </button>
+    </Button>
   );
 }
 
@@ -262,13 +267,15 @@ function ContrastToggle() {
   const title = light ? tr(content.nav.a11y.contrastOn, lang) : tr(content.nav.a11y.contrastOff, lang);
 
   return (
-    <button
+    <Button
+      variant="ghost"
+      size="icon"
       type="button"
       onClick={toggle}
       aria-pressed={light}
       aria-label={title}
       title={title}
-      className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-[rgba(242,184,23,0.3)] text-[color:var(--gold)] hover:bg-[rgba(242,184,23,0.08)] transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[color:var(--gold)] focus-visible:ring-offset-2 focus-visible:ring-offset-black"
+      className="paxmed-display-control"
     >
       <svg
         aria-hidden="true"
@@ -293,7 +300,7 @@ function ContrastToggle() {
           </>
         )}
       </svg>
-    </button>
+    </Button>
   );
 }
 

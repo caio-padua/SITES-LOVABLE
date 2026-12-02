@@ -15,6 +15,7 @@
 - Use `PaxmedStaticLogo` for entry forms and their headers; shared raster faces keep these screens consistent without loading the live-logo engines.
 - Share entry platform branding through `EntryPlatformFooter`, a translucent full-width veil over the entry scenery using the same symbol and wordmark crops as the homepage footer to avoid visual drift; use `EntryBackdrop` for entry scenery, and entry profile selection never grants roles.
 - Keep upper-band scenery treatment in `paxmed-top-veil` separate from the shared `entry-platform-band` footer treatment so header refinements do not alter approved footers.
+- Scope storefront contrast to its body and fixed body scenery; give storefront bands independent scenery exposures so toggling body clarity cannot change the header, footer, or entry screens.
 - Use separate symbol and wordmark crops of the shared platform raster in the homepage footer so both brands can share symbol height and wordmark baseline without stretching.
 - Keep `/paciente...` screens as prop-driven, network-free visual components under `src/components/paciente/`; the Manager owns real authentication and supplies the final legal term.
 - Keep the owner-approved bilingual access term, explicit version and source links in `termo-nascimento.ts`; preserve `textoTermo` overrides so Manager can persist the accepted version without coupling the visual modal to network calls.

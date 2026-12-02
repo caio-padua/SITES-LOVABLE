@@ -1,3 +1,8 @@
+# Contraste da vitrine — 02/12/2026
+- [x] Escurecer apenas o rodapé principal e clarear o cenário do corpo.
+- [x] Tornar controles superiores quadrados e limitar contraste ao corpo, preservando faixas e subtelas.
+- [x] Conferir alternância, persistência e apresentação em quatro larguras de computador/celular; faixas permanecem iguais nos dois modos, sem publicar.
+
 # Correção dos véus — 02/12/2026
 - [x] Restaurar o véu anterior das entradas e aplicá-lo ao rodapé principal.
 - [x] Ajustar apenas o véu das faixas superiores da vitrine e subtelas, preservando marcas e proporções.
