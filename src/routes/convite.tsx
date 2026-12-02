@@ -95,11 +95,13 @@ function ConvitePage() {
   return (
     <main className="parxis-app parxis-login-page relative flex min-h-screen flex-col text-foreground">
       <EntryBackdrop />
-      <div className="relative z-10 mx-auto w-full max-w-[1040px] flex-1 px-4 sm:px-6 py-12">
-        <header className="flex flex-wrap items-center justify-between gap-4">
+      <header className="paxmed-top-veil relative z-20 pt-12">
+        <div className="mx-auto flex w-full max-w-[1040px] flex-wrap items-center justify-between gap-4 px-4 sm:px-6">
           <Link to="/" aria-label="PAXMED — início"><PaxmedStaticLogo /></Link>
           <Link to="/" className="text-[11px] uppercase tracking-[0.32em] text-[color:var(--gold)] hover:underline">← Voltar ao início</Link>
-        </header>
+        </div>
+      </header>
+      <div className="relative z-10 mx-auto w-full max-w-[1040px] flex-1 px-4 sm:px-6 pb-12">
         <p className="mt-8 text-[11px] uppercase tracking-[0.42em] text-[color:var(--gold)]">Programa de convites PAXMED</p>
         <h1 className="mt-3 font-serif text-[34px] md:text-[48px] leading-tight">Solicite seu convite</h1>
         <p className="mt-4 max-w-[680px] text-foreground/80 leading-relaxed">

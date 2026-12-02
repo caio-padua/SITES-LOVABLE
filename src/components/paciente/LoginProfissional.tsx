@@ -70,7 +70,7 @@ export function LoginProfissional({
         }}
       />
 
-      <header className="relative z-20 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-4 sm:px-6 md:px-10 py-5 sm:py-6">
+      <header className="paxmed-top-veil relative z-20 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-4 sm:px-6 md:px-10 py-5 sm:py-6">
         {logo}
         <div className="flex items-center gap-3">
           {sessao && (

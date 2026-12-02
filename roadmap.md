@@ -1,3 +1,8 @@
+# Correção dos véus — 02/12/2026
+- [x] Restaurar o véu anterior das entradas e aplicá-lo ao rodapé principal.
+- [x] Ajustar apenas o véu das faixas superiores da vitrine e subtelas, preservando marcas e proporções.
+- [x] Conferir 15 telas em três larguras, incluindo computador e celular; testes da marca viva e portal do paciente aprovados, sem publicar.
+
 # Revisão das assinaturas e textos — 02/12/2026
 - [x] Padronizar a faixa PADCON nas 15 entradas e subtelas, reutilizando as artes da vitrine e ampliando sua assinatura em 10%; conferido no celular/notebook e nos fluxos do paciente, sem publicar.
 - [x] Igualar alturas dos símbolos e base dos nomes no rodapé, reforçar discretamente PAXMED e reduzir a marca do topo em 10%; conferido em quatro tamanhos, preservando os efeitos.

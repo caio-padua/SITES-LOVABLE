@@ -23,7 +23,7 @@ export function PacienteShell({ idioma, children, seletorIdioma, rodape }: Pacie
     >
       <div className="parxis-fixed-bg" aria-hidden />
       <div className="parxis-fixed-veil" aria-hidden />
-      <header className="relative z-20 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-4 sm:px-6 md:px-10 py-5 sm:py-6">
+      <header className="paxmed-top-veil relative z-20 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-4 sm:px-6 md:px-10 py-5 sm:py-6">
         <a href="/" className="flex min-w-0 items-center gap-2 sm:gap-3" aria-label="PAXMED — início">
           <PaxmedStaticLogo />
         </a>

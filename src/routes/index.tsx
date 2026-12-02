@@ -95,7 +95,7 @@ function Nav() {
   const link =
     "whitespace-nowrap rounded-sm hover:text-[color:var(--gold)] transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[color:var(--gold)] focus-visible:ring-offset-2 focus-visible:ring-offset-black";
   return (
-    <header className="fixed top-0 inset-x-0 z-50 backdrop-blur-md bg-[rgba(5,5,5,0.62)] border-b border-[rgba(242,184,23,0.12)]">
+    <header className="paxmed-top-veil fixed top-0 inset-x-0 z-50 border-b border-border/20">
       <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-10 h-16 sm:h-[4.5rem] grid grid-cols-[minmax(0,1fr)_auto] xl:flex items-center justify-between gap-3 sm:gap-6">
         <a href="#top" aria-label="PAXMED — ir para o topo" className={"flex items-center gap-3 min-w-0 " + link}>
           <PaxmedLiveLogo />
@@ -1134,7 +1134,7 @@ function Footer() {
   const cols = c.columns;
   const columnData = [cols.house, cols.contact, cols.standards, cols.register];
   return (
-    <footer className="bg-[color:var(--obsidian)] py-20 relative z-10">
+    <footer className="entry-platform-band py-20 relative z-10">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <div className="footer-brand-row grid grid-cols-1 md:grid-cols-2 gap-8 items-center pb-12 border-b border-border/20">
           <div className="footer-brand-pair flex items-center justify-center md:justify-start">
