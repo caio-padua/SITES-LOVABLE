@@ -1,3 +1,7 @@
+# Telas técnicas — 02/12/2026
+- [x] Aplicar padrão claro compartilhado em status, diagnóstico de login e versões, com explicações simples.
+- [x] Conferir consultas existentes nas três telas em quatro larguras e regras de saúde; preservar falhas reais nos resultados, sem publicar.
+
 # Refinamento final da vitrine — 02/12/2026
 - [x] Compactar informações do rodapé sem alterar marcas.
 - [x] Refinar história, anamnese e comparação de exames em PT/EN.

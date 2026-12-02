@@ -9,7 +9,7 @@
 // Uso: cole o link para o suporte quando o CEO reportar falha.
 // noindex — não é página pública.
 // ------------------------------------------------------------------
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import {
   getStoredToken,
@@ -18,6 +18,9 @@ import {
   REQUEST_ID_HEADER,
 } from "@/lib/auth-session";
 import { checkLockout } from "@/lib/login-lockout";
+import { Button } from "@/components/ui/button";
+import { RefreshCw } from "lucide-react";
+import { TechnicalShell, TechnicalRow, technicalExplanation } from "@/components/TechnicalShell";
 import { getFlags } from "@/lib/feature-flags";
 
 export const Route = createFileRoute("/login_/diag")({
@@ -126,54 +129,14 @@ function LoginDiagPage() {
   }, []);
 
   return (
-    <main className="min-h-screen bg-neutral-950 text-neutral-100 px-6 py-10 font-mono text-sm">
-      <div className="max-w-3xl mx-auto space-y-6">
-        <header className="flex items-baseline justify-between">
-          <h1 className="text-lg tracking-widest text-amber-300">DIAGNÓSTICO · LOGIN</h1>
-          <Link to="/login" className="text-xs text-neutral-400 hover:text-amber-300 underline">
-            voltar ao login
-          </Link>
-        </header>
-
-        <div className="flex items-center gap-3">
-          <input
-            value={username}
-            onChange={(e) => setUsername(e.target.value)}
-            placeholder="usuário para checar lockout (opcional)"
-            className="flex-1 bg-neutral-900 border border-neutral-700 rounded px-3 py-2 text-neutral-100"
-          />
-          <button
-            onClick={() => void run()}
-            disabled={running}
-            className="px-4 py-2 rounded bg-amber-500/20 border border-amber-500/60 text-amber-200 hover:bg-amber-500/30 disabled:opacity-50"
-          >
-            {running ? "executando…" : "re-executar"}
-          </button>
-        </div>
-
-        <section className="border border-neutral-800 rounded divide-y divide-neutral-800">
-          {(rows ?? []).map((r) => (
-            <div key={r.name} className="flex items-start gap-4 px-4 py-3">
-              <span
-                className={`mt-0.5 inline-block w-2 h-2 rounded-full ${r.ok ? "bg-emerald-400" : "bg-red-400"}`}
-                aria-hidden
-              />
-              <div className="flex-1">
-                <div className="text-neutral-200">{r.name}</div>
-                <div className="text-neutral-400 text-xs break-all">{r.detail}</div>
-              </div>
-            </div>
-          ))}
-          {rows === null && (
-            <div className="px-4 py-3 text-neutral-500">Aguardando primeira verificação…</div>
-          )}
-        </section>
-
-        <p className="text-xs text-neutral-500">
-          Página interna — não indexada. Compartilhe o print inteiro com o suporte
-          citando o requestId (8 chars) exibido em toasts de erro.
-        </p>
+    <TechnicalShell section="diagnostico" title="Diagnóstico de acesso" description="Uma visão das configurações e da sessão deste navegador para entender por que uma entrada pode falhar, sem solicitar sua senha.">
+      <div className="technical-toolbar flex flex-wrap items-end gap-4 border-y border-border py-5">
+        <label className="flex-1 min-w-0"><span className="block text-sm font-medium mb-2">Usuário · opcional</span><input value={username} onChange={e => setUsername(e.target.value)} placeholder="Nome usado para entrar" className="w-full rounded border border-input bg-background px-3 py-2.5 text-sm" /></label>
+        <Button onClick={() => void run()} disabled={running}><RefreshCw className={running ? "animate-spin" : ""} />{running ? "Verificando…" : "Verificar acesso"}</Button>
       </div>
-    </main>
+      <p className="mt-3 text-sm text-muted-foreground">Informar o usuário permite consultar o bloqueio temporário de tentativas neste dispositivo.</p>
+      <section className="mt-6" aria-label="Resultados do diagnóstico" aria-live="polite">{(rows ?? []).map(r => <TechnicalRow key={r.name} name={r.name} detail={r.detail} explanation={technicalExplanation(r.name)} ok={r.ok} />)}{rows === null && <p className="py-8 text-muted-foreground">Consultando as informações…</p>}</section>
+      <p className="mt-6 border-l-2 border-primary pl-4 text-sm leading-relaxed text-muted-foreground">O código req identifica uma consulta para localizar seus registros técnicos. Compartilhe somente as informações necessárias com a equipe responsável; nunca envie senha ou chave de sessão.</p>
+    </TechnicalShell>
   );
 }

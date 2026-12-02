@@ -1,5 +1,8 @@
 import { createFileRoute, useRouterState } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
+import { Button } from "@/components/ui/button";
+import { RefreshCw } from "lucide-react";
+import { TechnicalShell, TechnicalRow, technicalExplanation } from "@/components/TechnicalShell";
 import { summarizeHealth } from "@/lib/service-health";
 
 export const Route = createFileRoute("/status")({
@@ -187,123 +190,28 @@ function StatusPage() {
     : null;
 
   return (
-    <main className="min-h-screen flex items-center justify-center bg-background px-6 py-16">
-      <div className="w-full max-w-xl rounded-lg border border-border/60 bg-card/80 p-8 shadow-xl backdrop-blur">
-        <div className="mb-4 flex flex-wrap items-center justify-end gap-3">
-          <label className="flex items-center gap-2 text-xs text-muted-foreground">
-            <input
-              type="checkbox"
-              checked={autoRefresh}
-              onChange={(e) => setAutoRefresh(e.target.checked)}
-              className="h-4 w-4"
-            />
-            Auto-refresh
-          </label>
-          <select
-            value={intervalSec}
-            onChange={(e) => setIntervalSec(Number(e.target.value))}
-            className="rounded-md border border-input bg-background px-2 py-1 text-xs text-foreground"
-          >
-            <option value={10}>10s</option>
-            <option value={30}>30s</option>
-            <option value={60}>1min</option>
-            <option value={300}>5min</option>
+    <TechnicalShell section="status" title="Saúde dos serviços" description="Uma leitura objetiva do que responde neste dispositivo. Consulte cada resultado antes de concluir que o sistema está disponível por completo.">
+      <div className="technical-toolbar flex flex-wrap items-center justify-between gap-4 border-y border-border py-4">
+        <div className="flex flex-wrap items-center gap-4">
+          <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={autoRefresh} onChange={(e) => setAutoRefresh(e.target.checked)} className="accent-primary h-4 w-4" /> Atualização automática</label>
+          <select aria-label="Intervalo de atualização" value={intervalSec} onChange={(e) => setIntervalSec(Number(e.target.value))} className="rounded border border-input bg-background px-3 py-2 text-sm">
+            <option value={10}>A cada 10 segundos</option><option value={30}>A cada 30 segundos</option><option value={60}>A cada minuto</option><option value={300}>A cada 5 minutos</option>
           </select>
-          <button
-            onClick={runSelfTest}
-            disabled={running}
-            className="inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90 disabled:opacity-50"
-          >
-            {running ? "Executando..." : "Verificar serviços"}
-          </button>
         </div>
-
-        {lastRefresh && (
-          <div className="mb-4 flex items-center justify-end gap-2 text-xs text-muted-foreground">
-            <span
-              className={`inline-block h-1.5 w-1.5 rounded-full ${running ? "animate-pulse bg-amber-400" : "bg-emerald-500"}`}
-            />
-            Última atualização: {lastRefresh.toLocaleTimeString("pt-BR")}
-            {secondsAgo !== null && <span>• há {secondsAgo}s</span>}
-          </div>
-        )}
-
-        <div className="flex items-center gap-3">
-          <span className="relative flex h-3 w-3">
-            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
-            <span className="relative inline-flex h-3 w-3 rounded-full bg-emerald-500" />
-          </span>
-          <h1 className="text-2xl font-serif text-foreground">{healthCopy.title}</h1>
-        </div>
-        <p className="mt-3 text-sm text-muted-foreground">
-          {healthCopy.detail}
-        </p>
-
-        <dl className="mt-8 space-y-3 text-sm">
-          <div className="flex justify-between border-b border-border/40 pb-2">
-            <dt className="text-muted-foreground">Status</dt>
-            <dd className="font-medium text-emerald-500">{healthCopy.label}</dd>
-          </div>
-          <div className="flex justify-between border-b border-border/40 pb-2">
-            <dt className="text-muted-foreground">Rota carregada</dt>
-            <dd className="font-mono text-foreground">{pathname}</dd>
-          </div>
-          <div className="flex justify-between border-b border-border/40 pb-2">
-            <dt className="text-muted-foreground">Ambiente</dt>
-            <dd className="font-mono text-foreground">{import.meta.env.MODE}</dd>
-          </div>
-          <div className="flex justify-between">
-            <dt className="text-muted-foreground">Verificado em</dt>
-            <dd className="font-mono text-foreground">{timestamp ?? "—"}</dd>
-          </div>
-        </dl>
-
-        {checks && (
-          <div className="mt-6 rounded-md border border-border/60 bg-background/40 p-4">
-            <h2 className="text-sm font-semibold text-foreground">Resultado da verificação</h2>
-            <ul className="mt-3 space-y-2 text-sm">
-              {checks.map((c) => (
-                <li key={c.name} className="flex items-start justify-between gap-3">
-                  <span className="flex items-center gap-2">
-                    <span
-                      className={`inline-block h-2 w-2 rounded-full ${c.ok ? "bg-emerald-500" : "bg-red-500"}`}
-                    />
-                    <span className="text-foreground">{c.name}</span>
-                  </span>
-                  <span className="font-mono text-xs text-muted-foreground text-right break-all">
-                    {c.detail}
-                    {typeof c.ms === "number" ? ` • ${c.ms}ms` : ""}
-                  </span>
-                </li>
-              ))}
-            </ul>
-            {checks.some((c) => !c.ok) ? (
-              <p className="mt-3 text-xs text-red-500">
-                Uma ou mais verificações falharam. Compartilhe este print para diagnóstico.
-              </p>
-            ) : (
-              <p className="mt-3 text-xs text-emerald-500">
-                Tudo verificado com sucesso. O site está acessível a partir deste dispositivo.
-              </p>
-            )}
-          </div>
-        )}
-
-        <div className="mt-8 flex gap-3">
-          <a
-            href="/"
-            className="inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
-          >
-            Ir para o site
-          </a>
-          <a
-            href="/login"
-            className="inline-flex items-center justify-center rounded-md border border-input bg-background px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-accent"
-          >
-            Acessar login
-          </a>
-        </div>
+        <Button onClick={runSelfTest} disabled={running}><RefreshCw className={running ? "animate-spin" : ""} />{running ? "Verificando…" : "Verificar serviços"}</Button>
       </div>
-    </main>
+      <p className="text-sm text-muted-foreground mt-3">A atualização automática repete as mesmas consultas no intervalo escolhido.</p>
+      <section className="technical-summary mt-8 border-l-2 border-primary pl-5 py-2" aria-live="polite">
+        <span className="technical-status font-mono text-xs" data-health={health}>{healthCopy.label}</span>
+        <h2 className="mt-2 font-serif text-2xl">{healthCopy.title}</h2><p className="mt-2 text-sm leading-relaxed text-muted-foreground">{healthCopy.detail}</p>
+        {lastRefresh && <p className="mt-3 font-mono text-xs text-muted-foreground">Atualizado às {lastRefresh.toLocaleTimeString("pt-BR")} · há {secondsAgo}s</p>}
+      </section>
+      <section className="mt-8" aria-label="Contexto da verificação">
+        <TechnicalRow name="Rota carregada" detail={pathname} explanation="É o endereço desta tela dentro do site." />
+        <TechnicalRow name="Ambiente" detail={import.meta.env.MODE} explanation="Indica a configuração em execução; development identifica a prévia de desenvolvimento." />
+        <TechnicalRow name="Página aberta em" detail={timestamp ?? "—"} explanation="Horário local em que esta página foi aberta, não o horário da última consulta." />
+      </section>
+      {checks && <section className="mt-10" aria-label="Resultados das verificações"><h2 className="font-serif text-2xl mb-2">Leitura por serviço</h2><p className="text-sm text-muted-foreground mb-2">HTTP é o código de resposta; ms é o tempo em milissegundos. Um código 200 indica resposta bem-sucedida à consulta específica.</p>{checks.map(c => <TechnicalRow key={c.name} name={c.name} detail={`${c.detail}${typeof c.ms === "number" ? ` · ${c.ms}ms` : ""}`} explanation={technicalExplanation(c.name)} ok={c.ok} />)}</section>}
+    </TechnicalShell>
   );
 }

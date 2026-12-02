@@ -21,3 +21,4 @@
 - Keep the owner-approved bilingual access term, explicit version and source links in `termo-nascimento.ts`; preserve `textoTermo` overrides so Manager can persist the accepted version without coupling the visual modal to network calls.
 - Use `PaxcareEntryBrand` inside patient panels and patient demonstration gates only; keep `PacienteShell` and professional entry branding unchanged to separate the patient identity from the shared site header.
 - Gate unapproved patient-brand presentation variants with an explicit screen prop so a single-screen review does not change the shared entry screens.
+- Use `TechnicalShell` for status, login diagnostics and release history; scoped light tokens and shared explanatory rows keep operational screens readable without changing clinical entry branding or health logic.

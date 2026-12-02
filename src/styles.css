@@ -2543,3 +2543,51 @@ html[data-motion="reduce"] .paxmed-live-logo .tf-sweep { opacity: 0; }
   border-color: var(--paxmed-champagne-mid);
   color: var(--paxmed-champagne-top);
 }
+
+/* Light operations workspace: isolated from the approved storefront and entries. */
+.paxmed-technical {
+  --background: oklch(.976 .004 170);
+  --foreground: oklch(.27 .025 170);
+  --card: oklch(.995 .002 170);
+  --card-foreground: var(--foreground);
+  --primary: oklch(.39 .055 172);
+  --primary-foreground: oklch(.99 .002 170);
+  --secondary: oklch(.94 .01 170);
+  --secondary-foreground: var(--foreground);
+  --accent: oklch(.93 .02 170);
+  --accent-foreground: var(--foreground);
+  --muted: oklch(.94 .01 170);
+  --muted-foreground: oklch(.47 .02 170);
+  --border: oklch(.85 .012 170);
+  --input: oklch(.76 .025 170);
+  --ring: var(--primary);
+  --technical-gold: oklch(.53 .06 85);
+  --technical-success: oklch(.44 .09 155);
+  --technical-failure: oklch(.49 .13 25);
+  --technical-grid: color-mix(in oklab, var(--primary) 4%, transparent);
+  font-family: var(--font-sans);
+  background-image: linear-gradient(var(--technical-grid) 1px, transparent 1px), linear-gradient(90deg, var(--technical-grid) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+.technical-header { background: var(--card); }
+.technical-brand { font-family: var(--font-serif); font-size: 23px; font-weight: 600; }
+.technical-brand span { font-family: var(--font-mono, monospace); font-size: 11px; font-weight: 400; color: var(--muted-foreground); }
+.technical-heading { position: relative; border-left: 2px solid var(--technical-gold); padding-left: 22px; }
+.technical-heading::before, .technical-heading::after { content: ""; position: absolute; left: -2px; width: 10px; height: 10px; border-left: 2px solid var(--technical-gold); }
+.technical-heading::before { top: 0; border-top: 2px solid var(--technical-gold); }
+.technical-heading::after { bottom: 0; border-bottom: 2px solid var(--technical-gold); }
+.technical-toolbar { background: var(--card); padding-inline: 16px; }
+.technical-value { overflow-wrap: anywhere; }
+.technical-indicator { width: 7px; height: 7px; flex-shrink: 0; border-radius: 2px; }
+.technical-success, .technical-file-added { background: var(--technical-success); color: var(--primary-foreground); }
+.technical-failure, .technical-file-removed { background: var(--technical-failure); color: var(--primary-foreground); }
+.technical-file-modified { background: var(--technical-gold); color: var(--primary-foreground); }
+.technical-file-renamed { background: var(--primary); color: var(--primary-foreground); }
+.technical-status { color: var(--muted-foreground); }
+.technical-status[data-health="healthy"] { color: var(--technical-success); }
+.technical-status[data-health="degraded"] { color: var(--technical-failure); }
+.paxmed-technical .release-history section, .paxmed-technical .release-history li > div { border-radius: 4px; }
+.paxmed-technical .release-history code { overflow-wrap: anywhere; }
+.paxmed-technical .release-history li { min-width: 0; }
+.paxmed-technical .release-history .flex { flex-wrap: wrap; }
+@media (prefers-reduced-motion: reduce) { .paxmed-technical .animate-spin { animation: none; } }
