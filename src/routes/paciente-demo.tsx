@@ -87,7 +87,7 @@ function PacienteDemoPage() {
     switch (tela) {
       case "entrada":
         return (
-          <EntradaPaciente
+          <EntradaPaciente modeloAssinatura
             idioma={lang}
             etapa={etapaEntrada}
             identificador={identificador}
