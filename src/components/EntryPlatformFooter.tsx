@@ -5,7 +5,7 @@ import { useLang } from "@/contexts/LanguageContext";
 export function EntryPlatformFooter({ veil = false }: { veil?: boolean } = {}) {
   const { lang } = useLang();
   return (
-    <footer className={`${veil ? "entry-platform-veil" : "entry-platform-band"} relative z-10 px-4 sm:px-6 md:px-10 py-5 border-t border-border/20 mt-auto`}>
+    <footer className={`${veil ? "entry-platform-veil" : "entry-platform-band"} paxmed-entry-footer relative z-10 px-4 sm:px-6 md:px-10 py-5 mt-auto`}>
       <div className="mx-auto w-full max-w-7xl">
       <div className="padcon-login-footer flex w-fit items-center">
         <div className="padcon-login-copy flex flex-col items-center justify-center gap-1 text-center leading-tight font-serif">
