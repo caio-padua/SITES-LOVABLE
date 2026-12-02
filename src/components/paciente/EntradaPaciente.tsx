@@ -13,6 +13,7 @@ import {
 } from "./paciente.textos";
 
 export type EntradaPacienteProps = {
+  modeloAssinatura?: boolean;
   idioma: Idioma;
   etapa: 1 | 2;
   identificador: string;
@@ -32,6 +33,7 @@ export type EntradaPacienteProps = {
 };
 
 export function EntradaPaciente({
+  modeloAssinatura = false,
   idioma,
   etapa,
   identificador,
@@ -54,7 +56,7 @@ export function EntradaPaciente({
 
   return (
     <>
-      <PacienteCartao titulo={texto(t.title, idioma)} idioma={idioma}>
+      <PacienteCartao titulo={texto(t.title, idioma)} idioma={idioma} modeloAssinatura={modeloAssinatura}>
         <AvisoDemonstracao idioma={idioma} />
         {etapa === 2 && <p className="pax-pac-lead">{texto(t.welcome, idioma)} <strong>{nome}</strong></p>}
         <form

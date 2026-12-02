@@ -29,6 +29,7 @@ function PacienteEntradaPage() {
 
   return (
     <EntradaPaciente
+      modeloAssinatura
       idioma={lang}
       etapa={etapa}
       identificador={identificador}
