@@ -256,22 +256,21 @@ export function VitrineGate({ tipo, children, heading }: VitrineGateProps) {
               maxLength={intl ? 16 : 15}
             />
           </div>
-          <button
-            type="button"
-            aria-pressed={intl}
-            onClick={(e) => {
-              e.preventDefault();
-              const next = !intl;
-              setIntl(next);
-              setTelefone(next ? "+" : "");
-            }}
-            className="mt-2 inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.22em] text-[color:var(--gold)] opacity-80 hover:opacity-100 transition-opacity"
-          >
-            <span aria-hidden className={`inline-block h-3 w-3 rounded-full border border-[color:var(--gold)] ${intl ? "bg-[color:var(--gold)]" : ""}`} />
-            {intl
-              ? (lang === "pt" ? "Usar número do Brasil (DDD)" : "Use Brazilian number")
-              : (lang === "pt" ? "Número internacional" : "International number")}
-          </button>
+          <span className="mt-3 flex items-center gap-3 cursor-pointer group">
+            <input
+              type="checkbox"
+              checked={intl}
+              onChange={(e) => {
+                const next = e.target.checked;
+                setIntl(next);
+                setTelefone(next ? "+" : "");
+              }}
+              className="paxmed-entry-check shrink-0"
+            />
+            <span className="text-[12px] leading-relaxed text-foreground/80 group-hover:text-foreground transition-colors">
+              {lang === "pt" ? "Número internacional" : "International number"}
+            </span>
+          </span>
         </label>
 
         <label className="flex items-start gap-3 cursor-pointer group">
@@ -279,7 +278,7 @@ export function VitrineGate({ tipo, children, heading }: VitrineGateProps) {
             type="checkbox"
             checked={consent}
             onChange={(e) => setConsent(e.target.checked)}
-            className="mt-1 h-4 w-4 accent-[color:var(--gold)] shrink-0"
+            className="paxmed-entry-check mt-1 shrink-0"
           />
           <span className="text-[12px] leading-relaxed text-foreground/80 group-hover:text-foreground transition-colors">
             {tr(c.consent, lang)}
