@@ -437,7 +437,7 @@ function LoginPage() {
       )}
       seletorIdioma={<LangSwitcher />}
       banner={<ApiHealthBanner lang={lang} />}
-      rodape={<EntryPlatformFooter />}
+      rodape={<EntryPlatformFooter veil />}
       onEmailChange={setEmail}
       onSenhaChange={setPassword}
       onSubmit={onSubmit}

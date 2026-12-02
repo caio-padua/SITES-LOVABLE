@@ -2365,3 +2365,9 @@ html[data-motion="reduce"] .paxmed-live-logo .tf-sweep { opacity: 0; }
   .footer-brand-platform { font-size: 16px; }
   .footer-brand-subtitle { font-size: 10px; }
 }
+
+/* Model: translucent veil over the scenery instead of an opaque band */
+.entry-platform-veil {
+  background: linear-gradient(to bottom, color-mix(in oklab, var(--obsidian) 20%, transparent), color-mix(in oklab, var(--obsidian) 45%, transparent));
+  backdrop-filter: blur(6px) saturate(.75) brightness(.8) contrast(.9);
+}
