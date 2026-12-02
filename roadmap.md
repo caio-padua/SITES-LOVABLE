@@ -1,3 +1,9 @@
+# Refinamento final da vitrine — 02/12/2026
+- [x] Compactar informações do rodapé sem alterar marcas.
+- [x] Refinar história, anamnese e comparação de exames em PT/EN.
+- [x] Destacar depoimento selecionado e reduzir controles sem preenchimento dourado; clarear mais o corpo.
+- [x] Conferir quatro larguras, PT/EN, seleção e contraste; testes aprovados, sem publicar.
+
 # Contraste da vitrine — 02/12/2026
 - [x] Escurecer apenas o rodapé principal e clarear o cenário do corpo.
 - [x] Tornar controles superiores quadrados e limitar contraste ao corpo, preservando faixas e subtelas.

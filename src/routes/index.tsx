@@ -643,6 +643,7 @@ function VideoTestimonials() {
   const { lang } = useLang();
   const c = content.videos;
   const trackRef = useRef<HTMLDivElement>(null);
+  const explicitSelection = useRef(false);
   const [active, setActive] = useState(0);
 
   const scrollTo = (i: number) => {
@@ -650,6 +651,8 @@ function VideoTestimonials() {
     if (!el) return;
     const card = el.children[i] as HTMLElement | undefined;
     if (!card) return;
+    explicitSelection.current = true;
+    setActive(i);
     el.scrollTo({ left: card.offsetLeft - el.offsetLeft, behavior: "smooth" });
   };
 
@@ -657,6 +660,7 @@ function VideoTestimonials() {
     const el = trackRef.current;
     if (!el) return;
     const onScroll = () => {
+      if (explicitSelection.current) return;
       const cards = Array.from(el.children) as HTMLElement[];
       const center = el.scrollLeft + el.clientWidth / 2;
       let best = 0,
@@ -688,18 +692,21 @@ function VideoTestimonials() {
           </h2>
           <div className="parxis-gold-rule w-32 mx-auto mt-8" />
         </div>
-        <div ref={trackRef} className="parxis-video-track">
+        <div ref={trackRef} className="parxis-video-track" onPointerDown={() => { explicitSelection.current = false; }} onWheel={() => { explicitSelection.current = false; }}>
           {c.items.map((v, i) => (
             <article key={v.id} className={`parxis-video-card ${i === active ? "is-active" : ""}`}>
-              <button
+              <Button
+                variant="ghost"
                 type="button"
                 className="parxis-video-play"
+                onClick={() => scrollTo(i)}
                 aria-label={`${tr(c.playAria, lang)} ${tr(v.title, lang)}`}
               >
                 <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden>
                   <path d="M8 5v14l11-7z" fill="currentColor" />
                 </svg>
-              </button>
+              </Button>
+              {i === active && <GoldCorners inset={7} size={20} thickness={1.5} />}
               <div className="parxis-video-meta">
                 <div className="font-serif text-xl text-[color:var(--gold)]">{tr(v.title, lang)}</div>
                 <div className="text-[10px] uppercase tracking-[0.32em] text-muted-foreground mt-2">
@@ -714,11 +721,13 @@ function VideoTestimonials() {
         </div>
         <div className="mt-10 flex items-center justify-center gap-3">
           {c.items.map((_, i) => (
-            <button
+            <Button
+              variant="ghost"
               key={i}
               type="button"
               onClick={() => scrollTo(i)}
               className={`parxis-video-dot ${i === active ? "is-active" : ""}`}
+              aria-pressed={i === active}
               aria-label={`${tr(c.dotAria, lang)} ${i + 1}`}
             />
           ))}
@@ -1141,9 +1150,9 @@ function Footer() {
   const cols = c.columns;
   const columnData = [cols.house, cols.contact, cols.standards, cols.register];
   return (
-    <footer className="entry-platform-band py-20 relative z-10">
+    <footer className="entry-platform-band py-10 sm:py-12 relative z-10">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
-        <div className="footer-brand-row grid grid-cols-1 md:grid-cols-2 gap-8 items-center pb-12 border-b border-border/20">
+        <div className="footer-brand-row grid grid-cols-1 md:grid-cols-2 gap-8 items-center pb-6 border-b border-border/20">
           <div className="footer-brand-pair flex items-center justify-center md:justify-start">
             <div className="footer-paxmed-art flex flex-col items-center shrink-0">
               <img src={paxmedSymbolFooterAsset.url} alt="Símbolo PAXMED" className="footer-paxmed-symbol object-contain" draggable={false} />
@@ -1169,11 +1178,11 @@ function Footer() {
         </div>
 
         {/* Four aligned data columns */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-10 md:gap-8 py-12">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-6 md:gap-x-8 py-6">
           {columnData.map((col, i) => (
             <div key={i} className="min-w-0">
-              <div className="text-[10px] uppercase tracking-[0.34em] parxis-gold-text mb-4">{tr(col.title, lang)}</div>
-              <ul className="space-y-2.5 text-[11px] leading-relaxed text-muted-foreground/90 font-light tracking-wide">
+              <div className="text-[10px] uppercase tracking-[0.34em] parxis-gold-text mb-2">{tr(col.title, lang)}</div>
+              <ul className="space-y-1 text-[11px] leading-snug text-muted-foreground/90 font-light">
                 {col.lines.map((line, j) => (
                   <li key={j}>{tr(line, lang)}</li>
                 ))}
@@ -1183,7 +1192,7 @@ function Footer() {
         </div>
 
         <div className="parxis-gold-rule opacity-40" />
-        <div className="mt-6 flex flex-col md:flex-row justify-between items-start md:items-center gap-3 text-[10px] uppercase tracking-[0.32em] text-muted-foreground">
+        <div className="mt-4 flex flex-col md:flex-row justify-between items-start md:items-center gap-2 text-[10px] uppercase tracking-[0.32em] text-muted-foreground">
           <span>{tr(c.rights, lang)}</span>
           <span className="text-muted-foreground/70">{tr(c.signature, lang)}</span>
         </div>

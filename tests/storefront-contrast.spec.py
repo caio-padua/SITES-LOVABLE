@@ -19,6 +19,15 @@ async def main():
             await toggle.click()
             assert await toggle.get_attribute("aria-pressed") == "false"
             assert await page.evaluate("localStorage.getItem('parxis-contrast')") == "normal"
+            selectors = page.locator(".parxis-video-dot")
+            await selectors.nth(1).click()
+            await page.wait_for_timeout(600)
+            assert await selectors.nth(1).get_attribute("aria-pressed") == "true"
+            assert await selectors.nth(0).get_attribute("aria-pressed") == "false"
+            await selectors.nth(2).click()
+            await page.wait_for_timeout(600)
+            assert await selectors.nth(2).get_attribute("aria-pressed") == "true"
+            assert await selectors.nth(1).get_attribute("aria-pressed") == "false"
             print("CONTRAST_OK: alternância e preferência preservadas")
         finally:
             await browser.close()

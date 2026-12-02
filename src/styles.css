@@ -1518,26 +1518,20 @@ html[data-contrast="high"] .parxis-fixed-veil {
     rgba(4, 2, 2, 0.25);
 }
 
-/* Modo "claro" opcional na tela de vendas: espelha exatamente os
-   valores de brilho/saturação/contraste e o véu da tela de /login,
-   para garantir paridade visual sem alterar o padrão escuro. */
+/* Brighter storefront body; independent bands retain their own exposure. */
 html[data-contrast="light"] .paxmed-storefront > .parxis-fixed-bg {
-  filter: saturate(1.14) contrast(1.14) brightness(1.28);
+  filter: saturate(1.08) contrast(1.08) brightness(1.6);
 }
 html[data-contrast="light"] .paxmed-storefront > .parxis-fixed-veil {
-  background:
-    radial-gradient(120% 90% at 50% 0%, rgba(0,0,0,0.06) 0%, transparent 58%),
-    radial-gradient(120% 90% at 50% 100%, rgba(0,0,0,0.10) 0%, transparent 64%),
-    rgba(5, 3, 3, 0.02);
+  background: transparent;
 }
 /* Painéis de vidro ficam mais translúcidos para deixar o cenário respirar,
    mantendo legibilidade do texto dourado. */
 html[data-contrast="light"] .paxmed-storefront-body .parxis-glass {
-  background: rgba(10, 5, 5, 0.34);
+  background: color-mix(in oklab, var(--obsidian) 20%, transparent);
 }
 html[data-contrast="light"] .paxmed-storefront-body .parxis-glass-frame {
-  background:
-    linear-gradient(180deg, rgba(38,10,14,0.28) 0%, rgba(10,4,4,0.32) 60%, rgba(6,3,3,0.38) 100%);
+  background: linear-gradient(to bottom, color-mix(in oklab, var(--obsidian) 18%, transparent), color-mix(in oklab, var(--obsidian) 26%, transparent));
 }
 
 /* Fallback mobile: iOS Safari ignora background-attachment: fixed —
@@ -2424,8 +2418,8 @@ html[data-motion="reduce"] .paxmed-live-logo .tf-sweep { opacity: 0; }
   filter: blur(2px) saturate(.9) brightness(.82);
 }
 .paxmed-header-tools .paxmed-display-control {
-  width: 50px;
-  height: 50px;
+  width: 34px;
+  height: 34px;
   flex-shrink: 0;
   border-radius: 4px;
   border: 1px solid color-mix(in oklab, var(--gold) 38%, transparent);
@@ -2437,12 +2431,47 @@ html[data-motion="reduce"] .paxmed-live-logo .tf-sweep { opacity: 0; }
   background: color-mix(in oklab, var(--gold) 10%, var(--obsidian));
 }
 .paxmed-header-tools .paxmed-display-control[aria-pressed="true"] {
-  background: var(--gold);
-  color: var(--obsidian);
+  background: color-mix(in oklab, var(--obsidian) 78%, transparent);
+  border-color: var(--paxmed-champagne-mid);
+  color: var(--paxmed-champagne-top);
+  box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--paxmed-champagne-mid) 35%, transparent);
 }
 @media (max-width: 639px) {
-  .paxmed-header-tools .paxmed-display-control { width: 44px; height: 44px; }
+  .paxmed-header-tools .paxmed-display-control { width: 32px; height: 32px; }
 }
 @media (max-width: 374px) {
-  .paxmed-header-tools .paxmed-display-control { width: 40px; height: 40px; }
+  .paxmed-header-tools .paxmed-display-control { width: 30px; height: 30px; }
+}
+.paxmed-header-tools [role="group"] {
+  padding: 2px;
+  gap: 2px;
+  box-shadow: none;
+}
+.paxmed-header-tools [role="group"] button {
+  width: 30px;
+  height: 30px;
+  min-width: 30px;
+  min-height: 30px;
+  padding: 0;
+  letter-spacing: 0;
+  background: transparent;
+  color: var(--paxmed-champagne-mid);
+  border: 1px solid transparent;
+  box-shadow: none;
+}
+.paxmed-header-tools [role="group"] button[aria-pressed="true"] {
+  border-color: var(--paxmed-champagne-mid);
+  color: var(--paxmed-champagne-top);
+}
+.paxmed-storefront .parxis-video-card.is-active {
+  border-color: var(--paxmed-champagne-mid);
+  box-shadow: inset 0 0 0 2px color-mix(in oklab, var(--obsidian) 90%, transparent), inset 0 0 0 3px color-mix(in oklab, var(--paxmed-champagne-mid) 35%, transparent), 0 16px 36px -20px color-mix(in oklab, var(--paxmed-champagne-mid) 40%, transparent);
+}
+.paxmed-storefront .parxis-video-card.is-active::before {
+  border-color: color-mix(in oklab, var(--paxmed-champagne-mid) 55%, transparent);
+}
+.paxmed-storefront .parxis-video-dot {
+  padding: 0;
+  height: 3px;
+  border-radius: 0;
 }

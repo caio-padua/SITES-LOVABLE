@@ -23,8 +23,8 @@ export const content = {
     a11y: {
       motionOn: { en: "Animations on — click to reduce", pt: "Animações ativas — clique para reduzir" },
       motionOff: { en: "Reduced motion — click to activate", pt: "Animações reduzidas — clique para ativar" },
-      contrastOn: { en: "High contrast active — click for normal", pt: "Contraste alto ativo — clique para normal" },
-      contrastOff: { en: "Normal contrast — click to increase", pt: "Contraste normal — clique para aumentar" },
+      contrastOn: { en: "Light scenery — click for normal", pt: "Cenário claro — clique para normal" },
+      contrastOff: { en: "Normal scenery — click to brighten", pt: "Cenário normal — clique para clarear" },
     },
   },
 
@@ -37,8 +37,8 @@ export const content = {
     titleGold: { en: "while you care", pt: "enquanto você cuida" },
     titlePost: { en: ".", pt: "." },
     lead: {
-      en: "From the first consultation to the definitive archive — no paper, no rework, no legal risk. A high-precision clinical engine, built with exclusivity for physicians and clinics who demand excellence.",
-      pt: "Da primeira consulta ao arquivo definitivo — sem papel, sem retrabalho, sem risco jurídico. Um motor clínico de alta precisão, concebido com exclusividade para médicos e clínicas que exigem excelência.",
+      en: "Beyond patient records: intelligent anamnesis, formula suggestions, laboratory comparisons and protocols in one integrated experience. Clinical intelligence for high-precision and integrative medicine, with every clinical decision subject to physician validation.",
+      pt: "Muito além do cadastro: anamnese inteligente, sugestões de fórmulas, comparação de exames e protocolos em uma experiência integrada. Inteligência clínica para a medicina de alta precisão e integrativa, com cada conduta sob validação médica.",
     },
     ctaPrimary: { en: "Plans / Request a presentation", pt: "Conhecer Planos / Solicitar Apresentação" },
     ctaSecondary: { en: "About licensing", pt: "Sobre o licenciamento" },
@@ -51,12 +51,12 @@ export const content = {
 
   manifesto: {
     eyebrow: { en: "Manifesto · From PADCOM", pt: "Manifesto · Da PADCOM" },
-    titlePre: { en: "Built by a physician who ", pt: "Construído por um médico que " },
-    titleGold: { en: "grew tired of waiting", pt: "cansou de esperar" },
-    titlePost: { en: " for someone else to build it.", pt: " que alguém construísse." },
+    titlePre: { en: "From a physician’s experience to ", pt: "Da experiência de um médico à " },
+    titleGold: { en: "clinical intelligence", pt: "inteligência clínica" },
+    titlePost: { en: " that accompanies care.", pt: " que acompanha o cuidado." },
     body: {
-      en: "PAXMED was born inside PADCOM — the clinical engineering arm of the holding, founded by an endocrinologist who decided to design the systems the market never delivered. It is not software adapted to medicine. It is medicine that became a system. And for that reason it cannot be replicated: it demands years of real clinical practice combined with engineering that few in the world can execute.",
-      pt: "O PAXMED nasce dentro da PADCOM — a engenharia clínica da holding, fundada por um médico endocrinologista que decidiu projetar os sistemas que o mercado nunca ofereceu. Não é um software adaptado à medicina. É medicina que se tornou sistema. E por isso não se replica: exige anos de prática clínica real somados a uma engenharia que poucos, no mundo, conseguem executar.",
+      en: "PAXMED was born within PADCOM through many years of medical work, study and engineering. Clinical experience becomes a comprehensive architecture: from intelligent anamnesis and formula suggestions to comparative laboratory results, protocols and continuity of care. Beyond recording information, it organises reasoning and simplifies high-precision and integrative medicine. Intelligence resides in the system’s own clinical rules; the decision remains with the physician.",
+      pt: "O PAXMED nasce na PADCOM da união de muitos anos de trabalho médico, estudo e engenharia. A experiência do consultório se transforma em uma arquitetura abrangente: da anamnese inteligente à sugestão de fórmulas, dos exames comparativos aos protocolos e à continuidade do cuidado. Mais do que registrar informações, organiza o raciocínio e simplifica a rotina da medicina de alta precisão e integrativa. A inteligência está nas regras clínicas do próprio sistema; a decisão permanece com o médico.",
     },
   },
 
@@ -68,10 +68,10 @@ export const content = {
     items: [
       {
         n: "01",
-        title: { en: "Unified physician cockpit", pt: "Cockpit unificado do médico" },
+        title: { en: "Intelligent anamnesis and integrated care", pt: "Anamnese inteligente e cuidado integrado" },
         body: {
-          en: "A single screen per patient: injectable prescription, compounded formulas, lab orders, laboratory evolution and document issuance. You decide without leaving, without opening another system, without breaking your line of reasoning.",
-          pt: "Uma única tela por cliente: prescrição de injetáveis, fórmulas manipuladas, pedidos de exames, evolução laboratorial e emissão de documentos. Você decide sem sair, sem abrir outro sistema, sem quebrar a linha do raciocínio.",
+          en: "Anamnesis brings together complaints, history and clinical information to suggest formulas and care pathways. Clinical reasoning is embedded in the system’s own rules, rather than relying on generative AI. The physician reviews, adjusts and validates every suggestion, with prescriptions, laboratory results and protocols in one experience.",
+          pt: "A anamnese reúne queixas, histórico e informações clínicas para sugerir fórmulas e caminhos de cuidado. O cérebro clínico está contido no sistema, em regras próprias — não depende de IA generativa para esse raciocínio. O médico avalia, ajusta e valida cada sugestão, com prescrição, exames e protocolos na mesma experiência.",
         },
       },
       {
@@ -92,10 +92,10 @@ export const content = {
       },
       {
         n: "04",
-        title: { en: "Lab report reading by clinical intelligence", pt: "Leitura de laudos por inteligência clínica" },
+        title: { en: "From laboratory report to clinical comparison", pt: "Do laudo à comparação clínica" },
         body: {
-          en: "Upload the PDF. The engine extracts each analyte automatically and compares it against integrative-medicine reference ranges — not the population standard. You show your patient where they stand on the real spectrum of health.",
-          pt: "Envie o PDF do laudo. O motor extrai cada analito automaticamente e o compara com faixas próprias da medicina integrativa — não com o padrão populacional. Você mostra ao cliente onde ele está no espectro real de saúde.",
+          en: "Patients upload reports through the portal, WhatsApp or Telegram. PAXMED renames files, extracts analytes and brings results together in a longitudinal comparison table. Each analyte is classified using physician- or clinic-defined ranges, or configured references for high-precision integrative medicine. Interpretation and clinical decisions always remain with the physician.",
+          pt: "O paciente envia seus laudos pelo portal, WhatsApp ou Telegram. O PAXMED renomeia os arquivos, extrai os analitos e reúne os resultados em uma tabela comparativa ao longo do tempo. Cada analito é classificado em faixas pré-definidas pelo médico ou pela clínica, ou em referências configuradas de medicina integrativa de alta precisão. A interpretação e a conduta são sempre médicas.",
         },
       },
       {
@@ -125,19 +125,19 @@ export const content = {
     items: [
       {
         term: { en: "Systems-based clinical questionnaire", pt: "Questionário clínico por sistemas" },
-        desc: { en: "progressive anamnesis — only what is relevant to that patient. Critical alerts are never suppressed.", pt: "anamnese progressiva — só o que é relevante para aquele cliente. Alertas críticos nunca são suprimidos." },
+        desc: { en: "intelligent anamnesis that organises history, complaints and clinical context, preparing formula and laboratory suggestions for physician review.", pt: "anamnese inteligente que organiza histórico, queixas e contexto clínico, preparando sugestões de fórmulas e exames para avaliação médica." },
       },
       {
         term: { en: "Clinical rules engine", pt: "Motor de regras clínicas" },
-        desc: { en: "a reasoning library built over decades of practice. The engine remembers for you. The final decision is always yours.", pt: "biblioteca de raciocínio construída sobre décadas de prática. O motor lembra por você. A decisão final é sempre sua." },
+        desc: { en: "reasoning embedded in the system, without relying on generative AI for formula suggestions. Structured clinical rules; validation and final decisions belong to the physician.", pt: "raciocínio contido no próprio sistema, sem depender de IA generativa para sugerir fórmulas. Regras clínicas estruturadas; validação e decisão final do médico." },
       },
       {
         term: { en: "Clinical pathways by complaint", pt: "Caminhos clínicos por queixa" },
-        desc: { en: "state the complaint in focus. The system suggests which exams to order and which treatments to consider — before you say a word.", pt: "você informa a queixa em foco. O sistema sugere quais exames pedir e quais tratamentos considerar — antes de você abrir a boca." },
+        desc: { en: "based on anamnesis, the system suggests formulas, laboratory tests and care options. The physician considers the context, adjusts and validates the decision.", pt: "a partir da anamnese, o sistema sugere fórmulas, exames e possibilidades de cuidado. O médico considera o contexto, ajusta e valida a conduta." },
       },
       {
         term: { en: "Integrative reference ranges", pt: "Faixas de referência integrativas" },
-        desc: { en: "excellent, optimal, acceptable — through the lens of integrative medicine, not the conventional laboratory standard.", pt: "excelente, ótimo, aceitável — pela ótica da medicina integrativa, não pelo padrão laboratorial convencional." },
+        desc: { en: "analytes classified in physician- or clinic-defined ranges, including configured references for high-precision and integrative medicine.", pt: "analitos classificados em faixas pré-definidas pelo médico ou pela clínica, incluindo referências configuradas de medicina de alta precisão e integrativa." },
       },
       {
         term: { en: "Chronobiological posology", pt: "Posologia cronobiológica" },
@@ -145,7 +145,7 @@ export const content = {
       },
       {
         term: { en: "Longitudinal clinical evolution", pt: "Evolução clínica longitudinal" },
-        desc: { en: "with every visit the history grows. Over time, your clinic's database becomes a real strategic asset.", pt: "a cada consulta, o histórico cresce. Com o tempo, o banco de dados da sua clínica se torna um ativo estratégico real." },
+        desc: { en: "reports submitted through the portal, WhatsApp or Telegram are renamed and organised in a comparison table, making trends clearer for physician assessment.", pt: "laudos enviados pelo portal, WhatsApp ou Telegram são renomeados e organizados em tabela comparativa, tornando a evolução dos resultados mais nítida para a avaliação médica." },
       },
       {
         term: { en: "Full isolation between clinics", pt: "Isolamento total entre clínicas" },
@@ -465,10 +465,10 @@ export const content = {
       house: {
         title: { en: "The House", pt: "A Casa" },
         lines: [
-          { en: "PAXMED · Clinical Intelligence System", pt: "PAXMED · Sistema de Inteligência Clínica" },
-          { en: "By PAXMED", pt: "Por PAXMED" },
-          { en: "Établi 2026", pt: "Établi 2026" },
-          { en: "São Paulo · Brazil", pt: "São Paulo · Brasil" },
+          { en: "PAXMED · Clinical Intelligence", pt: "PAXMED · Inteligência Clínica" },
+          { en: "High-precision medicine", pt: "Medicina de alta precisão" },
+          { en: "Integrative clinical perspective", pt: "Olhar clínico integrativo" },
+          { en: "São Paulo · Brazil · 2026", pt: "São Paulo · Brasil · 2026" },
         ],
       },
       contact: {
@@ -481,21 +481,21 @@ export const content = {
         ],
       },
       standards: {
-        title: { en: "Standards", pt: "Padrões" },
+        title: { en: "Principles", pt: "Padrões" },
         lines: [
-          { en: "LGPD · GDPR compliant", pt: "Conformidade LGPD · GDPR" },
-          { en: "ISO/IEC 27001 architecture", pt: "Arquitetura ISO/IEC 27001" },
-          { en: "TLS 1.3 · OAuth 2.1", pt: "TLS 1.3 · OAuth 2.1" },
-          { en: "CFM · ANVISA aligned", pt: "Alinhado ao CFM · ANVISA" },
+          { en: "Physician-validated decisions", pt: "Condutas sob validação médica" },
+          { en: "Configurable clinical references", pt: "Referências clínicas configuráveis" },
+          { en: "Privacy as a principle", pt: "Privacidade como princípio" },
+          { en: "Precision throughout care", pt: "Precisão em cada etapa do cuidado" },
         ],
       },
       register: {
-        title: { en: "Register", pt: "Registro" },
+        title: { en: "The Experience", pt: "A Experiência" },
         lines: [
-          { en: "PAXMED® · Registered mark", pt: "PAXMED® · Marca registrada" },
-          { en: "PADCON Platform® · INPI", pt: "PADCON Platform® · INPI" },
-          { en: "CNPJ 00.000.000/0001-00", pt: "CNPJ 00.000.000/0001-00" },
-          { en: "Exclusive onboarding", pt: "Implantação exclusiva" },
+          { en: "Intelligent anamnesis", pt: "Anamnese inteligente" },
+          { en: "Comparative laboratory results", pt: "Exames em perspectiva comparativa" },
+          { en: "Integrated clinical protocols", pt: "Protocolos clínicos integrados" },
+          { en: "Licensing with personal attention", pt: "Licenciamento com atenção individual" },
         ],
       },
     },
