@@ -1,5 +1,5 @@
 import { useState, type FormEvent, type ReactNode } from "react";
-import paxmedWordmarkAsset from "@/assets/paxmed_wordmark.png.asset.json";
+import { PaxmedStaticLogo } from "@/components/PaxmedStaticLogo";
 import { CartoesSegurancaPaxmed } from "./CartoesSegurancaPaxmed";
 import { texto, type Idioma, type profissionalTextos, type segurancaTextos } from "./paciente.textos";
 
@@ -121,7 +121,7 @@ export function LoginProfissional({
 
         <div className="relative w-full max-w-[460px] mx-auto lg:ml-auto">
           <div className="parxis-login-card rounded-xl p-5 sm:p-8 md:p-10 relative">
-            <img src={paxmedWordmarkAsset.url} alt="PAXMED" width={1830} height={316} className="w-[190px] sm:w-[220px] max-w-full h-auto object-contain mx-auto" draggable={false} />
+            <PaxmedStaticLogo symbol={false} className="justify-center" />
             <h2 className="mt-3 font-serif text-[36px] md:text-[42px] text-center leading-tight">{texto(textos.tabIn, idioma)}</h2>
             <div className="parxis-gold-rule w-16 mx-auto my-5" />
 

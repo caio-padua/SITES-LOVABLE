@@ -2336,6 +2336,21 @@ html[data-motion="reduce"] .paxmed-live-logo *::after { animation: none !importa
 html[data-motion="reduce"] .paxmed-live-logo .tf-flash { display: none; }
 html[data-motion="reduce"] .paxmed-live-logo .tf-sweep { opacity: 0; }
 
+/* Static entry lockups inherit the approved homepage subtitle finish. */
+.paxmed-static-logo-copy {
+  display: flex; flex-direction: column; align-items: center;
+  width: 136px; max-width: 100%; min-width: 0; gap: 5px;
+}
+.paxmed-static-logo-copy-panel { width: 190px; }
+.paxmed-static-logo-subtitle { font-size: 10.9px; letter-spacing: 0; }
+.paxmed-static-logo-copy-panel .paxmed-static-logo-subtitle { font-size: 15.2px; }
+@media (min-width: 640px) {
+  .paxmed-static-logo-copy { width: 164px; }
+  .paxmed-static-logo-copy-panel { width: 220px; }
+  .paxmed-static-logo-subtitle { font-size: 13.1px; }
+  .paxmed-static-logo-copy-panel .paxmed-static-logo-subtitle { font-size: 17.6px; }
+}
+
 /* Balanced raster signatures; artwork keeps its intrinsic proportions. */
 .footer-brand-pair { gap: 20px; min-height: 92px; }
 .release-history code { overflow-wrap: anywhere; min-width: 0; }

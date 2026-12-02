@@ -12,7 +12,7 @@
 - Keep the header live logo in `PaxmedLiveLogo` using the supplied `paxter-fx` engines and CDN raster faces; this isolates official effects from the untouched hero animation.
 - Keep `/login/diag` non-nested under the legacy login with `login_.diag.tsx`; the login page has no child outlet.
 - Use the shared service-health rules for status summaries and HTTP probes; reachability or a rejected request must not certify service health.
-- Use `PaxmedStaticLogo` for entry forms and their headers; shared raster faces keep these screens consistent without loading the live-logo engines.
+- Use `PaxmedStaticLogo` for entry forms and their headers, including internal professional panel wordmarks; inherit the homepage's italic subtitle finish to keep entry branding consistent without loading the live-logo engines.
 - Share entry platform branding through `EntryPlatformFooter`, a translucent full-width veil over the entry scenery using the same symbol and wordmark crops as the homepage footer to avoid visual drift; use `EntryBackdrop` for entry scenery, and entry profile selection never grants roles.
 - Keep upper-band scenery treatment in `paxmed-top-veil` separate from the shared `entry-platform-band` footer treatment so header refinements do not alter approved footers.
 - Scope storefront contrast to its body and fixed body scenery; give storefront bands independent scenery exposures so toggling body clarity cannot change the header, footer, or entry screens.
