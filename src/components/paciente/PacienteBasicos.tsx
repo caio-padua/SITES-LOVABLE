@@ -1,14 +1,14 @@
 import type { ReactNode } from "react";
 import { Check, ShieldCheck } from "lucide-react";
-import paxmedWordmarkAsset from "@/assets/paxmed_wordmark.png.asset.json";
+import { PaxcareEntryBrand } from "./PaxcareEntryBrand";
 import { pacienteComumTextos, texto, type EstadoVisual, type Idioma, type TextoBilingue } from "./paciente.textos";
 
-export function PacienteCartao({ titulo, children, largo = false }: { titulo: string; children: ReactNode; largo?: boolean }) {
+export function PacienteCartao({ titulo, idioma, children, largo = false }: { titulo: string; idioma: Idioma; children: ReactNode; largo?: boolean }) {
   return (
     <section className="pax-pac-section">
       <div className={largo ? "pax-pac-container pax-pac-container--wide" : "pax-pac-container"}>
         <div className="parxis-login-card pax-pac-card rounded-xl">
-          <img src={paxmedWordmarkAsset.url} alt="PAXMED" width={1830} height={316} className="pax-pac-brand" draggable={false} />
+          <PaxcareEntryBrand idioma={idioma} />
           <h1 className="pax-pac-title">{titulo}</h1>
           <div className="parxis-gold-rule w-16 mx-auto my-5" />
           {children}

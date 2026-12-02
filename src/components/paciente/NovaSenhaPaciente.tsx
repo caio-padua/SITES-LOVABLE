@@ -16,7 +16,7 @@ export function NovaSenhaPaciente({ idioma, senha, confirmacao, estado = "normal
   const desabilitado = estado === "carregando" || estado === "bloqueado";
   const regras = verificarRegrasSenha(senha, confirmacao);
   return (
-    <PacienteCartao titulo={texto(t.title, idioma)}>
+    <PacienteCartao titulo={texto(t.title, idioma)} idioma={idioma}>
       <AvisoDemonstracao idioma={idioma} />
       <p className="pax-pac-lead">{texto(t.lead, idioma)}</p>
       <form className="pax-pac-form mt-6" onSubmit={(event) => { event.preventDefault(); if (!desabilitado) onSubmit(); }} noValidate>

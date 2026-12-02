@@ -54,7 +54,7 @@ export function EntradaPaciente({
 
   return (
     <>
-      <PacienteCartao titulo={texto(t.title, idioma)}>
+      <PacienteCartao titulo={texto(t.title, idioma)} idioma={idioma}>
         <AvisoDemonstracao idioma={idioma} />
         {etapa === 2 && <p className="pax-pac-lead">{texto(t.welcome, idioma)} <strong>{nome}</strong></p>}
         <form

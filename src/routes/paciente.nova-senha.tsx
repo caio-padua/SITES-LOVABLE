@@ -7,9 +7,9 @@ import type { EstadoVisual } from "@/components/paciente/paciente.textos";
 
 export const Route = createFileRoute("/paciente/nova-senha")({
   head: () => ({ meta: [
-    { title: "PAXMED · Crie sua senha" },
+    { title: "PAXCARE · Crie sua senha" },
     { name: "description", content: "Criação visual de nova senha do paciente com regras marcadas em tempo real." },
-    { property: "og:title", content: "PAXMED · Crie sua senha" },
+    { property: "og:title", content: "PAXCARE · Crie sua senha" },
     { property: "og:description", content: "Criação visual de nova senha do paciente com regras marcadas em tempo real." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary_large_image" },

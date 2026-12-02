@@ -6,10 +6,10 @@ import type { CanalCodigo, EstadoVisual } from "@/components/paciente/paciente.t
 
 export const Route = createFileRoute("/paciente/confirmar")({
   head: () => ({ meta: [
-    { title: "PAXMED · Confirme seu acesso" },
-    { name: "description", content: "Confirmação visual de código de seis dígitos do paciente PAXMED." },
-    { property: "og:title", content: "PAXMED · Confirme seu acesso" },
-    { property: "og:description", content: "Confirmação visual de código de seis dígitos do paciente PAXMED." },
+    { title: "PAXCARE · Confirme seu acesso" },
+    { name: "description", content: "Confirmação visual de código de seis dígitos do paciente PAXCARE." },
+    { property: "og:title", content: "PAXCARE · Confirme seu acesso" },
+    { property: "og:description", content: "Confirmação visual de código de seis dígitos do paciente PAXCARE." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "robots", content: "noindex, nofollow" },

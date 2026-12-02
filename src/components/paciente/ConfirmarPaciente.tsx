@@ -24,7 +24,7 @@ export function ConfirmarPaciente({ idioma, codigo, canal, estado = "normal", on
   }, [segundos > 0]);
 
   return (
-    <PacienteCartao titulo={texto(t.title, idioma)}>
+    <PacienteCartao titulo={texto(t.title, idioma)} idioma={idioma}>
       <AvisoDemonstracao idioma={idioma} />
       <p className="pax-pac-lead">{texto(t.sent, idioma)} <strong>{texto(pacienteComumTextos.channels[canal], idioma)}</strong>.</p>
       <form aria-busy={estado === "carregando"} onSubmit={(event) => { event.preventDefault(); if (!desabilitado) onConfirm(); }} noValidate>

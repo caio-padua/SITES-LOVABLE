@@ -7,9 +7,9 @@ import { profissionalTextos, segurancaTextos, type EstadoVisual } from "@/compon
 export const Route = createFileRoute("/paciente/")({
   head: () => ({
     meta: [
-      { title: "PAXMED · Portal do Paciente" },
+      { title: "PAXCARE · Portal do Paciente" },
       { name: "description", content: "Entrada visual do paciente com CPF ou e-mail, senha ou data de nascimento." },
-      { property: "og:title", content: "PAXMED · Portal do Paciente" },
+      { property: "og:title", content: "PAXCARE · Portal do Paciente" },
       { property: "og:description", content: "Entrada visual do paciente com CPF ou e-mail, senha ou data de nascimento." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -32,7 +32,7 @@ function PacienteEntradaPage() {
       idioma={lang}
       etapa={etapa}
       identificador={identificador}
-      nome="Cliente PAXMED"
+      nome="Cliente PAXCARE"
       metodoAcesso="senha"
       credencial={credencial}
       estado={estado}

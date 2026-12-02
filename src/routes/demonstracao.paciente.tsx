@@ -2,20 +2,21 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useLang, tr } from "@/contexts/LanguageContext";
 import { content } from "@/content/parxis";
 import { VitrineGate } from "@/components/VitrineGate";
+import { PaxcareEntryBrand } from "@/components/paciente/PaxcareEntryBrand";
 
 export const Route = createFileRoute("/demonstracao/paciente")({
   head: () => ({
     meta: [
-      { title: "PAXMED · Demonstração para Pacientes" },
+      { title: "PAXCARE · Demonstração para Pacientes" },
       {
         name: "description",
         content:
-          "Demonstração privada do PAXMED para pacientes. Veja como a jornada clínica fica mais simples e segura.",
+          "Demonstração privada do PAXCARE para pacientes. Sua saúde, com você. Experiência B2C independente do PAXMED.",
       },
-      { property: "og:title", content: "PAXMED · Demonstração para Pacientes" },
+      { property: "og:title", content: "PAXCARE · Demonstração para Pacientes" },
       {
         property: "og:description",
-        content: "Demonstração privada do PAXMED para pacientes.",
+        content: "Demonstração privada do PAXCARE para pacientes. Sua saúde, com você. Experiência B2C independente do PAXMED.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -33,7 +34,7 @@ function DemonstracaoPacientePage() {
   return (
     <section className="relative z-10 px-4 sm:px-6 md:px-10 lg:px-16 pb-20 pt-4 sm:pt-8">
       <VitrineGate tipo="paciente">
-        <VitrineContent eyebrow={tr(c.eyebrow, lang)} title={tr(c.title, lang)}>
+        <VitrineContent eyebrow={tr(c.eyebrow, lang)} title={lang === "pt" ? "Sua experiência PAXCARE" : "Your PAXCARE experience"}>
           <p className="text-base md:text-lg text-foreground/90 font-light leading-relaxed max-w-2xl mx-auto">
             {tr(p.body, lang)}
           </p>
@@ -62,8 +63,10 @@ function VitrineContent({
   title: string;
   children: React.ReactNode;
 }) {
+  const { lang } = useLang();
   return (
     <div className="parxis-login-card rounded-xl p-6 sm:p-10 md:p-14 relative w-full max-w-[760px] mx-auto text-center">
+      <PaxcareEntryBrand idioma={lang} />
       <p className="text-[11px] uppercase tracking-[0.42em] text-[color:var(--gold)]">{eyebrow}</p>
       <h1 className="mt-4 font-serif text-[32px] md:text-[44px] leading-tight">{title}</h1>
       <div className="parxis-gold-rule w-20 mx-auto my-6" />

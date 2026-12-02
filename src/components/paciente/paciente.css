@@ -28,6 +28,11 @@
   object-fit: contain;
 }
 
+.pax-pac-care-brand { display: flex; flex-direction: column; align-items: center; gap: 0.4rem; margin: 0 auto 0.5rem; text-align: center; }
+.pax-pac-care-wordmark { display: block; height: 2.05rem; width: auto; max-width: 100%; object-fit: contain; }
+.pax-pac-care-tagline { margin: 0; color: var(--paxmed-champagne-mid); font-family: var(--font-serif); font-size: 1rem; line-height: 1.3; }
+.pax-pac-care-identity { margin: 0; max-width: 100%; color: var(--muted-foreground); font-size: 0.65rem; line-height: 1.5; letter-spacing: 0; }
+
 .pax-pac-title {
   margin: 0.75rem 0 0;
   font-family: var(--font-serif);
@@ -262,6 +267,7 @@
 @keyframes pax-pac-fade { from { opacity: 0; } to { opacity: 1; } }
 
 @media (min-width: 640px) {
+  .pax-pac-care-wordmark { height: 2.375rem; }
   .pax-pac-section { padding: 0.5rem 1.5rem 5rem; }
   .pax-pac-card { padding: 2rem; }
   .pax-pac-brand { width: 13.75rem; }

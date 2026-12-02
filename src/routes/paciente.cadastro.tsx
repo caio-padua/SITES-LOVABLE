@@ -6,10 +6,10 @@ import type { CanalCodigo, EstadoVisual, MetodoAcesso } from "@/components/pacie
 
 export const Route = createFileRoute("/paciente/cadastro")({
   head: () => ({ meta: [
-    { title: "PAXMED · Primeiro acesso do paciente" },
-    { name: "description", content: "Cadastro visual de primeiro acesso do paciente PAXMED." },
-    { property: "og:title", content: "PAXMED · Primeiro acesso do paciente" },
-    { property: "og:description", content: "Cadastro visual de primeiro acesso do paciente PAXMED." },
+    { title: "PAXCARE · Primeiro acesso do paciente" },
+    { name: "description", content: "Cadastro visual de primeiro acesso do paciente PAXCARE." },
+    { property: "og:title", content: "PAXCARE · Primeiro acesso do paciente" },
+    { property: "og:description", content: "Cadastro visual de primeiro acesso do paciente PAXCARE." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "robots", content: "noindex, nofollow" },

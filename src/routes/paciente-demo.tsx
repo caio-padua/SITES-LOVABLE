@@ -12,6 +12,7 @@ import { RecuperarPaciente } from "@/components/paciente/RecuperarPaciente";
 import { AnamnesePaciente } from "@/components/paciente/AnamnesePaciente";
 import { MeuAcessoPaciente } from "@/components/paciente/MeuAcessoPaciente";
 import { TermoOpcaoNascimento } from "@/components/paciente/TermoOpcaoNascimento";
+import { PaxcareEntryBrand } from "@/components/paciente/PaxcareEntryBrand";
 import {
   demonstracaoPacienteTextos,
   entradaPacienteTextos,
@@ -27,10 +28,10 @@ import {
 
 export const Route = createFileRoute("/paciente-demo")({
   head: () => ({ meta: [
-    { title: "PAXMED · Demonstração do portal do paciente" },
-    { name: "description", content: "Revisão visual bilíngue de todas as telas e estados do portal do paciente PAXMED." },
-    { property: "og:title", content: "PAXMED · Demonstração do portal do paciente" },
-    { property: "og:description", content: "Revisão visual bilíngue de todas as telas e estados do portal do paciente PAXMED." },
+    { title: "PAXCARE · Demonstração do portal do paciente" },
+    { name: "description", content: "Revisão visual bilíngue de todas as telas e estados do portal do paciente PAXCARE." },
+    { property: "og:title", content: "PAXCARE · Demonstração do portal do paciente" },
+    { property: "og:description", content: "Revisão visual bilíngue de todas as telas e estados do portal do paciente PAXCARE." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "robots", content: "noindex, nofollow" },
@@ -150,6 +151,7 @@ function PacienteDemoPage() {
           <section className="pax-pac-section">
             <div className="pax-pac-container">
               <div className="parxis-login-card pax-pac-card rounded-xl text-center">
+                <PaxcareEntryBrand idioma={lang} />
                 <button type="button" className="parxis-btn parxis-btn-primary" onClick={() => setTermoAberto(true)} disabled={desabilitado}>
                   <span>{texto(t.openTerm, lang)}</span>
                 </button>
@@ -166,6 +168,7 @@ function PacienteDemoPage() {
       <section className="pax-pac-section">
         <div className="pax-pac-container pax-pac-container--wide">
           <div className="parxis-login-card pax-pac-card rounded-xl">
+            <PaxcareEntryBrand idioma={lang} />
             <p className="pax-pac-label text-center">{texto(t.eyebrow, lang)}</p>
             <h1 className="pax-pac-title">{texto(t.title, lang)}</h1>
             <p className="pax-pac-lead mt-4">{texto(t.lead, lang)}</p>

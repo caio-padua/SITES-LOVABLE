@@ -15,7 +15,7 @@ export function RecuperarPaciente({ idioma, identificador, canal, estado = "norm
   const t = recuperarPacienteTextos;
   const desabilitado = estado === "carregando" || estado === "bloqueado";
   return (
-    <PacienteCartao titulo={texto(t.title, idioma)}>
+    <PacienteCartao titulo={texto(t.title, idioma)} idioma={idioma}>
       <AvisoDemonstracao idioma={idioma} />
       <form className="pax-pac-form" onSubmit={(event) => { event.preventDefault(); if (!desabilitado) onSubmit(); }} noValidate>
         <label className="block" htmlFor="pax-pac-recuperar-identificador">

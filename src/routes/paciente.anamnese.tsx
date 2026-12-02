@@ -6,9 +6,9 @@ import type { EstadoVisual } from "@/components/paciente/paciente.textos";
 
 export const Route = createFileRoute("/paciente/anamnese")({
   head: () => ({ meta: [
-    { title: "PAXMED · Sua anamnese" },
+    { title: "PAXCARE · Sua anamnese" },
     { name: "description", content: "Início visual da anamnese do paciente, com progresso e retomada de rascunho." },
-    { property: "og:title", content: "PAXMED · Sua anamnese" },
+    { property: "og:title", content: "PAXCARE · Sua anamnese" },
     { property: "og:description", content: "Início visual da anamnese do paciente, com progresso e retomada de rascunho." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary_large_image" },
@@ -24,7 +24,7 @@ function PacienteAnamnesePage() {
   return (
     <AnamnesePaciente
       idioma={lang}
-      nome="Cliente PAXMED"
+      nome="Cliente PAXCARE"
       minutos={12}
       progresso={0}
       rascunho={false}

@@ -29,7 +29,7 @@ export function MeuAcessoPaciente({ idioma, metodoAtual, metodoSelecionado, term
   }
 
   return (
-    <PacienteCartao titulo={texto(t.title, idioma)} largo>
+    <PacienteCartao titulo={texto(t.title, idioma)} idioma={idioma} largo>
       <AvisoDemonstracao idioma={idioma} />
       <SelecaoMetodoAcesso
         idioma={idioma}

@@ -1,3 +1,8 @@
+# Identidade interna PAXCARE — 02/12/2026
+- [x] Conferir referência do projeto PAXCARE e preparar sua arte oficial para os painéis internos.
+- [x] Substituir a marca interna nas telas de paciente e demonstração, preservando PAXMED no topo, campos e acessos.
+- [x] Conferir computador/celular, PT/EN e fluxos existentes; salvar no Git sem publicar.
+
 # Pacote de reorganização para o Replit — 01/12/2026
 - [x] Inventariar todas as rotas, entradas, formulários, campos, estados e data bindings atuais.
 - [x] Classificar telas operacionais, demonstrações e testes; propor reorganização sem excluir funcionalidades.

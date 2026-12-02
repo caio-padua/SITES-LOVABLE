@@ -6,9 +6,9 @@ import type { EstadoVisual, MetodoAcesso } from "@/components/paciente/paciente.
 
 export const Route = createFileRoute("/paciente/meu-acesso")({
   head: () => ({ meta: [
-    { title: "PAXMED · Meu acesso" },
+    { title: "PAXCARE · Meu acesso" },
     { name: "description", content: "Preferências visuais de acesso do paciente por senha ou data de nascimento." },
-    { property: "og:title", content: "PAXMED · Meu acesso" },
+    { property: "og:title", content: "PAXCARE · Meu acesso" },
     { property: "og:description", content: "Preferências visuais de acesso do paciente por senha ou data de nascimento." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary_large_image" },

@@ -6,9 +6,9 @@ import type { CanalCodigo, EstadoVisual } from "@/components/paciente/paciente.t
 
 export const Route = createFileRoute("/paciente/recuperar")({
   head: () => ({ meta: [
-    { title: "PAXMED · Recuperar acesso do paciente" },
+    { title: "PAXCARE · Recuperar acesso do paciente" },
     { name: "description", content: "Recuperação visual de acesso do paciente por e-mail, WhatsApp ou Telegram." },
-    { property: "og:title", content: "PAXMED · Recuperar acesso do paciente" },
+    { property: "og:title", content: "PAXCARE · Recuperar acesso do paciente" },
     { property: "og:description", content: "Recuperação visual de acesso do paciente por e-mail, WhatsApp ou Telegram." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary_large_image" },
