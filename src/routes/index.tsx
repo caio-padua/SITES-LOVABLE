@@ -7,7 +7,8 @@ import { toast } from "sonner";
 import { useIsMobile } from "@/hooks/use-mobile";
 import parxisSymbolAsset from "@/assets/paxmed-symbol-hero-champagne.png.asset.json";
 import parxisWordmarkAsset from "@/assets/parxis-wordmark.png.asset.json";
-import padconLogoAsset from "@/assets/padcon-brushed-reference.png.asset.json";
+import padconSymbolFooterAsset from "@/assets/padcon-footer-symbol.png.asset.json";
+import padconWordmarkFooterAsset from "@/assets/padcon-footer-wordmark.png.asset.json";
 import paxmedSymbolFooterAsset from "@/assets/paxmed-symbol-complete.png.asset.json";
 import atelierWideAsset from "@/assets/parxis-atelier-wide-padcon.png.asset.json";
 import ampoulesWideAsset from "@/assets/parxis-ampoules-wide-padcon.png.asset.json";
@@ -1153,7 +1154,10 @@ function Footer() {
               <div className="footer-brand-name font-semibold">PADCON<span className="footer-brand-registered align-super">®</span> <em className="footer-brand-platform font-normal">Platform</em></div>
               <div className="footer-brand-subtitle">Advanced Systems Architecture</div>
             </div>
-            <img src={padconLogoAsset.url} alt="PADCON" className="footer-padcon-art shrink-0 object-contain" draggable={false} />
+            <div className="footer-padcon-art flex flex-col items-center shrink-0">
+              <img src={padconSymbolFooterAsset.url} alt="Símbolo PADCON" className="footer-padcon-symbol object-contain" draggable={false} />
+              <img src={padconWordmarkFooterAsset.url} alt="PADCON" className="footer-padcon-wordmark object-contain" draggable={false} />
+            </div>
           </div>
         </div>
 

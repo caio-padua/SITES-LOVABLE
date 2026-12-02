@@ -2304,7 +2304,7 @@ html[data-contrast="high"] .parxis-wordmark.paxmed-wordmark-art {
   --paxmed-champagne-deep: #8E692C;
   --paxmed-champagne-brushed: linear-gradient(180deg, var(--paxmed-champagne-top), var(--paxmed-champagne-mid) 52%, var(--paxmed-champagne-deep));
 }
-.paxmed-live-logo { display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; zoom: 1.1; }
+.paxmed-live-logo { display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; zoom: .99; }
 .paxmed-live-logo-copy { display: flex; flex-direction: column; align-items: center; gap: 5px; min-width: 0; }
 .paxmed-live-logo-word { width: 120px !important; aspect-ratio: 1830 / 316; }
 .paxmed-live-logo-subtitle {
@@ -2320,7 +2320,7 @@ html[data-contrast="high"] .parxis-wordmark.paxmed-wordmark-art {
   .paxmed-live-logo-subtitle { font-size: clamp(7.8px, 2.35vw, 9.5px); }
 }
 @media (max-width: 374px) {
-  .paxmed-live-logo { zoom: .85; }
+  .paxmed-live-logo { zoom: .765; }
   .paxmed-header-tools > button { width: 36px; height: 40px; }
   .paxmed-header-tools [role="group"] button { min-width: 32px; padding-inline: 4px; }
 }
@@ -2342,10 +2342,10 @@ html[data-motion="reduce"] .paxmed-live-logo .tf-sweep { opacity: 0; }
 .release-history code { overflow-wrap: anywhere; min-width: 0; }
 .release-history h2, .release-history h3 { overflow-wrap: anywhere; min-width: 0; }
 .release-history div.flex { flex-wrap: wrap; }
-.footer-paxmed-art { width: 94px; gap: 6px; }
-.footer-paxmed-symbol { width: 68px; height: 68px; }
-.footer-paxmed-wordmark { width: 94px; height: auto; }
-.footer-padcon-art { width: auto; height: 90px; }
+.footer-paxmed-art, .footer-padcon-art { width: 96px; gap: 6px; }
+.footer-paxmed-symbol, .footer-padcon-symbol { width: auto; height: 56px; }
+.footer-paxmed-wordmark, .footer-padcon-wordmark { width: auto; height: 14px; }
+.footer-paxmed-wordmark { filter: drop-shadow(.3px 0 var(--paxmed-champagne-mid)) drop-shadow(-.3px 0 var(--paxmed-champagne-mid)); }
 .footer-brand-copy { gap: 6px; color: var(--paxmed-champagne-mid); }
 .footer-brand-eyebrow { max-width: 185px; font-size: 9px; line-height: 1.4; letter-spacing: 0; }
 .footer-brand-name { font-size: 20px; line-height: 1.1; background: var(--paxmed-champagne-brushed); background-clip: text; color: transparent; }
@@ -2354,10 +2354,9 @@ html[data-motion="reduce"] .paxmed-live-logo .tf-sweep { opacity: 0; }
 .footer-brand-subtitle { font-size: 11px; line-height: 1.3; }
 @media (max-width: 639px) {
   .footer-brand-pair { gap: 16px; min-height: 80px; }
-  .footer-paxmed-art { width: 80px; gap: 5px; }
-  .footer-paxmed-symbol { width: 58px; height: 58px; }
-  .footer-paxmed-wordmark { width: 80px; }
-  .footer-padcon-art { height: 76px; }
+  .footer-paxmed-art, .footer-padcon-art { width: 84px; gap: 5px; }
+  .footer-paxmed-symbol, .footer-padcon-symbol { width: auto; height: 48px; }
+  .footer-paxmed-wordmark, .footer-padcon-wordmark { width: auto; height: 12px; }
   .footer-brand-name { font-size: 18px; }
   .footer-brand-platform { font-size: 16px; }
   .footer-brand-subtitle { font-size: 10px; }

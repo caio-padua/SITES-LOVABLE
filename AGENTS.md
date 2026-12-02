@@ -14,6 +14,7 @@
 - Use the shared service-health rules for status summaries and HTTP probes; reachability or a rejected request must not certify service health.
 - Use `PaxmedStaticLogo` for entry forms and their headers; shared raster faces keep these screens consistent without loading the live-logo engines.
 - Share entry platform branding through `EntryPlatformFooter` and its raster asset with the homepage footer to avoid visual drift; use `EntryBackdrop` for entry scenery, and entry profile selection never grants roles.
+- Use separate symbol and wordmark crops of the shared platform raster in the homepage footer so both brands can share symbol height and wordmark baseline without stretching.
 - Keep `/paciente...` screens as prop-driven, network-free visual components under `src/components/paciente/`; the Manager owns real authentication and supplies the final legal term.
 - Keep the owner-approved bilingual access term, explicit version and source links in `termo-nascimento.ts`; preserve `textoTermo` overrides so Manager can persist the accepted version without coupling the visual modal to network calls.
 - Use `PaxcareEntryBrand` inside patient panels and patient demonstration gates only; keep `PacienteShell` and professional entry branding unchanged to separate the patient identity from the shared site header.
