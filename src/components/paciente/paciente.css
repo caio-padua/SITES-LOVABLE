@@ -34,9 +34,7 @@
 .pax-pac-care-identity { margin: 0; max-width: 100%; color: var(--muted-foreground); font-size: 0.65rem; line-height: 1.5; letter-spacing: 0; }
 .pax-pac-care-brand--subscription { gap: 0.65rem; }
 .pax-pac-care-brand--subscription .pax-pac-care-tagline { color: var(--paxmed-champagne-top); font-size: 1.25rem; line-height: 1.4; }
-.pax-pac-care-app { margin: 0.25rem 0 0; color: var(--foreground); font-size: 0.9375rem; font-weight: 500; line-height: 1.5; }
-.pax-pac-care-description { margin: 0; max-width: 27rem; color: var(--foreground); font-size: 0.8125rem; line-height: 1.65; }
-.pax-pac-care-subscription { margin: 0; max-width: 27rem; color: var(--paxmed-champagne-mid); font-size: 0.75rem; line-height: 1.6; }
+.pax-pac-care-summary { margin: 0.1rem 0 0; max-width: 30rem; color: var(--foreground); font-size: 0.8125rem; line-height: 1.7; }
 
 .pax-pac-title {
   margin: 0.75rem 0 0;
