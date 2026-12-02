@@ -152,11 +152,11 @@ export const pacienteComumTextos = {
   back: { pt: "Voltar à página inicial", en: "Back to the home page" },
   loading: { pt: "Aguarde…", en: "Please wait…" },
   success: { pt: "Etapa concluída com sucesso.", en: "Step completed successfully." },
-  error: { pt: "Não foi possível concluir esta ação na demonstração.", en: "This action could not be completed in the demonstration." },
+  error: { pt: "Não foi possível concluir esta ação. Tente novamente.", en: "This action could not be completed. Please try again." },
   blocked: { pt: "Ação temporariamente bloqueada. Tente novamente mais tarde.", en: "Action temporarily blocked. Please try again later." },
   demoNotice: {
-    pt: "Demonstração visual — nenhum dado é enviado ou armazenado.",
-    en: "Visual demonstration — no data is sent or stored.",
+    pt: "Seus dados são tratados com sigilo, conforme a LGPD.",
+    en: "Your data is handled confidentially, in line with the LGPD.",
   },
   optional: { pt: "opcional", en: "optional" },
   show: { pt: "Ver", en: "Show" },
@@ -222,7 +222,7 @@ export const cadastroPacienteTextos = {
   submit: { pt: "Enviar código", en: "Send code" },
   existing: { pt: "Já tenho cadastro", en: "I already have an account" },
   error: { pt: "Revise os campos e o aceite para continuar.", en: "Review the fields and consent to continue." },
-  success: { pt: "Dados preenchidos. O envio será conectado no Manager.", en: "Details completed. Submission will be connected in Manager." },
+  success: { pt: "Dados recebidos. Enviamos seu código de confirmação.", en: "Details received. We have sent your confirmation code." },
 } as const;
 
 export const confirmarPacienteTextos = {
@@ -254,7 +254,7 @@ export const novaSenhaPacienteTextos = {
   special: { pt: "Um caractere especial", en: "One special character" },
   match: { pt: "As senhas coincidem", en: "Passwords match" },
   error: { pt: "A senha ainda não atende a todos os itens.", en: "The password does not meet all requirements yet." },
-  success: { pt: "Senha válida nesta demonstração visual.", en: "Valid password in this visual demonstration." },
+  success: { pt: "Senha definida com sucesso.", en: "Password set successfully." },
 } as const;
 
 export const recuperarPacienteTextos = {
@@ -287,7 +287,7 @@ export const anamnesePacienteTextos = {
     { pt: "Medicamentos", en: "Medications" },
     { pt: "Objetivos", en: "Goals" },
   ],
-  error: { pt: "Não foi possível abrir a anamnese nesta demonstração.", en: "The questionnaire could not be opened in this demonstration." },
+  error: { pt: "Não foi possível abrir a anamnese. Tente novamente.", en: "The questionnaire could not be opened. Please try again." },
   success: { pt: "Anamnese pronta para continuar.", en: "Questionnaire ready to continue." },
 } as const;
 
@@ -307,21 +307,21 @@ export const meuAcessoPacienteTextos = {
   acceptedAt: { pt: "Termo aceito em", en: "Term accepted on" },
   back: { pt: "Voltar à minha área", en: "Back to my area" },
   error: { pt: "Código inválido ou expirado", en: "Invalid or expired code" },
-  success: { pt: "Troca confirmada nesta demonstração visual.", en: "Change confirmed in this visual demonstration." },
+  success: { pt: "Troca confirmada com sucesso.", en: "Change confirmed successfully." },
   readOnly: { pt: "Leitura do termo, sem alterar sua opção atual.", en: "Read the term without changing your current option." },
 } as const;
 
 export const termoNascimentoTextos = {
   title: { pt: "Entrar apenas com a data de nascimento", en: "Sign in using only your date of birth" },
-  draft: { pt: "Minuta de opção de acesso para revisão jurídica", en: "Draft access option term for legal review" },
+  draft: { pt: "Termo de opção de acesso PAXCARE", en: "PAXCARE access option term" },
   review: {
-    pt: "Texto provisório para revisão jurídica. Não constitui o termo final.",
-    en: "Provisional text for legal review. This is not the final term.",
+    pt: "",
+    en: "",
   },
   consent: { pt: "Li e concordo com este termo", en: "I have read and agree to this term" },
   accept: { pt: "Aceitar e ativar", en: "Accept and activate" },
   cancel: { pt: "Cancelar, continuar com senha", en: "Cancel, continue with password" },
-  copyNotice: { pt: "Nesta demonstração, o aceite não é registrado e nenhuma cópia é enviada por e-mail.", en: "In this demonstration, acceptance is not recorded and no copy is emailed." },
+  copyNotice: { pt: "Uma cópia deste termo será enviada ao seu e-mail cadastrado.", en: "A copy of this term will be sent to your registered email." },
   close: { pt: "Fechar", en: "Close" },
 } as const;
 

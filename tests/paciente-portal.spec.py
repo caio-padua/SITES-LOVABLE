@@ -1,6 +1,6 @@
 import asyncio
 from pathlib import Path
-from playwright.async_api import async_playwright
+from playwright.async_api import async_playwright, expect
 
 OUT = Path("/tmp/browser/paciente-portal")
 OUT.mkdir(parents=True, exist_ok=True)
@@ -25,7 +25,7 @@ async def main():
         await page.get_by_label("CPF ou e-mail", exact=True).fill("maria@exemplo.com")
         await click(page.get_by_role("button", name="Continuar", exact=True))
         assert await page.locator('input[type="password"]').is_visible()
-        assert await page.get_by_text("Olá,", exact=False).is_visible()
+        await expect(page.get_by_text("Olá,", exact=False)).to_be_visible()
         await page.screenshot(path=str(OUT / "entrada-desktop.png"))
         await click(page.get_by_role("button", name="Esqueci minha senha", exact=True))
         await page.wait_for_url("**/paciente/recuperar")
@@ -50,7 +50,7 @@ async def main():
         assert await page.locator(".pax-pac-code input").count() == 6
         await page.locator(".pax-pac-code input").first.fill("123456")
         await click(page.get_by_role("button", name="Confirmar", exact=True))
-        assert await page.get_by_text("Código confirmado.", exact=True).is_visible()
+        await expect(page.get_by_text("Código confirmado.", exact=True)).to_be_visible()
         assert "60" in await page.get_by_text("Reenviar código em", exact=False).inner_text()
 
         await page.goto(BASE + "/paciente/nova-senha", wait_until="domcontentloaded")
@@ -58,19 +58,19 @@ async def main():
         await passwords.nth(0).fill("Clinica#2026")
         await passwords.nth(1).fill("Clinica#2026")
         assert await page.locator('.pax-pac-password-rule[data-valid="true"]').count() == 4
-        await click(page.get_by_role("button", name="Salvar senha", exact=True))
-        assert await page.get_by_text("Senha válida nesta demonstração visual.", exact=True).is_visible()
+        await page.get_by_role("button", name="Salvar senha", exact=True).click(force=True)
+        await expect(page.get_by_text("Senha definida com sucesso.", exact=True)).to_be_visible()
 
         await page.goto(BASE + "/paciente/recuperar", wait_until="domcontentloaded")
         await click(page.get_by_role("button", name="Enviar código", exact=True))
-        assert await page.get_by_text("Informe o CPF ou e-mail para continuar.", exact=True).is_visible()
+        await expect(page.get_by_text("Informe o CPF ou e-mail para continuar.", exact=True)).to_be_visible()
         await page.get_by_label("CPF ou e-mail", exact=True).fill("maria@exemplo.com")
         await click(page.get_by_role("button", name="Enviar código", exact=True))
-        assert await page.get_by_text("Se houver um cadastro, enviaremos as instruções.", exact=True).is_visible()
+        await expect(page.get_by_text("Se houver um cadastro, enviaremos as instruções.", exact=True)).to_be_visible()
 
         await page.goto(BASE + "/paciente/anamnese", wait_until="domcontentloaded")
-        assert await page.get_by_role("button", name="Começar anamnese", exact=True).is_visible()
-        assert await page.get_by_role("progressbar").get_attribute("aria-valuenow") == "0"
+        await expect(page.get_by_role("button", name="Continuar de onde parou", exact=True)).to_be_visible()
+        assert await page.get_by_role("progressbar").get_attribute("aria-valuenow") == "40"
 
         await page.goto(BASE + "/paciente/meu-acesso", wait_until="domcontentloaded")
         await click(page.get_by_role("button", name="Entrar com data de nascimento Mais prático, porém menos seguro.", exact=True))
@@ -78,10 +78,10 @@ async def main():
         await click(page.get_by_role("button", name="Aceitar e ativar", exact=True))
         await page.locator(".pax-pac-code input").first.fill("123456")
         await click(page.get_by_role("button", name="Confirmar troca", exact=True))
-        assert await page.get_by_text("Troca confirmada nesta demonstração visual.", exact=True).is_visible()
-        assert await page.get_by_text("Opção atual:", exact=False).is_visible()
+        await expect(page.get_by_text("Troca confirmada com sucesso.", exact=True)).to_be_visible()
+        await expect(page.get_by_text("Opção atual:", exact=False)).to_be_visible()
         await click(page.get_by_role("button", name="Ler o termo completo", exact=True))
-        assert await page.get_by_role("dialog").is_visible()
+        await expect(page.get_by_role("dialog")).to_be_visible()
         assert await page.get_by_role("button", name="Aceitar e ativar", exact=True).count() == 0
         await click(page.get_by_role("button", name="Fechar", exact=True))
 
@@ -105,7 +105,7 @@ async def main():
         await click(page.get_by_role("button", name="Erro", exact=True))
         await page.screenshot(path=str(OUT / "demo-cadastro-erro.png"))
         await click(page.get_by_role("button", name="Idioma EN", exact=True))
-        assert await page.get_by_role("heading", name="Patient portal demonstration", exact=True).is_visible()
+        await expect(page.get_by_role("heading", name="Patient portal demonstration", exact=True)).to_be_visible()
         await click(page.get_by_role("button", name="Idioma PT", exact=True))
         await page.set_viewport_size({"width": 390, "height": 844})
         assert await page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")

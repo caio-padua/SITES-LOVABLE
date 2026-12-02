@@ -37,7 +37,8 @@ export function EstadoPaciente({ estado, idioma, erro, sucesso, bloqueado }: {
 }
 
 export function AvisoDemonstracao({ idioma }: { idioma: Idioma }) {
-  return <p className="pax-pac-demo-note">{texto(pacienteComumTextos.demoNotice, idioma)}</p>;
+  void idioma;
+  return null;
 }
 
 export function RegrasSenhaVisuais({ idioma, regras, titulo, itens }: {
