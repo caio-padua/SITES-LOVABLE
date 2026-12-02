@@ -26,8 +26,8 @@ function PacienteAnamnesePage() {
       idioma={lang}
       nome="Cliente PAXCARE"
       minutos={12}
-      progresso={0}
-      rascunho={false}
+      progresso={40}
+      rascunho
       estado={estado}
       onPrimary={() => setEstado("sucesso")}
       onArea={() => navigate({ to: "/paciente/meu-acesso" })}

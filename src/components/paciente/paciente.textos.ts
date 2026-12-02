@@ -276,10 +276,17 @@ export const anamnesePacienteTextos = {
   continue: { pt: "Continuar de onde parou", en: "Continue where you left off" },
   myArea: { pt: "Ir para minha área", en: "Go to my area" },
   privacy: {
-    pt: "Suas respostas são informações de saúde e devem ser tratadas com privacidade.",
-    en: "Your answers are health information and must be treated privately.",
+    pt: "Suas respostas são dados de saúde e serão tratadas com sigilo, conforme a LGPD (Lei nº 13.709/2018).",
+    en: "Your answers are health data and will be handled confidentially, in accordance with Brazil's LGPD (Law No. 13,709/2018).",
   },
   progress: { pt: "Progresso da anamnese", en: "Questionnaire progress" },
+  steps: [
+    { pt: "Dados pessoais", en: "Personal details" },
+    { pt: "Histórico", en: "History" },
+    { pt: "Hábitos", en: "Habits" },
+    { pt: "Medicamentos", en: "Medications" },
+    { pt: "Objetivos", en: "Goals" },
+  ],
   error: { pt: "Não foi possível abrir a anamnese nesta demonstração.", en: "The questionnaire could not be opened in this demonstration." },
   success: { pt: "Anamnese pronta para continuar.", en: "Questionnaire ready to continue." },
 } as const;

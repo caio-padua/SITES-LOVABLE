@@ -311,3 +311,32 @@
 
 .pax-pac-title-sub { margin: 0.35rem 0 0; color: var(--muted-foreground); font-size: 0.72rem; letter-spacing: 0.28em; text-transform: uppercase; text-align: center; }
 .pax-pac-care-identity span { text-wrap: balance; }
+
+/* Ritmo vertical equidistante (anamnese) */
+.pax-pac-card--ritmo { --ritmo: 1.35rem; }
+.pax-pac-card--ritmo .pax-pac-care-brand { gap: 0; margin: 0; }
+.pax-pac-card--ritmo .pax-pac-care-wordmark { margin-bottom: 0.2rem; }
+.pax-pac-card--ritmo .pax-pac-care-tagline { font-size: 1.3rem; letter-spacing: 0.06em; font-style: italic; color: var(--paxmed-champagne-top); }
+.pax-pac-card--ritmo .pax-pac-care-identity { margin: var(--ritmo) 0 0; padding: 0.7rem 1.4rem; gap: 0.2rem; opacity: 1; border-top: 1px solid color-mix(in srgb, var(--gold) 22%, transparent); border-bottom: 1px solid color-mix(in srgb, var(--gold) 22%, transparent); }
+.pax-pac-card--ritmo .pax-pac-care-identity > span:last-child { color: var(--muted-foreground); }
+.pax-pac-card--ritmo .pax-pac-title { margin-top: var(--ritmo); line-height: 1.05; }
+.pax-pac-card--ritmo .pax-pac-title-sub { margin-top: 0.3rem; color: var(--paxmed-champagne-mid); }
+.pax-pac-rule-even { margin-top: var(--ritmo); margin-bottom: var(--ritmo); }
+.pax-pac-anam-hello { margin-bottom: var(--ritmo); }
+.pax-pac-anam-progress { padding: 1.1rem 1.2rem 1rem; border: 1px solid color-mix(in srgb, var(--gold) 20%, transparent); border-radius: 0.75rem; background: color-mix(in srgb, var(--background) 45%, transparent); }
+.pax-pac-progress-value { color: var(--paxmed-champagne-top); font-family: var(--font-serif); font-size: 1.1rem; }
+.pax-pac-card--ritmo .pax-pac-progress { height: 0.4rem; }
+.pax-pac-card--ritmo .pax-pac-progress > span { background: var(--paxmed-champagne-brushed); box-shadow: 0 0 12px color-mix(in srgb, var(--paxmed-champagne-mid) 55%, transparent); }
+.pax-pac-steps { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.4rem; margin: 0.9rem 0 0; padding: 0; list-style: none; }
+.pax-pac-step { display: flex; flex-direction: column; align-items: center; gap: 0.35rem; min-width: 0; text-align: center; }
+.pax-pac-step-dot { display: grid; place-items: center; width: 1.6rem; height: 1.6rem; border-radius: 999px; font-size: 0.7rem; border: 1px solid color-mix(in srgb, var(--muted-foreground) 45%, transparent); color: var(--muted-foreground); }
+.pax-pac-step-name { font-size: 0.66rem; line-height: 1.25; color: var(--muted-foreground); overflow-wrap: anywhere; }
+.pax-pac-step--done .pax-pac-step-dot { background: var(--paxmed-champagne-brushed); border-color: transparent; color: var(--background); font-weight: 600; }
+.pax-pac-step--current .pax-pac-step-dot { border-color: var(--paxmed-champagne-mid); color: var(--paxmed-champagne-top); box-shadow: 0 0 0 3px color-mix(in srgb, var(--paxmed-champagne-mid) 22%, transparent); }
+.pax-pac-step--done .pax-pac-step-name, .pax-pac-step--current .pax-pac-step-name { color: var(--foreground); }
+.pax-pac-card--ritmo .pax-pac-progress-label { align-items: baseline; }
+@media (max-width: 480px) {
+  .pax-pac-anam-progress { padding: 1rem 0.7rem 0.9rem; }
+  .pax-pac-steps { gap: 0.15rem; }
+  .pax-pac-step-name { font-size: 0.56rem; overflow-wrap: normal; letter-spacing: -0.01em; }
+}
