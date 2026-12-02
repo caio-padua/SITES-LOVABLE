@@ -1,6 +1,7 @@
 import { EntryBackdrop } from "@/components/EntryBackdrop";
 import { EntryPlatformFooter } from "@/components/EntryPlatformFooter";
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { LangSwitcher } from "@/components/LangSwitcher";
 import { useEffect, useMemo, useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
 import { toast } from "sonner";
@@ -86,7 +87,14 @@ function SignIn() {
   return (
     <section className="parxis-app parxis-login-page relative min-h-screen flex flex-col text-foreground">
       <EntryBackdrop />
-      <div className="relative z-10 flex flex-1 items-center justify-center px-6 py-20">
+      <header className="paxmed-top-veil relative z-20 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-4 sm:px-6 md:px-10 py-5 sm:py-6">
+        <Link to="/" className="flex min-w-0 items-center gap-2 sm:gap-3 group"><PaxmedStaticLogo /></Link>
+        <div className="flex items-center gap-3">
+          <Link to="/" className="hidden md:inline-flex text-[11px] uppercase tracking-[0.32em] text-foreground/80 hover:text-[color:var(--gold)] transition-colors">← Voltar ao site</Link>
+          <LangSwitcher />
+        </div>
+      </header>
+      <div className="relative z-10 flex flex-1 items-center justify-center px-6 py-10">
       <div className="w-full max-w-md parxis-login-card rounded-lg p-10">
         <PaxmedStaticLogo className="justify-center mb-6" />
         <p className="text-[10px] uppercase tracking-[0.42em] text-[color:var(--gold)] mb-4 text-center">
@@ -174,6 +182,13 @@ function LeadsPanel({ onSignOut }: { onSignOut: () => void }) {
   return (
     <section className="parxis-app parxis-login-page relative min-h-screen flex flex-col text-foreground">
     <EntryBackdrop />
+      <header className="paxmed-top-veil relative z-20 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-4 sm:px-6 md:px-10 py-5 sm:py-6">
+        <Link to="/" className="flex min-w-0 items-center gap-2 sm:gap-3 group"><PaxmedStaticLogo /></Link>
+        <div className="flex items-center gap-3">
+          <Link to="/" className="hidden md:inline-flex text-[11px] uppercase tracking-[0.32em] text-foreground/80 hover:text-[color:var(--gold)] transition-colors">← Voltar ao site</Link>
+          <LangSwitcher />
+        </div>
+      </header>
     <div className="relative z-10 mx-auto w-full max-w-7xl flex-1 px-6 lg:px-10 py-14">
       <header className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-10">
         <div>
