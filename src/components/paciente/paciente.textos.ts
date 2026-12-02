@@ -306,7 +306,7 @@ export const meuAcessoPacienteTextos = {
 
 export const termoNascimentoTextos = {
   title: { pt: "Entrar apenas com a data de nascimento", en: "Sign in using only your date of birth" },
-  draft: { pt: "Texto jurídico será inserido aqui", en: "Legal text will be inserted here" },
+  draft: { pt: "Minuta de opção de acesso para revisão jurídica", en: "Draft access option term for legal review" },
   review: {
     pt: "Texto provisório para revisão jurídica. Não constitui o termo final.",
     en: "Provisional text for legal review. This is not the final term.",
@@ -314,7 +314,7 @@ export const termoNascimentoTextos = {
   consent: { pt: "Li e concordo com este termo", en: "I have read and agree to this term" },
   accept: { pt: "Aceitar e ativar", en: "Accept and activate" },
   cancel: { pt: "Cancelar, continuar com senha", en: "Cancel, continue with password" },
-  copyNotice: { pt: "Enviaremos uma cópia deste termo para o seu e-mail.", en: "We will send a copy of this term to your email." },
+  copyNotice: { pt: "Nesta demonstração, o aceite não é registrado e nenhuma cópia é enviada por e-mail.", en: "In this demonstration, acceptance is not recorded and no copy is emailed." },
   close: { pt: "Fechar", en: "Close" },
 } as const;
 

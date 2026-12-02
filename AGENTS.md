@@ -15,3 +15,4 @@
 - Use `PaxmedStaticLogo` for entry forms and their headers; shared raster faces keep these screens consistent without loading the live-logo engines.
 - Share entry platform branding through `EntryPlatformFooter` and auxiliary entry scenery through `EntryBackdrop` to avoid visual drift; entry profile selection never grants roles.
 - Keep `/paciente...` screens as prop-driven, network-free visual components under `src/components/paciente/`; the Manager owns real authentication and supplies the final legal term.
+- Keep the bilingual fallback access-term draft and source links in `termo-nascimento.ts`; preserve `textoTermo` overrides so the Manager can supply its approved version without coupling the visual modal to network calls.

@@ -3,6 +3,7 @@ import * as Dialog from "@radix-ui/react-dialog";
 import { X } from "lucide-react";
 import { pacienteComumTextos, termoNascimentoTextos, texto, type EstadoVisual, type Idioma } from "./paciente.textos";
 import { EstadoPaciente } from "./PacienteBasicos";
+import { termoNascimentoFontes, termoNascimentoMinuta } from "./termo-nascimento";
 
 export type TermoOpcaoNascimentoProps = {
   aberto: boolean;
@@ -43,7 +44,14 @@ export function TermoOpcaoNascimento({
           <div className="parxis-gold-rule w-16" />
           <Dialog.Description asChild>
             <div className="pax-pac-modal-body">
-              <p>{textoTermo ?? texto(textos.draft, idioma)}</p>
+              <p>{textoTermo ?? termoNascimentoMinuta[idioma]}</p>
+              {!textoTermo && (
+                <nav aria-label={idioma === "pt" ? "Fontes da minuta" : "Draft sources"} className="pax-pac-term-sources">
+                  {termoNascimentoFontes.map((fonte) => (
+                    <a key={fonte.url} href={fonte.url} target="_blank" rel="noopener noreferrer">{fonte.label}</a>
+                  ))}
+                </nav>
+              )}
             </div>
           </Dialog.Description>
           <p className="pax-pac-modal-review">{texto(textos.review, idioma)}</p>

@@ -234,7 +234,11 @@
 .pax-pac-modal-title { padding-right: 2rem; font-family: var(--font-serif); font-size: 1.8rem; line-height: 1.2; }
 .pax-pac-modal-close { position: absolute; top: 0.85rem; right: 0.85rem; min-width: 2.75rem; min-height: 2.75rem; color: var(--muted-foreground); }
 .pax-pac-modal-close:hover { color: var(--gold); }
-.pax-pac-modal-body { overflow-y: auto; min-height: 5rem; padding-right: 0.5rem; color: var(--foreground); font-size: 0.9rem; line-height: 1.65; white-space: pre-line; }
+.pax-pac-modal-body { overflow-y: auto; min-height: 0; flex: 1 1 auto; padding-right: 0.5rem; color: var(--foreground); font-size: 0.9rem; line-height: 1.65; white-space: pre-line; }
+.pax-pac-modal > :not(.pax-pac-modal-body) { flex-shrink: 0; }
+.pax-pac-term-sources { display: grid; gap: 0.5rem; margin-top: 1rem; white-space: normal; }
+.pax-pac-term-sources a { color: var(--gold); text-decoration: underline; text-underline-offset: 0.2rem; overflow-wrap: anywhere; }
+.pax-pac-term-sources a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
 .pax-pac-modal-review { color: var(--muted-foreground); font-size: 0.75rem; line-height: 1.5; }
 .pax-pac-modal-actions { display: grid; gap: 0.75rem; }
 .pax-pac-modal-notice { margin: 0; color: var(--muted-foreground); font-size: 0.75rem; line-height: 1.5; text-align: center; }
