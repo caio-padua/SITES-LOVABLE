@@ -4,6 +4,7 @@ import { CampoSenha } from "./CampoSenha";
 import { SelecaoCanal, SelecaoMetodoAcesso } from "./SelecaoPaciente";
 import { TermoOpcaoNascimento } from "./TermoOpcaoNascimento";
 import { mascaraCpf, mascaraNascimento, mascaraTelefone } from "./paciente.utils";
+import { formatName } from "@/lib/vitrine-gate";
 import {
   cadastroPacienteTextos,
   pacienteComumTextos,
@@ -71,7 +72,7 @@ export function CadastroPaciente({
     <PacienteCartao titulo={texto(t.title, idioma)} idioma={idioma} largo>
       <form className="pax-pac-form" aria-busy={estado === "carregando"} onSubmit={(event) => { event.preventDefault(); if (!desabilitado) onSubmit(); }} noValidate>
         <div className="pax-pac-form pax-pac-form--two">
-          <CampoTexto id="pax-pac-nome" rotulo={texto(t.fullName, idioma)} valor={dados.nome} onChange={(valor) => onDadosChange("nome", valor)} autoComplete="name" desabilitado={desabilitado} />
+          <CampoTexto id="pax-pac-nome" rotulo={texto(t.fullName, idioma)} valor={dados.nome} onChange={(valor) => onDadosChange("nome", formatName(valor))} autoComplete="name" desabilitado={desabilitado} />
           <CampoTexto id="pax-pac-cpf" rotulo={texto(t.cpf, idioma)} valor={dados.cpf} onChange={(valor) => onDadosChange("cpf", mascaraCpf(valor))} inputMode="numeric" placeholder="000.000.000-00" desabilitado={desabilitado} />
           <CampoTexto id="pax-pac-nascimento" rotulo={texto(t.birthDate, idioma)} valor={dados.nascimento} onChange={(valor) => onDadosChange("nascimento", mascaraNascimento(valor))} inputMode="numeric" autoComplete="bday" placeholder={idioma === "pt" ? "dd/mm/aaaa" : "dd/mm/yyyy"} desabilitado={desabilitado} />
           <CampoTexto id="pax-pac-email" rotulo={texto(t.email, idioma)} valor={dados.email} onChange={(valor) => onDadosChange("email", valor)} type="email" autoComplete="email" placeholder="voce@email.com" desabilitado={desabilitado} />

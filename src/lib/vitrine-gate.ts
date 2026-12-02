@@ -45,10 +45,35 @@ export function formatCnpj(v: string): string {
 
 export function formatPhone(v: string): string {
   const d = cleanDigits(v).slice(0, 11);
-  if (d.length > 10) {
-    return d.replace(/(\d{2})(\d{5})(\d{4})/, "($1) $2-$3");
-  }
-  return d.replace(/(\d{2})(\d{4})(\d{4})/, "($1) $2-$3");
+  if (!d) return "";
+  if (d.length <= 2) return `(${d}`;
+  const ddd = d.slice(0, 2);
+  const rest = d.slice(2);
+  const split = d.length > 10 ? 5 : 4;
+  if (rest.length <= split) return `(${ddd}) ${rest}`;
+  return `(${ddd}) ${rest.slice(0, split)}-${rest.slice(split)}`;
+}
+
+/** Telefone internacional: "+" seguido de até 15 dígitos (padrão E.164). */
+export function formatIntlPhone(v: string): string {
+  const d = cleanDigits(v).slice(0, 15);
+  return d ? `+${d}` : "+";
+}
+
+export function validateIntlPhone(v: string): boolean {
+  const d = cleanDigits(v);
+  return d.length >= 8 && d.length <= 15;
+}
+
+/** Nome em maiúsculas e sem acentos; aceita letras, espaço, apóstrofo, hífen e ponto. */
+export function formatName(v: string): string {
+  return v
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toUpperCase()
+    .replace(/[^A-Z '.\-]/g, "")
+    .replace(/ {2,}/g, " ")
+    .slice(0, 120);
 }
 
 function calcDvCpf(digits: number[]): boolean {

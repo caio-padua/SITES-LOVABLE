@@ -8,6 +8,9 @@ import {
   formatCpf,
   formatCnpj,
   formatPhone,
+  formatIntlPhone,
+  formatName,
+  validateIntlPhone,
   validateCpf,
   validateCnpj,
   validatePhone,
@@ -32,6 +35,7 @@ export function VitrineGate({ tipo, children, heading }: VitrineGateProps) {
   const [cpf, setCpf] = useState("");
   const [cnpj, setCnpj] = useState("");
   const [telefone, setTelefone] = useState("");
+  const [intl, setIntl] = useState(false);
   const [consent, setConsent] = useState(false);
   const [loading, setLoading] = useState(false);
   // Anti-spam invisível: honeypot + time-trap. Zero fricção para humanos.
@@ -70,7 +74,7 @@ export function VitrineGate({ tipo, children, heading }: VitrineGateProps) {
       toast.error(tr(c.toasts.cnpjInvalid, lang));
       return;
     }
-    if (!validatePhone(telefone)) {
+    if (!(intl ? validateIntlPhone(telefone) : validatePhone(telefone))) {
       toast.error(tr(c.toasts.phoneInvalid, lang));
       return;
     }
@@ -83,7 +87,7 @@ export function VitrineGate({ tipo, children, heading }: VitrineGateProps) {
       tipo,
       nome: nomeClean,
       cpf: formatCpf(cpf).replace(/\D/g, ""),
-      telefone: formatPhone(telefone).replace(/\D/g, ""),
+      telefone: intl ? `+${telefone.replace(/\D/g, "")}` : telefone.replace(/\D/g, ""),
       source: "paxmed-vitrine",
     };
     if (tipo === "clinica") {
@@ -189,7 +193,9 @@ export function VitrineGate({ tipo, children, heading }: VitrineGateProps) {
               autoComplete="name"
               required
               value={nome}
-              onChange={(e) => setNome(e.target.value)}
+              onChange={(e) => setNome(formatName(e.target.value))}
+              autoCapitalize="characters"
+              spellCheck={false}
               placeholder={tr(c.namePh, lang)}
               maxLength={120}
             />
@@ -245,11 +251,27 @@ export function VitrineGate({ tipo, children, heading }: VitrineGateProps) {
               autoComplete="tel"
               required
               value={telefone}
-              onChange={(e) => setTelefone(formatPhone(e.target.value))}
-              placeholder={tr(c.phonePh, lang)}
-              maxLength={15}
+              onChange={(e) => setTelefone(intl ? formatIntlPhone(e.target.value) : formatPhone(e.target.value))}
+              placeholder={intl ? "+351 912345678" : tr(c.phonePh, lang)}
+              maxLength={intl ? 16 : 15}
             />
           </div>
+          <button
+            type="button"
+            aria-pressed={intl}
+            onClick={(e) => {
+              e.preventDefault();
+              const next = !intl;
+              setIntl(next);
+              setTelefone(next ? "+" : "");
+            }}
+            className="mt-2 inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.22em] text-[color:var(--gold)] opacity-80 hover:opacity-100 transition-opacity"
+          >
+            <span aria-hidden className={`inline-block h-3 w-3 rounded-full border border-[color:var(--gold)] ${intl ? "bg-[color:var(--gold)]" : ""}`} />
+            {intl
+              ? (lang === "pt" ? "Usar número do Brasil (DDD)" : "Use Brazilian number")
+              : (lang === "pt" ? "Número internacional" : "International number")}
+          </button>
         </label>
 
         <label className="flex items-start gap-3 cursor-pointer group">
