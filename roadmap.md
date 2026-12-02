@@ -1,4 +1,5 @@
 # Revisão das assinaturas e textos — 02/12/2026
+- [x] Padronizar a faixa PADCON nas 15 entradas e subtelas, reutilizando as artes da vitrine e ampliando sua assinatura em 10%; conferido no celular/notebook e nos fluxos do paciente, sem publicar.
 - [x] Igualar alturas dos símbolos e base dos nomes no rodapé, reforçar discretamente PAXMED e reduzir a marca do topo em 10%; conferido em quatro tamanhos, preservando os efeitos.
 - [x] Harmonizar ouro escovado e proporções PADCON/PAXMED, com nome abaixo do símbolo no rodapé da vitrine.
 - [x] Revisar textos visíveis de todas as telas sem avisos de teste ou simulação; preservar funcionalidades.

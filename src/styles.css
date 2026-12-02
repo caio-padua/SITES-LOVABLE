@@ -6,19 +6,22 @@
 @custom-variant dark (&:is(.dark *));
 
 /* Compact platform signature with a shared center axis for all three lines. */
+.entry-platform-band { background: var(--obsidian); }
 .padcon-login-footer { gap: 12px; }
 .padcon-login-copy { color: var(--paxmed-champagne-mid); letter-spacing: 0; }
-.padcon-login-eyebrow { font-size: 6.4px; line-height: 1; }
+.padcon-login-eyebrow { font-size: 8px; line-height: 1.3; }
 .padcon-login-name { font-size: 14.4px; }
 .padcon-login-registered { font-size: 7.2px; }
 .padcon-login-platform { font-size: 12.8px; }
-.padcon-login-subtitle { font-size: 8px; line-height: 1; }
+.padcon-login-subtitle { font-size: 9px; line-height: 1.3; }
 .padcon-login-name, .padcon-login-platform {
   background: var(--paxmed-champagne-brushed);
   background-clip: text;
   color: transparent;
 }
-.padcon-login-image { height: 40px; }
+.padcon-login-image { height: 44px; width: 64px; gap: 4.4px; }
+.padcon-entry-symbol { height: 30.8px; width: auto; }
+.padcon-entry-wordmark { height: 8.8px; width: auto; }
 .entry-backdrop { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
 :root {
   --entry-gold-top: #C3B59D;
@@ -27,19 +30,20 @@
   --entry-gold-brushed: linear-gradient(180deg, var(--entry-gold-top), var(--entry-gold-mid) 52%, var(--entry-gold-deep));
 }
 @media (min-width: 640px) {
-  .padcon-login-eyebrow { font-size: 7.2px; }
+  .padcon-login-eyebrow { font-size: 9px; }
   .padcon-login-name { font-size: 16px; }
   .padcon-login-registered { font-size: 8px; }
   .padcon-login-platform { font-size: 14.4px; }
-  .padcon-login-subtitle { font-size: 8.8px; }
-  .padcon-login-image { height: 44px; }
+  .padcon-login-subtitle { font-size: 10px; }
+  .padcon-login-image { height: 48.4px; width: 70px; gap: 4.84px; }
+  .padcon-entry-symbol { height: 33.88px; }
+  .padcon-entry-wordmark { height: 9.68px; }
 }
 @media (min-width: 768px) {
   .padcon-login-footer { gap: 16px; }
   .padcon-login-name { font-size: 16px; }
   .padcon-login-platform { font-size: 14.4px; }
-  .padcon-login-subtitle { font-size: 8.8px; }
-  .padcon-login-image { height: 44px; }
+  .padcon-login-subtitle { font-size: 10px; }
 }
 
 /* ========== Atelier médico privado (ampolas + luxo clínico discreto) ========== */
