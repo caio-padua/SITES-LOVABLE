@@ -2368,6 +2368,6 @@ html[data-motion="reduce"] .paxmed-live-logo .tf-sweep { opacity: 0; }
 
 /* Model: translucent veil over the scenery instead of an opaque band */
 .entry-platform-veil {
-  background: linear-gradient(to bottom, color-mix(in oklab, var(--obsidian) 20%, transparent), color-mix(in oklab, var(--obsidian) 45%, transparent));
-  backdrop-filter: blur(6px) saturate(.75) brightness(.8) contrast(.9);
+  background: linear-gradient(to bottom, color-mix(in oklab, var(--obsidian) 5%, transparent), color-mix(in oklab, var(--obsidian) 22%, transparent));
+  backdrop-filter: blur(3px) saturate(.85) brightness(.9);
 }
