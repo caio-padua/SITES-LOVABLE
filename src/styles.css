@@ -2684,12 +2684,17 @@ html[data-motion="reduce"] .paxmed-live-logo .tf-sweep { opacity: 0; }
   .paxmed-login-brand-veil { height: 140px; }
 }
 
-/* Shared entry finish: luminous edges with a restrained, visible end fade. */
+/* Shared entry finish: luminous edges fading at a fixed pace, so tall and short panels match. */
 :root {
   --entry-frame-gradient: linear-gradient(180deg,
     var(--paxmed-champagne-top) 0%,
     color-mix(in oklab, var(--paxmed-champagne-top) 90%, var(--paxmed-champagne-mid)) 14%,
     var(--paxmed-champagne-mid) 56%,
+    color-mix(in oklab, var(--paxmed-champagne-mid) 55%, var(--paxmed-champagne-deep)) 100%);
+  --entry-panel-frame-gradient: linear-gradient(180deg,
+    var(--paxmed-champagne-top) 0%,
+    color-mix(in oklab, var(--paxmed-champagne-top) 90%, var(--paxmed-champagne-mid)) 54px,
+    var(--paxmed-champagne-mid) 212px,
     color-mix(in oklab, var(--paxmed-champagne-mid) 55%, var(--paxmed-champagne-deep)) 100%);
   --entry-panel-glass: oklch(.91 .012 85 / .23);
   --entry-panel-base: oklch(.23 .009 75 / .70);
@@ -2705,7 +2710,7 @@ html[data-motion="reduce"] .paxmed-live-logo .tf-sweep { opacity: 0; }
 .parxis-login-page .parxis-login-card,
 .parxis-login-page .parxis-cert-card { background: var(--entry-panel-gradient); }
 .parxis-login-page .parxis-login-card::before {
-  background: var(--entry-frame-gradient);
+  background: var(--entry-panel-frame-gradient);
   box-shadow: none;
 }
 .parxis-login-page .parxis-cert-chip,
