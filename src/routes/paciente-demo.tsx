@@ -28,10 +28,10 @@ import {
 
 export const Route = createFileRoute("/paciente-demo")({
   head: () => ({ meta: [
-    { title: "PAXCARE · Demonstração do portal do paciente" },
-    { name: "description", content: "Revisão visual bilíngue de todas as telas e estados do portal do paciente PAXCARE." },
-    { property: "og:title", content: "PAXCARE · Demonstração do portal do paciente" },
-    { property: "og:description", content: "Revisão visual bilíngue de todas as telas e estados do portal do paciente PAXCARE." },
+    { title: "PAXCARE · Portal completo do paciente" },
+    { name: "description", content: "Acesso bilíngue às telas do portal do paciente PAXCARE." },
+    { property: "og:title", content: "PAXCARE · Portal completo do paciente" },
+    { property: "og:description", content: "Acesso bilíngue às telas do portal do paciente PAXCARE." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "robots", content: "noindex, nofollow" },

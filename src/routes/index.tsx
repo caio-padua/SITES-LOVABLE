@@ -7,7 +7,7 @@ import { toast } from "sonner";
 import { useIsMobile } from "@/hooks/use-mobile";
 import parxisSymbolAsset from "@/assets/paxmed-symbol-hero-champagne.png.asset.json";
 import parxisWordmarkAsset from "@/assets/parxis-wordmark.png.asset.json";
-import padconLogoAsset from "@/assets/padcon-logo-cropped.png.asset.json";
+import padconLogoAsset from "@/assets/padcon-brushed-reference.png.asset.json";
 import paxmedSymbolFooterAsset from "@/assets/paxmed-symbol-complete.png.asset.json";
 import atelierWideAsset from "@/assets/parxis-atelier-wide-padcon.png.asset.json";
 import ampoulesWideAsset from "@/assets/parxis-ampoules-wide-padcon.png.asset.json";
@@ -1135,56 +1135,25 @@ function Footer() {
   return (
     <footer className="bg-[color:var(--obsidian)] py-20 relative z-10">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
-        {/* Brand row — each logo + wordmark pair locked to the same baseline/center midpoint */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-8 items-center pb-12 border-b border-[rgba(242,184,23,0.18)]">
-          {/* LEFT — PAXMED symbol on far left, text midpoint aligned to the logo's midpoint */}
-          <div className="flex items-center justify-center md:justify-start gap-5 md:gap-8 h-[110px] sm:h-[128px] md:h-[144px]">
-            <div className="h-[92px] sm:h-[108px] md:h-[124px] flex items-center justify-center shrink-0">
-              <img
-                src={paxmedSymbolFooterAsset.url}
-                alt="PAXMED"
-                className="h-full w-auto shrink-0 select-none object-contain"
-                draggable={false}
-              />
+        <div className="footer-brand-row grid grid-cols-1 md:grid-cols-2 gap-8 items-center pb-12 border-b border-border/20">
+          <div className="footer-brand-pair flex items-center justify-center md:justify-start">
+            <div className="footer-paxmed-art flex flex-col items-center shrink-0">
+              <img src={paxmedSymbolFooterAsset.url} alt="Símbolo PAXMED" className="footer-paxmed-symbol object-contain" draggable={false} />
+              <img src={paxmedWordmarkArt.url} alt="PAXMED" className="footer-paxmed-wordmark object-contain" draggable={false} />
             </div>
-            <div className="h-full flex flex-col items-center justify-center text-center leading-tight font-serif">
-              <div className="font-sans text-[8px] sm:text-[9px] uppercase tracking-[0.32em] text-muted-foreground/70 mb-2">
-                {lang === "pt" ? "Sistema de Inteligência Clínica" : "Clinical Intelligence System"}
-              </div>
-              <div className="font-serif font-semibold text-[18px] sm:text-[20px] md:text-[24px] tracking-[0.14em] bg-gradient-to-b from-[#F2E1B8] via-[#C9A96E] to-[#8C6E2E] bg-clip-text text-transparent drop-shadow-[0_1px_10px_rgba(201,169,110,0.35)] leading-none">
-                PAXMED<span className="align-super text-[9px] sm:text-[10px] ml-0.5 text-[#C9A96E]">®</span>
-              </div>
-              <div className="font-serif text-[10px] sm:text-[11px] md:text-[12px] tracking-[0.08em] text-[#C9A96E]/75 whitespace-nowrap mt-1">
-                Clinical Intelligence System
-              </div>
+            <div className="footer-brand-copy flex flex-col items-center justify-center text-center font-serif">
+              <div className="footer-brand-eyebrow font-sans uppercase">{lang === "pt" ? "Sistema de Inteligência Clínica" : "Clinical Intelligence System"}</div>
+              <div className="footer-brand-name font-semibold">PAXMED<span className="footer-brand-registered align-super">®</span></div>
+              <div className="footer-brand-subtitle italic">Clinical Intelligence System</div>
             </div>
           </div>
-          {/* RIGHT — PADCON symbol on far right, text midpoint aligned to the logo's midpoint */}
-          <div className="flex items-center justify-center md:justify-end gap-5 md:gap-8 h-[110px] sm:h-[128px] md:h-[144px]">
-            <div className="h-full flex flex-col items-center justify-center text-center leading-tight font-serif">
-              <div className="font-sans text-[8px] sm:text-[9px] uppercase tracking-[0.32em] text-muted-foreground/70 mb-2">
-                {lang === "pt" ? "Desenvolvido sob a Plataforma" : "Developed on the Platform"}
-              </div>
-              <div className="flex items-baseline justify-center gap-1.5">
-                <div className="font-serif font-semibold text-[18px] sm:text-[20px] md:text-[24px] tracking-[0.14em] bg-gradient-to-b from-[#F2E1B8] via-[#C9A96E] to-[#8C6E2E] bg-clip-text text-transparent drop-shadow-[0_1px_10px_rgba(201,169,110,0.35)] leading-none">
-                  PADCON<span className="align-super text-[9px] sm:text-[10px] ml-0.5 text-[#C9A96E]">®</span>
-                </div>
-                <div className="font-serif italic text-[16px] sm:text-[18px] md:text-[22px] tracking-[0.06em] bg-gradient-to-b from-[#F2E1B8] via-[#C9A96E] to-[#8C6E2E] bg-clip-text text-transparent leading-none">
-                  Platform
-                </div>
-              </div>
-              <div className="font-serif text-[10px] sm:text-[11px] md:text-[12px] tracking-[0.08em] text-[#C9A96E]/75 whitespace-nowrap mt-1">
-                Advanced Systems Architecture
-              </div>
+          <div className="footer-brand-pair flex items-center justify-center md:justify-end">
+            <div className="footer-brand-copy flex flex-col items-center justify-center text-center font-serif">
+              <div className="footer-brand-eyebrow font-sans uppercase">{lang === "pt" ? "Desenvolvido sob a Plataforma" : "Developed on the Platform"}</div>
+              <div className="footer-brand-name font-semibold">PADCON<span className="footer-brand-registered align-super">®</span> <em className="footer-brand-platform font-normal">Platform</em></div>
+              <div className="footer-brand-subtitle">Advanced Systems Architecture</div>
             </div>
-            <div className="h-[78px] sm:h-[92px] md:h-[106px] flex items-center justify-center shrink-0">
-              <img
-                src={padconLogoAsset.url}
-                alt="PADCON"
-                className="h-full w-auto shrink-0 select-none object-contain"
-                draggable={false}
-              />
-            </div>
+            <img src={padconLogoAsset.url} alt="PADCON" className="footer-padcon-art shrink-0 object-contain" draggable={false} />
           </div>
         </div>
 

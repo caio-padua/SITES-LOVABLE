@@ -11,16 +11,16 @@ const atelierMobileUrl = atelierMobileAsset.url;
 export const Route = createFileRoute("/demonstracao")({
   head: () => ({
     meta: [
-      { title: "PAXMED · Demonstração Privada" },
+      { title: "PAXMED · Acesso Privado" },
       {
         name: "description",
         content:
-          "Entrada privada para a demonstração do motor clínico PAXMED. Por convite e identificação.",
+          "Entrada privada do motor clínico PAXMED. Por convite e identificação.",
       },
-      { property: "og:title", content: "PAXMED · Demonstração Privada" },
+      { property: "og:title", content: "PAXMED · Acesso Privado" },
       {
         property: "og:description",
-        content: "Entrada privada para a demonstração do motor clínico PAXMED.",
+        content: "Entrada privada do motor clínico PAXMED.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

@@ -17,7 +17,7 @@ export const content = {
       circle: { en: "The Circle", pt: "O Círculo" },
       ecosystem: { en: "Ecosystem", pt: "Ecossistema" },
     } as Record<string, B>,
-    cta: { en: "Plans / Request a demo", pt: "Conhecer Planos / Solicitar Demonstração" },
+    cta: { en: "Plans / Request a presentation", pt: "Conhecer Planos / Solicitar Apresentação" },
     doctor: { en: "Clinic / Collaborator", pt: "Clínica / Colaborador" },
     collaborator: { en: "Client", pt: "Cliente" },
     a11y: {
@@ -40,7 +40,7 @@ export const content = {
       en: "From the first consultation to the definitive archive — no paper, no rework, no legal risk. A high-precision clinical engine, built with exclusivity for physicians and clinics who demand excellence.",
       pt: "Da primeira consulta ao arquivo definitivo — sem papel, sem retrabalho, sem risco jurídico. Um motor clínico de alta precisão, concebido com exclusividade para médicos e clínicas que exigem excelência.",
     },
-    ctaPrimary: { en: "Plans / Request a demo", pt: "Conhecer Planos / Solicitar Demonstração" },
+    ctaPrimary: { en: "Plans / Request a presentation", pt: "Conhecer Planos / Solicitar Apresentação" },
     ctaSecondary: { en: "About licensing", pt: "Sobre o licenciamento" },
     stats: [
       { k: { en: "100%", pt: "100%" }, v: { en: "digital & signed", pt: "digital e assinado" } },
@@ -279,11 +279,11 @@ export const content = {
       en: "Candidacies received after closing are considered only for the next cohort. Scarcity is not a sales strategy — it is the only way to preserve the experience and integrity of the Circle.",
       pt: "As candidaturas recebidas após o fechamento são avaliadas apenas para a próxima safra. A escassez não é estratégia de vendas — é a única maneira de preservar a experiência e a integridade do Círculo.",
     },
-    cta: { en: "Request a demo", pt: "Solicitar demonstração" },
+    cta: { en: "Request a presentation", pt: "Solicitar apresentação" },
   },
 
   cta: {
-    eyebrow: { en: "Demonstration Request", pt: "Solicitação de Demonstração" },
+    eyebrow: { en: "Presentation Request", pt: "Solicitação de Apresentação" },
     titlePre: { en: "A conversation ", pt: "Uma conversa " },
     titleGold: { en: "behind closed doors", pt: "à porta fechada" },
     titlePost: { en: ".", pt: "." },
@@ -374,19 +374,19 @@ export const content = {
 
   vitrine: {
     gate: {
-      eyebrow: { en: "Private demonstration", pt: "Demonstração privada" },
+      eyebrow: { en: "Private access", pt: "Acesso privado" },
       titlePre: { en: "The PAXMED experience is ", pt: "A experiência PAXMED é " },
       titleGold: { en: "by invitation", pt: "por convite" },
       titlePost: { en: ".", pt: "." },
       lead: {
-        en: "To enter the demonstration, identify yourself. The door opens once and stays open on this browser.",
-        pt: "Para entrar na demonstração, identifique-se. A porta abre uma vez e permanece aberta neste navegador.",
+        en: "To access PAXMED, identify yourself. The door opens once and stays open on this browser.",
+        pt: "Para acessar o PAXMED, identifique-se. A porta abre uma vez e permanece aberta neste navegador.",
       },
       chooseTitle: { en: "Choose your entrance", pt: "Escolha sua entrada" },
       patientCard: { en: "Client", pt: "Cliente" },
       clinicCard: { en: "Clinic / Collaborator", pt: "Clínica / Colaborador" },
       collaboratorCard: { en: "I am a collaborator", pt: "Sou colaborador" },
-      collaboratorLead: { en: "Access the clinical team demonstration.", pt: "Conheça a demonstração para a equipe da clínica." },
+      collaboratorLead: { en: "Access the clinical team experience.", pt: "Conheça a experiência da equipe da clínica." },
       patientLead: { en: "See how your clinical journey becomes simpler, safer and more elegant.", pt: "Veja como sua jornada clínica fica mais simples, segura e elegante." },
       clinicLead: { en: "See how the clinical engine operates prescriptions, protocols and documents.", pt: "Veja como o motor clínico opera prescrições, protocolos e documentos." },
       back: { en: "Back to the site", pt: "Voltar ao site" },
@@ -405,8 +405,8 @@ export const content = {
       patientTitle: { en: "Patient entrance", pt: "Entrada de paciente" },
       clinicTitle: { en: "Clinic entrance", pt: "Entrada de clínica" },
       consent: {
-        en: "I agree to be contacted about the PAXMED demonstration and to the processing of my data under LGPD.",
-        pt: "Concordo em ser contactado sobre a demonstração PAXMED e no tratamento dos meus dados conforme a LGPD.",
+        en: "I agree to be contacted about PAXMED and to the processing of my data under LGPD.",
+        pt: "Concordo em ser contactado sobre o PAXMED e no tratamento dos meus dados conforme a LGPD.",
       },
       toasts: {
         nameShort: { en: "Please provide your full name.", pt: "Informe o nome completo." },
@@ -414,7 +414,7 @@ export const content = {
         cnpjInvalid: { en: "Invalid CNPJ. Check the 14 digits.", pt: "CNPJ inválido. Confira os 14 dígitos." },
         phoneInvalid: { en: "Invalid phone. Use area code + number.", pt: "Telefone inválido. Use DDD + número." },
         consentRequired: { en: "You must accept the consent term to proceed.", pt: "É necessário aceitar o termo de consentimento para prosseguir." },
-        configError: { en: "The demonstration is not yet configured. Please try again later.", pt: "A demonstração ainda não está configurada. Tente novamente em breve." },
+        configError: { en: "Access is currently unavailable. Please try again later.", pt: "O acesso está indisponível no momento. Tente novamente em breve." },
         rateLimited: { en: "Too many attempts. Please wait 1 minute.", pt: "Muitas tentativas. Aguarde 1 minuto." },
         botDetected: {
           en: "Please take a moment and try again.",
@@ -425,13 +425,13 @@ export const content = {
     already: {
       title: { en: "You are already registered", pt: "Você já se registrou" },
       lead: {
-        en: "This browser has already been granted access. Continue to the demonstration or reset to try again on another device.",
-        pt: "Este navegador já teve acesso liberado. Continue para a demonstração ou limpe para tentar novamente em outro dispositivo.",
+        en: "This browser has already been granted access. Continue to your access or reset to try again on another device.",
+        pt: "Este navegador já teve acesso liberado. Continue para seu acesso ou limpe para tentar novamente em outro dispositivo.",
       },
       reset: { en: "Reset access on this device", pt: "Limpar acesso neste dispositivo" },
     },
     content: {
-      eyebrow: { en: "Welcome to the private demonstration", pt: "Bem-vindo à demonstração privada" },
+      eyebrow: { en: "Welcome to your private access", pt: "Bem-vindo ao seu acesso privado" },
       title: { en: "The Circle is open for you", pt: "O Círculo está aberto para você" },
       patient: {
         body: {
@@ -445,7 +445,7 @@ export const content = {
           en: "PAXMED turns your clinic into a maison: unified prescription, guided protocols, legally valid documents, laboratory evolution and a billing console with three scenarios. Everything in one screen, one decision at a time.",
           pt: "O PAXMED transforma sua clínica em uma maison: prescrição unificada, protocolos guiados, documentos com validade jurídica, evolução laboratorial e console de orçamento com três cenários. Tudo em uma tela, uma decisão de cada vez.",
         },
-        cta: { en: "Request a demo", pt: "Solicitar demonstração" },
+        cta: { en: "Request a presentation", pt: "Solicitar apresentação" },
       },
     },
   },

@@ -6,10 +6,10 @@ import { PaxmedStaticLogo } from "@/components/PaxmedStaticLogo";
 export const Route = createFileRoute("/demonstracao/")({
   head: () => ({
     meta: [
-      { title: "PAXMED · Escolha sua Demonstração" },
-      { name: "description", content: "Escolha a demonstração PAXMED para clínicas, colaboradores e clientes." },
-      { property: "og:title", content: "PAXMED · Escolha sua Demonstração" },
-      { property: "og:description", content: "Escolha a demonstração PAXMED para clínicas, colaboradores e clientes." },
+      { title: "PAXMED · Escolha sua Entrada" },
+      { name: "description", content: "Escolha sua entrada PAXMED para clínicas, colaboradores e clientes." },
+      { property: "og:title", content: "PAXMED · Escolha sua Entrada" },
+      { property: "og:description", content: "Escolha sua entrada PAXMED para clínicas, colaboradores e clientes." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],

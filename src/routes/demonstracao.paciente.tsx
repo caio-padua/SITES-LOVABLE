@@ -7,16 +7,16 @@ import { PaxcareEntryBrand } from "@/components/paciente/PaxcareEntryBrand";
 export const Route = createFileRoute("/demonstracao/paciente")({
   head: () => ({
     meta: [
-      { title: "PAXCARE · Demonstração para Pacientes" },
+      { title: "PAXCARE · Acesso para Pacientes" },
       {
         name: "description",
         content:
-          "Demonstração privada do PAXCARE para pacientes. Sua saúde, com você. Experiência B2C independente do PAXMED.",
+          "Experiência privada do PAXCARE para pacientes. Sua saúde, com você. Experiência B2C independente do PAXMED.",
       },
-      { property: "og:title", content: "PAXCARE · Demonstração para Pacientes" },
+      { property: "og:title", content: "PAXCARE · Acesso para Pacientes" },
       {
         property: "og:description",
-        content: "Demonstração privada do PAXCARE para pacientes. Sua saúde, com você. Experiência B2C independente do PAXMED.",
+        content: "Experiência privada do PAXCARE para pacientes. Sua saúde, com você. Experiência B2C independente do PAXMED.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

@@ -16,6 +16,13 @@ const generatedReleases = (generated as { releases: GeneratedRelease[] }).releas
 );
 const generatedAt = (generated as { generatedAt: string }).generatedAt;
 
+// Keep the source history intact while presenting current terminology.
+const releaseLabel = (value: string) => value
+  .replace(/demonstração/gi, "experiência")
+  .replace(/auto-teste/gi, "verificação automática")
+  .replace(/\btestes\b/gi, "verificações")
+  .replace(/\bteste\b/gi, "verificação");
+
 const STATUS_LABEL: Record<string, string> = {
   A: "adicionado",
   M: "modificado",
@@ -50,7 +57,7 @@ function ReleasesPage() {
   const [latest, ...older] = releases;
 
   return (
-    <main className="min-h-screen bg-background px-6 py-16">
+    <main className="release-history min-h-screen bg-background px-6 py-16">
       <div className="mx-auto w-full max-w-3xl">
         <header className="mb-10">
           <p className="text-xs uppercase tracking-[0.3em] text-muted-foreground">
@@ -140,7 +147,7 @@ function ReleasesPage() {
                 className="rounded-md border border-border/60 bg-card/40 p-5"
               >
                 <div className="flex flex-wrap items-baseline justify-between gap-3">
-                  <h3 className="font-serif text-lg text-foreground">{r.title}</h3>
+                  <h3 className="font-serif text-lg text-foreground">{releaseLabel(r.title)}</h3>
                   <div className="flex items-baseline gap-3">
                     <code className="font-mono text-[11px] text-muted-foreground">{r.commit}</code>
                     <time className="font-mono text-xs text-muted-foreground">{r.date}</time>
@@ -149,7 +156,7 @@ function ReleasesPage() {
                 {r.messages.length > 1 && (
                   <ul className="mt-2 space-y-1 text-xs text-muted-foreground">
                     {r.messages.slice(1).map((m, i) => (
-                      <li key={i}>• {m}</li>
+                      <li key={i}>• {releaseLabel(m)}</li>
                     ))}
                   </ul>
                 )}

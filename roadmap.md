@@ -1,3 +1,8 @@
+# Revisão das assinaturas e textos — 02/12/2026
+- [x] Harmonizar ouro escovado e proporções PADCON/PAXMED, com nome abaixo do símbolo no rodapé da vitrine.
+- [x] Revisar textos visíveis de todas as telas sem avisos de teste ou simulação; preservar funcionalidades.
+- [x] Conferir marcas e textos em 19 páginas no celular e notebook; fluxos do paciente e efeitos do cabeçalho verificados, sem publicar.
+
 # Identidade interna PAXCARE — 02/12/2026
 - [x] Conferir referência do projeto PAXCARE e preparar sua arte oficial para os painéis internos.
 - [x] Substituir a marca interna nas telas de paciente e demonstração, preservando PAXMED no topo, campos e acessos.

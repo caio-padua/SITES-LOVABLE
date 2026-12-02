@@ -4,10 +4,10 @@ import { useLang } from "@/contexts/LanguageContext";
 
 export const Route = createFileRoute("/demonstracao/colaborador")({
   head: () => ({ meta: [
-    { title: "PAXMED · Demonstração para Colaboradores" },
-    { name: "description", content: "Entrada da equipe clínica na demonstração PAXMED." },
-    { property: "og:title", content: "PAXMED · Demonstração para Colaboradores" },
-    { property: "og:description", content: "Demonstração PAXMED para colaboradores de clínicas." },
+    { title: "PAXMED · Acesso para Colaboradores" },
+    { name: "description", content: "Entrada da equipe clínica no PAXMED." },
+    { property: "og:title", content: "PAXMED · Acesso para Colaboradores" },
+    { property: "og:description", content: "Acesso PAXMED para colaboradores de clínicas." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary_large_image" },
   ] }),

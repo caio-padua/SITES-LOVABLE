@@ -39,7 +39,7 @@ function StatusPage() {
   const runningRef = useRef(false);
   const health = summarizeHealth(checks, running);
   const healthCopy = {
-    unchecked: { title: "Status dos serviços", detail: "Execute o auto-teste para verificar os serviços deste dispositivo.", label: "Não verificado" },
+    unchecked: { title: "Status dos serviços", detail: "Execute a verificação para verificar os serviços deste dispositivo.", label: "Não verificado" },
     checking: { title: "Verificando serviços", detail: "As verificações estão em andamento.", label: "Verificando" },
     healthy: { title: "Verificações concluídas", detail: "As verificações executadas tiveram sucesso; isso não valida login nem envio de formulários.", label: "Verificado" },
     degraded: { title: "Verificações com falhas", detail: "Uma ou mais verificações falharam. Consulte os resultados abaixo.", label: "Falhas detectadas" },
@@ -214,7 +214,7 @@ function StatusPage() {
             disabled={running}
             className="inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90 disabled:opacity-50"
           >
-            {running ? "Executando..." : "Executar auto-teste"}
+            {running ? "Executando..." : "Verificar serviços"}
           </button>
         </div>
 
@@ -260,7 +260,7 @@ function StatusPage() {
 
         {checks && (
           <div className="mt-6 rounded-md border border-border/60 bg-background/40 p-4">
-            <h2 className="text-sm font-semibold text-foreground">Resultado do auto-teste</h2>
+            <h2 className="text-sm font-semibold text-foreground">Resultado da verificação</h2>
             <ul className="mt-3 space-y-2 text-sm">
               {checks.map((c) => (
                 <li key={c.name} className="flex items-start justify-between gap-3">

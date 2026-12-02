@@ -6,16 +6,16 @@ import { VitrineGate } from "@/components/VitrineGate";
 export const Route = createFileRoute("/demonstracao/clinica")({
   head: () => ({
     meta: [
-      { title: "PAXMED · Demonstração para Clínicas" },
+      { title: "PAXMED · Acesso para Clínicas" },
       {
         name: "description",
         content:
-          "Demonstração privada do PAXMED para clínicas. Veja como o motor clínico opera prescrições, protocolos e documentos.",
+          "Experiência privada do PAXMED para clínicas. Veja como o motor clínico opera prescrições, protocolos e documentos.",
       },
-      { property: "og:title", content: "PAXMED · Demonstração para Clínicas" },
+      { property: "og:title", content: "PAXMED · Acesso para Clínicas" },
       {
         property: "og:description",
-        content: "Demonstração privada do PAXMED para clínicas.",
+        content: "Experiência privada do PAXMED para clínicas.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

@@ -133,8 +133,8 @@ export const profissionalTextos = {
     en: "Contact administrator",
   },
   demo: {
-    pt: "Modo demonstração — conexão com o sistema ainda não configurada.",
-    en: "Demo mode — system connection not configured.",
+    pt: "Acesso indisponível no momento. Tente novamente mais tarde.",
+    en: "Access is currently unavailable. Please try again later.",
   },
   trust: [
     { pt: "Contas criadas pelo administrador · sem cadastro público", en: "Accounts created by the administrator · no public sign-up" },
@@ -326,11 +326,11 @@ export const termoNascimentoTextos = {
 } as const;
 
 export const demonstracaoPacienteTextos = {
-  eyebrow: { pt: "Revisão visual", en: "Visual review" },
-  title: { pt: "Demonstração do portal do paciente", en: "Patient portal demonstration" },
+  eyebrow: { pt: "Seu acesso", en: "Your access" },
+  title: { pt: "Portal do paciente", en: "Patient portal" },
   lead: {
-    pt: "Escolha uma tela e um estado. Todos os dados são fictícios; nenhuma ação faz chamadas de rede.",
-    en: "Choose a screen and a state. All data is fictional; no action makes network calls.",
+    pt: "Sua saúde, com você.",
+    en: "Your health, with you.",
   },
   screen: { pt: "Tela", en: "Screen" },
   state: { pt: "Estado", en: "State" },

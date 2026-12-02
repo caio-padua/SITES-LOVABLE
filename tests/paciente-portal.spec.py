@@ -86,7 +86,7 @@ async def main():
         await click(page.get_by_role("button", name="Fechar", exact=True))
 
         await page.goto(BASE + "/paciente-demo", wait_until="domcontentloaded")
-        await page.get_by_role("heading", name="Demonstração do portal do paciente", exact=True).wait_for()
+        await page.get_by_role("heading", name="Portal do paciente", exact=True).wait_for()
         telas = ["Entrada", "Primeiro acesso", "Confirmar código", "Nova senha", "Recuperar acesso", "Início da anamnese", "Meu acesso", "Pop-up do termo"]
         estados = ["Normal", "Erro", "Carregando", "Sucesso", "Bloqueado"]
         for tela in telas:
@@ -105,7 +105,7 @@ async def main():
         await click(page.get_by_role("button", name="Erro", exact=True))
         await page.screenshot(path=str(OUT / "demo-cadastro-erro.png"))
         await click(page.get_by_role("button", name="Idioma EN", exact=True))
-        await expect(page.get_by_role("heading", name="Patient portal demonstration", exact=True)).to_be_visible()
+        await expect(page.get_by_role("heading", name="Patient portal", exact=True)).to_be_visible()
         await click(page.get_by_role("button", name="Idioma PT", exact=True))
         await page.set_viewport_size({"width": 390, "height": 844})
         assert await page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")

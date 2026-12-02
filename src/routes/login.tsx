@@ -306,7 +306,7 @@ function LoginPage() {
       return;
     }
     if (!API_CONFIGURED) {
-      toast.info(lang === "pt" ? "Modo demonstração" : "Demo mode", {
+      toast.info(lang === "pt" ? "Acesso indisponível" : "Access unavailable", {
         description:
           lang === "pt"
             ? "A conexão com o sistema ainda não foi configurada. Nenhum dado foi enviado."

@@ -18,7 +18,7 @@
   background-clip: text;
   color: transparent;
 }
-.padcon-login-image { height: 44px; }
+.padcon-login-image { height: 40px; }
 .entry-backdrop { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
 :root {
   --entry-gold-top: #C3B59D;
@@ -32,14 +32,14 @@
   .padcon-login-registered { font-size: 8px; }
   .padcon-login-platform { font-size: 14.4px; }
   .padcon-login-subtitle { font-size: 8.8px; }
-  .padcon-login-image { height: 50px; }
+  .padcon-login-image { height: 44px; }
 }
 @media (min-width: 768px) {
   .padcon-login-footer { gap: 16px; }
   .padcon-login-name { font-size: 16px; }
   .padcon-login-platform { font-size: 14.4px; }
   .padcon-login-subtitle { font-size: 8.8px; }
-  .padcon-login-image { height: 50px; }
+  .padcon-login-image { height: 44px; }
 }
 
 /* ========== Atelier médico privado (ampolas + luxo clínico discreto) ========== */
@@ -2336,3 +2336,29 @@ html[data-motion="reduce"] .paxmed-live-logo *::before,
 html[data-motion="reduce"] .paxmed-live-logo *::after { animation: none !important; }
 html[data-motion="reduce"] .paxmed-live-logo .tf-flash { display: none; }
 html[data-motion="reduce"] .paxmed-live-logo .tf-sweep { opacity: 0; }
+
+/* Balanced raster signatures; artwork keeps its intrinsic proportions. */
+.footer-brand-pair { gap: 20px; min-height: 92px; }
+.release-history code { overflow-wrap: anywhere; min-width: 0; }
+.release-history h2, .release-history h3 { overflow-wrap: anywhere; min-width: 0; }
+.release-history div.flex { flex-wrap: wrap; }
+.footer-paxmed-art { width: 94px; gap: 6px; }
+.footer-paxmed-symbol { width: 68px; height: 68px; }
+.footer-paxmed-wordmark { width: 94px; height: auto; }
+.footer-padcon-art { width: auto; height: 90px; }
+.footer-brand-copy { gap: 6px; color: var(--paxmed-champagne-mid); }
+.footer-brand-eyebrow { max-width: 185px; font-size: 9px; line-height: 1.4; letter-spacing: 0; }
+.footer-brand-name { font-size: 20px; line-height: 1.1; background: var(--paxmed-champagne-brushed); background-clip: text; color: transparent; }
+.footer-brand-registered { font-size: 9px; margin-left: 2px; }
+.footer-brand-platform { font-size: 18px; }
+.footer-brand-subtitle { font-size: 11px; line-height: 1.3; }
+@media (max-width: 639px) {
+  .footer-brand-pair { gap: 16px; min-height: 80px; }
+  .footer-paxmed-art { width: 80px; gap: 5px; }
+  .footer-paxmed-symbol { width: 58px; height: 58px; }
+  .footer-paxmed-wordmark { width: 80px; }
+  .footer-padcon-art { height: 76px; }
+  .footer-brand-name { font-size: 18px; }
+  .footer-brand-platform { font-size: 16px; }
+  .footer-brand-subtitle { font-size: 10px; }
+}

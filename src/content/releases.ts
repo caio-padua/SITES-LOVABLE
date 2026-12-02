@@ -29,10 +29,10 @@ export const releases: ReleaseEntry[] = [
   {
     version: "v1.7.0",
     date: "2026-07-26",
-    title: "Página /status e auto-teste",
+    title: "Página /status e verificação de serviços",
     changes: [
       "Nova rota /status com verificação de rota, ambiente e timestamp",
-      "Botão de auto-teste para Home, Login, favicon, CSS e runtime JS",
+      "Botão de verificação para Home, Login, favicon, CSS e runtime JS",
     ],
   },
   {
