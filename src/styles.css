@@ -7,14 +7,14 @@
 
 /* Compact platform signature with a shared center axis for all three lines. */
 .padcon-login-footer { gap: 12px; }
-.padcon-login-copy { color: var(--entry-gold-mid); letter-spacing: 0; }
+.padcon-login-copy { color: var(--paxmed-champagne-mid); letter-spacing: 0; }
 .padcon-login-eyebrow { font-size: 6.4px; line-height: 1; }
 .padcon-login-name { font-size: 14.4px; }
 .padcon-login-registered { font-size: 7.2px; }
 .padcon-login-platform { font-size: 12.8px; }
 .padcon-login-subtitle { font-size: 8px; line-height: 1; }
 .padcon-login-name, .padcon-login-platform {
-  background: var(--entry-gold-brushed);
+  background: var(--paxmed-champagne-brushed);
   background-clip: text;
   color: transparent;
 }

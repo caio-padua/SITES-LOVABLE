@@ -1,4 +1,4 @@
-import padconAsset from "@/assets/padcon-login-muted.png.asset.json";
+import padconAsset from "@/assets/padcon-entry-paxmed-gold.png.asset.json";
 import { useLang } from "@/contexts/LanguageContext";
 
 export function EntryPlatformFooter() {
