@@ -1,4 +1,4 @@
-import { AvisoDemonstracao, AvisoPrivacidade, EstadoPaciente, PacienteCartao } from "./PacienteBasicos";
+import { AvisoPrivacidade, EstadoPaciente, PacienteCartao } from "./PacienteBasicos";
 import { anamnesePacienteTextos, pacienteComumTextos, texto, type EstadoVisual, type Idioma } from "./paciente.textos";
 
 export function AnamnesePaciente({ idioma, nome, minutos, progresso, rascunho, estado = "normal", onPrimary, onArea }: {
@@ -15,8 +15,7 @@ export function AnamnesePaciente({ idioma, nome, minutos, progresso, rascunho, e
   const desabilitado = estado === "carregando" || estado === "bloqueado";
   const progressoSeguro = Math.min(100, Math.max(0, progresso));
   return (
-    <PacienteCartao titulo={texto(t.title, idioma)} idioma={idioma}>
-      <AvisoDemonstracao idioma={idioma} />
+    <PacienteCartao titulo={texto(t.title, idioma)} idioma={idioma} tituloDestaque>
       <p className="pax-pac-lead">{texto(t.hello, idioma)} <strong>{nome}</strong></p>
       <p className="pax-pac-lead mt-4">{texto(t.summaryBefore, idioma)} {minutos} {texto(t.summaryAfter, idioma)}</p>
       <div className="mt-8">

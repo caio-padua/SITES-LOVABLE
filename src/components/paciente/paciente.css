@@ -31,7 +31,9 @@
 .pax-pac-care-brand { display: flex; flex-direction: column; align-items: center; gap: 0.4rem; margin: 0 auto 0.5rem; text-align: center; }
 .pax-pac-care-wordmark { display: block; height: 2.05rem; width: auto; max-width: 100%; object-fit: contain; }
 .pax-pac-care-tagline { margin: 0; color: var(--paxmed-champagne-mid); font-family: var(--font-serif); font-size: 1rem; line-height: 1.3; }
-.pax-pac-care-identity { margin: 0; max-width: 100%; color: var(--muted-foreground); font-size: 0.65rem; line-height: 1.5; letter-spacing: 0; }
+.pax-pac-care-identity { margin: 0.15rem 0 0; max-width: 26rem; color: var(--foreground); opacity: 0.85; font-size: 0.72rem; line-height: 1.55; letter-spacing: 0.04em; display: flex; flex-direction: column; align-items: center; gap: 0.1rem; }
+.pax-pac-care-identity-lead { color: var(--paxmed-champagne-top); font-family: var(--font-serif); font-size: 0.95rem; letter-spacing: 0.02em; }
+.pax-pac-care-tagline { color: var(--paxmed-champagne-top); }
 .pax-pac-care-brand--subscription { gap: 0.65rem; }
 .pax-pac-care-brand--subscription .pax-pac-care-tagline { color: var(--paxmed-champagne-top); font-size: 1.25rem; line-height: 1.4; }
 .pax-pac-care-summary { margin: 0.1rem 0 0; max-width: 30rem; color: var(--foreground); font-size: 0.8125rem; line-height: 1.7; }
@@ -43,6 +45,16 @@
   font-size: 2.25rem;
   line-height: 1.15;
   text-align: center;
+}
+
+.pax-pac-card .pax-pac-title.pax-pac-title--destaque {
+  font-size: clamp(2.75rem, 6.5vw, 3.75rem);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  background: linear-gradient(180deg, var(--paxmed-champagne-top), var(--paxmed-champagne-mid) 70%, var(--paxmed-champagne-deep));
+  background-clip: text;
+  color: transparent;
+  text-shadow: none;
 }
 
 .pax-pac-lead {

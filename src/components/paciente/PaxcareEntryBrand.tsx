@@ -13,7 +13,7 @@ export function PaxcareEntryBrand({ idioma, modeloAssinatura = false }: { idioma
             ? " Empresa B2C independente, sem vínculos com clínicas ou com o PAXMED — seus exames, inclusive os de outros médicos, e o seu prontuário reunidos em um só lugar."
             : " An independent B2C company, with no ties to clinics or to PAXMED — your test results, including those from other doctors, and your medical records, together in one place."}
         </p>
-      ) : <p className="pax-pac-care-identity">{idioma === "pt" ? "Cuidado pessoal · B2C independente do PAXMED" : "Personal care · B2C independent of PAXMED"}</p>}
+      ) : <p className="pax-pac-care-identity"><span className="pax-pac-care-identity-lead">{idioma === "pt" ? "Seu app de cuidado pessoal" : "Your personal care app"}</span><span>{idioma === "pt" ? "B2C · sem vínculo com clínicas ou com o PAXMED" : "B2C · no ties to clinics or to PAXMED"}</span></p>}
     </div>
   );
 }

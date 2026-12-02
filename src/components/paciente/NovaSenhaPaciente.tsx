@@ -1,4 +1,4 @@
-import { AvisoDemonstracao, EstadoPaciente, PacienteCartao, RegrasSenhaVisuais } from "./PacienteBasicos";
+import { EstadoPaciente, PacienteCartao, RegrasSenhaVisuais } from "./PacienteBasicos";
 import { CampoSenha } from "./CampoSenha";
 import { novaSenhaPacienteTextos, pacienteComumTextos, texto, type EstadoVisual, type Idioma } from "./paciente.textos";
 import { verificarRegrasSenha } from "./paciente.utils";
@@ -17,7 +17,6 @@ export function NovaSenhaPaciente({ idioma, senha, confirmacao, estado = "normal
   const regras = verificarRegrasSenha(senha, confirmacao);
   return (
     <PacienteCartao titulo={texto(t.title, idioma)} idioma={idioma}>
-      <AvisoDemonstracao idioma={idioma} />
       <p className="pax-pac-lead">{texto(t.lead, idioma)}</p>
       <form className="pax-pac-form mt-6" onSubmit={(event) => { event.preventDefault(); if (!desabilitado) onSubmit(); }} noValidate>
         <CampoSenha idioma={idioma} rotulo={texto(t.password, idioma)} valor={senha} onChange={onSenhaChange} autoComplete="new-password" desabilitado={desabilitado} />

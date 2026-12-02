@@ -1,4 +1,4 @@
-import { AvisoDemonstracao, EstadoPaciente, PacienteCartao } from "./PacienteBasicos";
+import { EstadoPaciente, PacienteCartao } from "./PacienteBasicos";
 import { SelecaoCanal } from "./SelecaoPaciente";
 import { pacienteComumTextos, recuperarPacienteTextos, texto, type CanalCodigo, type EstadoVisual, type Idioma } from "./paciente.textos";
 
@@ -16,7 +16,6 @@ export function RecuperarPaciente({ idioma, identificador, canal, estado = "norm
   const desabilitado = estado === "carregando" || estado === "bloqueado";
   return (
     <PacienteCartao titulo={texto(t.title, idioma)} idioma={idioma}>
-      <AvisoDemonstracao idioma={idioma} />
       <form className="pax-pac-form" onSubmit={(event) => { event.preventDefault(); if (!desabilitado) onSubmit(); }} noValidate>
         <label className="block" htmlFor="pax-pac-recuperar-identificador">
           <span className="pax-pac-label">{texto(t.identifier, idioma)}</span>

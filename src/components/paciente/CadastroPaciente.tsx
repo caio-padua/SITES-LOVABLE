@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { AvisoDemonstracao, EstadoPaciente, PacienteCartao } from "./PacienteBasicos";
+import { EstadoPaciente, PacienteCartao } from "./PacienteBasicos";
 import { CampoSenha } from "./CampoSenha";
 import { SelecaoCanal, SelecaoMetodoAcesso } from "./SelecaoPaciente";
 import { TermoOpcaoNascimento } from "./TermoOpcaoNascimento";
@@ -69,7 +69,6 @@ export function CadastroPaciente({
 
   return (
     <PacienteCartao titulo={texto(t.title, idioma)} idioma={idioma} largo>
-      <AvisoDemonstracao idioma={idioma} />
       <form className="pax-pac-form" aria-busy={estado === "carregando"} onSubmit={(event) => { event.preventDefault(); if (!desabilitado) onSubmit(); }} noValidate>
         <div className="pax-pac-form pax-pac-form--two">
           <CampoTexto id="pax-pac-nome" rotulo={texto(t.fullName, idioma)} valor={dados.nome} onChange={(valor) => onDadosChange("nome", valor)} autoComplete="name" desabilitado={desabilitado} />

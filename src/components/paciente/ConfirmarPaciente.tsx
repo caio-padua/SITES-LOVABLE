@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { AvisoDemonstracao, EstadoPaciente, PacienteCartao } from "./PacienteBasicos";
+import { EstadoPaciente, PacienteCartao } from "./PacienteBasicos";
 import { CodigoAcesso } from "./CodigoAcesso";
 import { SelecaoCanal } from "./SelecaoPaciente";
 import { confirmarPacienteTextos, pacienteComumTextos, texto, type CanalCodigo, type EstadoVisual, type Idioma } from "./paciente.textos";
@@ -25,7 +25,6 @@ export function ConfirmarPaciente({ idioma, codigo, canal, estado = "normal", on
 
   return (
     <PacienteCartao titulo={texto(t.title, idioma)} idioma={idioma}>
-      <AvisoDemonstracao idioma={idioma} />
       <p className="pax-pac-lead">{texto(t.sent, idioma)} <strong>{texto(pacienteComumTextos.channels[canal], idioma)}</strong>.</p>
       <form aria-busy={estado === "carregando"} onSubmit={(event) => { event.preventDefault(); if (!desabilitado) onConfirm(); }} noValidate>
         <CodigoAcesso idioma={idioma} valor={codigo} onChange={onCodigoChange} desabilitado={desabilitado} />

@@ -1,4 +1,4 @@
-import { AvisoDemonstracao, EstadoPaciente, PacienteCartao } from "./PacienteBasicos";
+import { EstadoPaciente, PacienteCartao } from "./PacienteBasicos";
 import { CampoSenha } from "./CampoSenha";
 import { CartoesSegurancaPaxmed } from "./CartoesSegurancaPaxmed";
 import { mascaraNascimento } from "./paciente.utils";
@@ -57,7 +57,6 @@ export function EntradaPaciente({
   return (
     <>
       <PacienteCartao titulo={texto(t.title, idioma)} idioma={idioma} modeloAssinatura={modeloAssinatura}>
-        <AvisoDemonstracao idioma={idioma} />
         {etapa === 2 && <p className="pax-pac-lead">{texto(t.welcome, idioma)} <strong>{nome}</strong></p>}
         <form
           className="pax-pac-form mt-6"

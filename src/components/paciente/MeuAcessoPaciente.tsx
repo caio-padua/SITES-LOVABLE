@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { AvisoDemonstracao, EstadoPaciente, PacienteCartao } from "./PacienteBasicos";
+import { EstadoPaciente, PacienteCartao } from "./PacienteBasicos";
 import { CodigoAcesso } from "./CodigoAcesso";
 import { SelecaoMetodoAcesso } from "./SelecaoPaciente";
 import { TermoOpcaoNascimento } from "./TermoOpcaoNascimento";
@@ -30,7 +30,6 @@ export function MeuAcessoPaciente({ idioma, metodoAtual, metodoSelecionado, term
 
   return (
     <PacienteCartao titulo={texto(t.title, idioma)} idioma={idioma} largo>
-      <AvisoDemonstracao idioma={idioma} />
       <SelecaoMetodoAcesso
         idioma={idioma}
         valor={metodoSelecionado}
