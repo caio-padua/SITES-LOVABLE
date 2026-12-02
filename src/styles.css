@@ -2756,3 +2756,16 @@ html[data-motion="reduce"] .paxmed-live-logo .tf-sweep { opacity: 0; }
 .parxis-login-page .parxis-login-field > button { color: var(--entry-field-ink); }
 .parxis-login-page .pax-pac-code input { font-size: 1.75rem; }
 .parxis-login-page .parxis-login-field input:disabled { color: var(--entry-field-placeholder); }
+
+/* Painel administrativo autenticado: mesmo campo e painel das entradas */
+.parxis-login-page .paxmed-entry-static { animation: none; }
+.parxis-login-page .paxmed-entry-search {
+  background: var(--entry-field-gradient);
+  color: var(--entry-field-ink);
+  caret-color: var(--entry-field-ink);
+  font-family: var(--entry-field-font);
+  box-shadow: var(--entry-field-shadow);
+  border: 1px solid color-mix(in oklab, var(--paxmed-champagne-mid) 70%, transparent);
+}
+.parxis-login-page .paxmed-entry-search::placeholder { color: var(--entry-field-placeholder); }
+.parxis-login-page .paxmed-entry-search:focus-visible { outline: 2px solid var(--paxmed-champagne-top); outline-offset: 2px; }

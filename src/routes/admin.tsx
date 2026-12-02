@@ -172,7 +172,9 @@ function LeadsPanel({ onSignOut }: { onSignOut: () => void }) {
   }
 
   return (
-    <section className="mx-auto max-w-7xl px-6 lg:px-10 py-14">
+    <section className="parxis-app parxis-login-page relative min-h-screen flex flex-col text-foreground">
+    <EntryBackdrop />
+    <div className="relative z-10 mx-auto w-full max-w-7xl flex-1 px-6 lg:px-10 py-14">
       <header className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-10">
         <div>
           <p className="text-[10px] uppercase tracking-[0.42em] text-[color:var(--gold)] mb-3">PAXMED · Painel</p>
@@ -183,7 +185,7 @@ function LeadsPanel({ onSignOut }: { onSignOut: () => void }) {
           <input
             value={q} onChange={(e) => setQ(e.target.value)}
             placeholder="Buscar por nome, clínica, especialidade…"
-            className="bg-transparent border border-[rgba(242,184,23,0.35)] rounded-full px-5 py-2.5 text-sm focus:outline-none focus:border-[color:var(--gold)] min-w-[280px]"
+            className="paxmed-entry-search rounded-full px-5 py-2.5 text-sm focus:outline-none min-w-[280px]"
           />
           <button onClick={exportCsv}
             className="px-5 py-2.5 rounded-full text-[10px] uppercase tracking-[0.28em] text-[color:var(--gold)] border border-[rgba(242,184,23,0.35)] hover:bg-[rgba(242,184,23,0.06)] transition-colors">
@@ -203,7 +205,7 @@ function LeadsPanel({ onSignOut }: { onSignOut: () => void }) {
       {loading ? (
         <p className="text-sm text-muted-foreground">Carregando leads…</p>
       ) : filtered.length === 0 ? (
-        <div className="parxis-card rounded-lg p-16 text-center">
+        <div className="parxis-login-card paxmed-entry-static rounded-lg p-16 text-center">
           <p className="font-serif text-2xl mb-2">Nenhum lead ainda.</p>
           <p className="text-sm text-muted-foreground">
             Assim que uma clínica solicitar acesso pelo site, ela aparece aqui.
@@ -212,7 +214,7 @@ function LeadsPanel({ onSignOut }: { onSignOut: () => void }) {
       ) : (
         <div className="grid gap-4">
           {filtered.map((l) => (
-            <article key={l.id} className="parxis-card rounded-lg p-6 md:p-8">
+            <article key={l.id} className="parxis-login-card paxmed-entry-static rounded-lg p-6 md:p-8">
               <div className="flex flex-wrap items-start justify-between gap-4">
                 <div>
                   <h3 className="font-serif text-xl">{l.nome}</h3>
@@ -246,6 +248,8 @@ function LeadsPanel({ onSignOut }: { onSignOut: () => void }) {
           ))}
         </div>
       )}
+    </div>
+    <EntryPlatformFooter />
     </section>
   );
 }
