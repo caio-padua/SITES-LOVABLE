@@ -135,7 +135,7 @@ function LoginDiagPage() {
         <Button onClick={() => void run()} disabled={running}><RefreshCw className={running ? "animate-spin" : ""} />{running ? "Verificando…" : "Verificar acesso"}</Button>
       </div>
       <p className="mt-3 text-sm text-muted-foreground">Informar o usuário permite consultar o bloqueio temporário de tentativas neste dispositivo.</p>
-      <section className="mt-6" aria-label="Resultados do diagnóstico" aria-live="polite">{(rows ?? []).map(r => <TechnicalRow key={r.name} name={r.name} detail={r.detail} explanation={technicalExplanation(r.name)} ok={r.ok} />)}{rows === null && <p className="py-8 text-muted-foreground">Consultando as informações…</p>}</section>
+      <section className="technical-panel mt-6" aria-label="Resultados do diagnóstico" aria-live="polite"><h2 className="technical-panel-title">Configuração e sessão</h2>{(rows ?? []).map(r => <TechnicalRow key={r.name} name={r.name} detail={r.detail} explanation={technicalExplanation(r.name)} ok={r.ok} />)}{rows === null && <p className="py-8 text-muted-foreground">Consultando as informações…</p>}</section>
       <p className="mt-6 border-l-2 border-primary pl-4 text-sm leading-relaxed text-muted-foreground">O código req identifica uma consulta para localizar seus registros técnicos. Compartilhe somente as informações necessárias com a equipe responsável; nunca envie senha ou chave de sessão.</p>
     </TechnicalShell>
   );

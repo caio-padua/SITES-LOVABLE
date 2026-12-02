@@ -2591,3 +2591,48 @@ html[data-motion="reduce"] .paxmed-live-logo .tf-sweep { opacity: 0; }
 .paxmed-technical .release-history li { min-width: 0; }
 .paxmed-technical .release-history .flex { flex-wrap: wrap; }
 @media (prefers-reduced-motion: reduce) { .paxmed-technical .animate-spin { animation: none; } }
+
+/* Bounded instrument panels and tactile raised controls. */
+.paxmed-technical {
+  --technical-panel-shadow: 0 3px 10px color-mix(in oklab, var(--foreground) 8%, transparent);
+  --technical-raised-shadow: inset 0 1px 0 var(--card), inset 0 -2px 0 color-mix(in oklab, var(--foreground) 14%, transparent), 0 3px 0 color-mix(in oklab, var(--foreground) 16%, transparent), 0 5px 8px color-mix(in oklab, var(--foreground) 10%, transparent);
+  --technical-inset-shadow: inset 0 2px 4px color-mix(in oklab, var(--foreground) 22%, transparent);
+}
+.technical-panel,
+.paxmed-technical .technical-toolbar,
+.paxmed-technical .technical-summary {
+  border: 1px solid var(--input);
+  border-radius: 6px;
+  background: var(--card);
+  padding: 22px 24px;
+  box-shadow: var(--technical-panel-shadow);
+}
+.paxmed-technical .technical-summary { border-left: 4px solid var(--primary); }
+.technical-panel-title { font-family: var(--font-serif); font-size: 23px; margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
+.technical-panel .technical-row:last-child { border-bottom: 0; padding-bottom: 0; }
+.technical-panel .technical-value { background: var(--muted); border: 1px solid var(--border); border-radius: 4px; padding: 10px 12px; align-self: start; }
+.paxmed-technical button,
+.paxmed-technical a[data-slot],
+.paxmed-technical a.inline-flex {
+  border: 1px solid var(--input);
+  box-shadow: var(--technical-raised-shadow);
+  min-height: 36px;
+  transition: box-shadow .15s ease, transform .15s ease;
+}
+.paxmed-technical button:active,
+.paxmed-technical a.inline-flex:active,
+.paxmed-technical .technical-nav a[aria-current="page"] {
+  box-shadow: var(--technical-inset-shadow);
+  transform: translateY(2px);
+}
+.paxmed-technical .release-history > section:first-child,
+.paxmed-technical .release-history li > div,
+.paxmed-technical .release-history > section > ol > li {
+  border-color: var(--input);
+  background: var(--card);
+  box-shadow: var(--technical-panel-shadow);
+}
+@media (max-width: 639px) {
+  .technical-panel, .paxmed-technical .technical-toolbar, .paxmed-technical .technical-summary { padding: 18px 16px; }
+  .paxmed-technical .technical-toolbar > label { flex-basis: 100%; }
+}

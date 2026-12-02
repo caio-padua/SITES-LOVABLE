@@ -206,12 +206,13 @@ function StatusPage() {
         <h2 className="mt-2 font-serif text-2xl">{healthCopy.title}</h2><p className="mt-2 text-sm leading-relaxed text-muted-foreground">{healthCopy.detail}</p>
         {lastRefresh && <p className="mt-3 font-mono text-xs text-muted-foreground">Atualizado às {lastRefresh.toLocaleTimeString("pt-BR")} · há {secondsAgo}s</p>}
       </section>
-      <section className="mt-8" aria-label="Contexto da verificação">
+      <section className="technical-panel mt-8" aria-label="Contexto da verificação">
+        <h2 className="technical-panel-title">Contexto da verificação</h2>
         <TechnicalRow name="Rota carregada" detail={pathname} explanation="É o endereço desta tela dentro do site." />
         <TechnicalRow name="Ambiente" detail={import.meta.env.MODE} explanation="Indica a configuração em execução; development identifica a prévia de desenvolvimento." />
         <TechnicalRow name="Página aberta em" detail={timestamp ?? "—"} explanation="Horário local em que esta página foi aberta, não o horário da última consulta." />
       </section>
-      {checks && <section className="mt-10" aria-label="Resultados das verificações"><h2 className="font-serif text-2xl mb-2">Leitura por serviço</h2><p className="text-sm text-muted-foreground mb-2">HTTP é o código de resposta; ms é o tempo em milissegundos. Um código 200 indica resposta bem-sucedida à consulta específica.</p>{checks.map(c => <TechnicalRow key={c.name} name={c.name} detail={`${c.detail}${typeof c.ms === "number" ? ` · ${c.ms}ms` : ""}`} explanation={technicalExplanation(c.name)} ok={c.ok} />)}</section>}
+      {checks && <section className="technical-panel mt-8" aria-label="Resultados das verificações"><h2 className="technical-panel-title">Leitura por serviço</h2><p className="text-sm text-muted-foreground mb-2">HTTP é o código de resposta; ms é o tempo em milissegundos. Um código 200 indica resposta bem-sucedida à consulta específica.</p>{checks.map(c => <TechnicalRow key={c.name} name={c.name} detail={`${c.detail}${typeof c.ms === "number" ? ` · ${c.ms}ms` : ""}`} explanation={technicalExplanation(c.name)} ok={c.ok} />)}</section>}
     </TechnicalShell>
   );
 }
