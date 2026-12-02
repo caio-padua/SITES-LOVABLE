@@ -331,3 +331,65 @@
 @media (max-width: 480px) { .pax-pac-anam-progress { padding: 1rem 0.9rem; } }
 .pax-pac-care-brand .pax-pac-care-summary { margin: var(--ritmo) 0 0; padding: 0.8rem 1.2rem; border-top: 1px solid color-mix(in srgb, var(--gold) 22%, transparent); border-bottom: 1px solid color-mix(in srgb, var(--gold) 22%, transparent); }
 .pax-pac-care-brand--subscription .pax-pac-care-tagline { font-size: 1.3rem; }
+
+/* Legibilidade reforçada (pacientes idosos) */
+.pax-pac-modal-overlay { background: color-mix(in srgb, var(--background) 55%, transparent); }
+.pax-pac-modal {
+  background: linear-gradient(180deg, oklch(0.27 0.018 75), oklch(0.22 0.014 70));
+  border-color: color-mix(in srgb, var(--gold) 70%, transparent);
+}
+.pax-pac-modal-body {
+  padding: 1rem 1.1rem;
+  border: 1px solid color-mix(in srgb, var(--gold) 35%, transparent);
+  border-radius: 0.6rem;
+  background: oklch(0.31 0.02 75);
+  color: oklch(0.96 0.01 85);
+  font-size: 1rem;
+}
+.pax-pac-modal-review, .pax-pac-modal-notice { color: oklch(0.86 0.02 85); font-size: 0.85rem; }
+.pax-pac-modal .pax-pac-check input { width: 1.6rem; height: 1.6rem; }
+
+/* Botões de escolha: relevo para cima quando livre, afundado quando escolhido */
+.pax-pac-option {
+  border: 1.5px solid color-mix(in srgb, var(--gold) 55%, transparent);
+  background: linear-gradient(180deg, oklch(0.30 0.02 75), oklch(0.20 0.014 70));
+  box-shadow:
+    inset 0 1px 0 color-mix(in srgb, var(--gold) 45%, transparent),
+    inset 0 -2px 0 oklch(0.1 0.01 70 / 0.6),
+    0 4px 10px -4px oklch(0 0 0 / 0.6);
+  cursor: pointer;
+  font-size: 1rem;
+}
+.pax-pac-option:hover { border-color: var(--gold); }
+.pax-pac-option[aria-pressed="true"], .pax-pac-option[aria-checked="true"] {
+  transform: translateY(1px);
+  border: 2px solid var(--gold);
+  background: linear-gradient(180deg, oklch(0.16 0.012 70), color-mix(in srgb, var(--gold) 18%, oklch(0.2 0.01 70)));
+  box-shadow:
+    inset 0 3px 7px oklch(0 0 0 / 0.75),
+    inset 0 -1px 0 color-mix(in srgb, var(--gold) 35%, transparent);
+  color: var(--gold);
+}
+.pax-pac-option[aria-pressed="true"]::after, .pax-pac-option[aria-checked="true"]::after {
+  content: "✓";
+  position: absolute; top: 0.5rem; right: 0.75rem;
+  color: var(--gold); font-weight: 700;
+}
+.pax-pac-option-description { color: oklch(0.85 0.02 85); font-size: 0.85rem; }
+
+/* Campos de texto e senha: contorno nítido */
+.pax-pac-input-wrap.parxis-login-field {
+  padding: 0;
+  border: 1.5px solid color-mix(in srgb, var(--gold) 65%, transparent);
+}
+.pax-pac-input-wrap.parxis-login-field:focus-within { border-color: var(--gold); outline: 2px solid color-mix(in srgb, var(--gold) 40%, transparent); outline-offset: 2px; }
+.pax-pac-input-wrap.parxis-login-field input { background: oklch(0.2 0.012 70); font-size: 1.1rem; }
+.pax-pac-input-wrap.parxis-login-field input::placeholder { color: oklch(0.75 0.02 85); }
+.pax-pac-input-action { color: var(--gold); font-weight: 600; }
+.pax-pac-label { font-size: 0.8rem; font-weight: 600; }
+
+/* Links como "Já tenho cadastro" e textos de apoio mais nítidos */
+.pax-pac-link { color: oklch(0.92 0.02 85); font-size: 0.95rem; text-decoration-color: var(--gold); }
+.pax-pac-check { font-size: 0.95rem; }
+.pax-pac-check input { width: 1.45rem; height: 1.45rem; }
+.pax-pac-option:hover:not([aria-pressed="true"]) { transform: none; }
