@@ -31,13 +31,24 @@ const STATUS_LABEL: Record<string, string> = {
   R: "renomeado",
   C: "copiado",
 };
+const STATUS_EXPLANATION: Record<string, string> = {
+  A: "Um novo arquivo foi incluído.",
+  M: "Um arquivo existente foi alterado.",
+  D: "O arquivo saiu desta versão do código.",
+  R: "O nome ou o local do arquivo mudou.",
+  C: "Uma cópia do arquivo foi criada.",
+};
 const STATUS_COLOR: Record<string, string> = {
   A: "technical-file-added",
   M: "technical-file-modified",
   D: "technical-file-removed",
   R: "technical-file-renamed",
-  C: "technical-file-renamed",
+  C: "technical-file-copied",
 };
+
+function FileBadge({ code }: { code: string }) {
+  return <span className="technical-file-badge" aria-label={`${code} — ${STATUS_LABEL[code] ?? "modificado"}`} title={STATUS_LABEL[code] ?? "modificado"}><span className="technical-file-letter">{code}</span><span aria-hidden className={`technical-file-swatch ${STATUS_COLOR[code] ?? STATUS_COLOR.M}`} /></span>;
+}
 
 export const Route = createFileRoute("/releases")({
   head: () => ({
@@ -116,6 +127,11 @@ function ReleasesPage() {
           <p className="mb-6 text-sm text-muted-foreground">
             Cada commit é um registro salvo no código. A lista abaixo reúne suas alterações e os arquivos envolvidos, para orientar a equipe responsável.
           </p>
+          <div className="technical-file-legend mb-6" aria-label="Legenda das alterações de arquivos">
+            <h3 className="font-medium text-sm mb-3">Legenda dos arquivos</h3>
+            <p className="text-sm text-muted-foreground mb-4">Arquivo é uma parte do código. A letra e a cor indicam o que mudou, não um botão de ação.</p>
+            <dl className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{Object.entries(STATUS_LABEL).map(([code, label]) => <div key={code} className="flex items-center gap-3"><FileBadge code={code} /><div><dt className="capitalize text-sm font-medium">{label}</dt><dd className="text-xs text-muted-foreground">{STATUS_EXPLANATION[code]}</dd></div></div>)}</dl>
+          </div>
           <ol className="space-y-4">
             {generatedReleases.map((r) => (
               <li
@@ -146,12 +162,7 @@ function ReleasesPage() {
                         const key = f.status[0] ?? "M";
                         return (
                           <li key={f.path} className="flex items-center gap-2 text-xs">
-                            <span
-                              className={`inline-block rounded border px-1.5 py-0.5 font-mono text-[9px] uppercase ${STATUS_COLOR[key] ?? STATUS_COLOR.M}`}
-                              title={STATUS_LABEL[key] ?? "modificado"}
-                            >
-                              {key}
-                            </span>
+                            <FileBadge code={key} />
                             <code className="font-mono text-foreground">{f.path}</code>
                           </li>
                         );

@@ -24,6 +24,26 @@ export function TechnicalShell({ title, description, section, children }: { titl
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground">{description}</p>
         </div>
         {children}
+        <aside className="technical-panel mt-8" aria-label="Glossário técnico">
+          <h2 className="technical-panel-title">Em palavras simples</h2>
+          <dl className="grid gap-x-8 gap-y-5 sm:grid-cols-2 lg:grid-cols-3">
+            {(section === "versoes" ? [
+              ["Versão / release", "Conjunto de alterações agrupadas em uma etapa de evolução."],
+              ["Commit", "Registro salvo de uma alteração no código, identificado por um código curto."],
+              ["Changelog", "Histórico que descreve as mudanças entre registros ou versões."],
+              ["Arquivo / caminho", "Parte do código e endereço da pasta onde ela está organizada."],
+              ["Referência", "Versão destacada no histórico; não confirma a versão publicada."],
+            ] : [
+              ["API / backend", "Canal de comunicação com o servidor que processa as solicitações."],
+              ["HTTP / ms", "Código de resposta da consulta e tempo em milissegundos."],
+              ["Health check", "Consulta específica que verifica se uma parte do serviço responde."],
+              ["Token / sessão", "Chave temporária que representa um acesso já realizado."],
+              ["Lockout / flags", "Bloqueio temporário de tentativas e opções que habilitam recursos."],
+              ["Request ID / req", "Identificador da consulta para encontrar o registro correspondente."],
+            ]).map(([term, meaning]) => <div key={term}><dt className="font-medium text-sm">{term}</dt><dd className="mt-1 text-sm leading-relaxed text-muted-foreground">{meaning}</dd></div>)}
+          </dl>
+          {section !== "versoes" && <div className="flex flex-wrap gap-5 mt-6 pt-4 border-t border-border text-xs"><span className="flex items-center gap-2"><span className="technical-indicator technical-success" />Consulta bem-sucedida</span><span className="flex items-center gap-2"><span className="technical-indicator technical-failure" />Consulta com falha ou informação ausente</span></div>}
+        </aside>
         <footer className="mt-12 border-t border-border pt-5 flex flex-wrap justify-between gap-3 text-xs text-muted-foreground">
           <span>PAXMED · Observatório técnico</span><span className="font-mono">&lt; / &gt; Disponibilidade · Acesso · Evolução</span>
         </footer>

@@ -2595,6 +2595,12 @@ html[data-motion="reduce"] .paxmed-live-logo .tf-sweep { opacity: 0; }
 /* Bounded instrument panels and tactile raised controls. */
 .paxmed-technical {
   --technical-panel-shadow: 0 3px 10px color-mix(in oklab, var(--foreground) 8%, transparent);
+  --technical-pastel-mint: oklch(.87 .055 155);
+  --technical-pastel-blue: oklch(.86 .06 245);
+  --technical-pastel-rose: oklch(.87 .06 15);
+  --technical-pastel-lilac: oklch(.87 .05 300);
+  --technical-pastel-peach: oklch(.9 .055 65);
+  --technical-panel-gradient: linear-gradient(145deg, var(--card), color-mix(in oklab, var(--technical-pastel-blue) 12%, var(--card)) 65%, color-mix(in oklab, var(--technical-pastel-mint) 14%, var(--card)));
   --technical-raised-shadow: inset 0 1px 0 var(--card), inset 0 -2px 0 color-mix(in oklab, var(--foreground) 14%, transparent), 0 3px 0 color-mix(in oklab, var(--foreground) 16%, transparent), 0 5px 8px color-mix(in oklab, var(--foreground) 10%, transparent);
   --technical-inset-shadow: inset 0 2px 4px color-mix(in oklab, var(--foreground) 22%, transparent);
 }
@@ -2636,3 +2642,25 @@ html[data-motion="reduce"] .paxmed-live-logo .tf-sweep { opacity: 0; }
   .technical-panel, .paxmed-technical .technical-toolbar, .paxmed-technical .technical-summary { padding: 18px 16px; }
   .paxmed-technical .technical-toolbar > label { flex-basis: 100%; }
 }
+
+.paxmed-technical .technical-panel,
+.paxmed-technical .technical-toolbar,
+.paxmed-technical .technical-summary,
+.paxmed-technical .release-history > section:first-child,
+.paxmed-technical .release-history li > div,
+.paxmed-technical .release-history > section > ol > li { background: var(--technical-panel-gradient); }
+.paxmed-technical .technical-nav a[aria-current="page"],
+.paxmed-technical button.bg-primary { background: var(--technical-pastel-mint); color: var(--foreground); }
+.paxmed-technical .technical-nav svg { background: var(--technical-pastel-blue); color: var(--foreground); border-radius: 3px; padding: 2px; width: 20px; height: 20px; }
+.paxmed-technical .technical-success, .paxmed-technical .technical-file-added { background: var(--technical-pastel-mint); }
+.paxmed-technical .technical-failure, .paxmed-technical .technical-file-removed { background: var(--technical-pastel-rose); }
+.paxmed-technical .technical-file-modified { background: var(--technical-pastel-blue); }
+.paxmed-technical .technical-file-renamed { background: var(--technical-pastel-lilac); }
+.paxmed-technical .technical-file-copied { background: var(--technical-pastel-peach); }
+.paxmed-technical .technical-indicator { width: 11px; height: 11px; border: 1px solid var(--input); }
+.technical-file-badge { display: inline-grid; grid-template-columns: 24px 24px; height: 24px; border: 1px solid var(--input); border-radius: 3px; overflow: hidden; flex-shrink: 0; }
+.technical-file-letter { display: flex; align-items: center; justify-content: center; background: transparent; color: var(--foreground); font: 500 11px var(--font-mono, monospace); }
+.technical-file-swatch { border-left: 1px solid var(--input); }
+.technical-file-legend { padding: 20px 0; border-block: 1px solid var(--border); }
+.paxmed-technical .technical-file-legend dl > div { box-shadow: none; background: transparent; }
+.paxmed-technical .technical-row .min-w-0 > .flex { flex-wrap: nowrap; }

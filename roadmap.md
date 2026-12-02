@@ -1,4 +1,5 @@
 # Telas técnicas — 02/12/2026
+- [x] Refinar as três telas técnicas com tons pastel, degradê dos painéis, glossários e etiquetas de arquivos divididas entre letra e cor; conferir cinco cores distintas e computador/celular.
 - [x] Aplicar padrão claro compartilhado em status, diagnóstico de login e versões, com explicações simples.
 - [x] Conferir consultas existentes nas três telas em quatro larguras e regras de saúde; preservar falhas reais nos resultados, sem publicar.
 
