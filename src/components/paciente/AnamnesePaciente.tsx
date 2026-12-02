@@ -23,19 +23,6 @@ export function AnamnesePaciente({ idioma, nome, minutos, progresso, rascunho, e
         <div className="pax-pac-progress" role="progressbar" aria-label={texto(t.progress, idioma)} aria-valuemin={0} aria-valuemax={100} aria-valuenow={progressoSeguro}>
           <span style={{ width: `${progressoSeguro}%` }} />
         </div>
-        <ol className="pax-pac-steps">
-          {t.steps.map((passo, i) => {
-            const limite = ((i + 1) / t.steps.length) * 100;
-            const inicio = (i / t.steps.length) * 100;
-            const status = progressoSeguro >= limite ? "done" : progressoSeguro > inicio || (progressoSeguro === inicio && i > 0 && progressoSeguro > 0) ? "current" : "todo";
-            return (
-              <li key={passo.pt} className={`pax-pac-step pax-pac-step--${status}`}>
-                <span className="pax-pac-step-dot" aria-hidden="true">{status === "done" ? "✓" : i + 1}</span>
-                <span className="pax-pac-step-name">{texto(passo, idioma)}</span>
-              </li>
-            );
-          })}
-        </ol>
       </div>
       <button type="button" className="parxis-btn parxis-btn-primary pax-pac-primary mt-6" onClick={onPrimary} disabled={desabilitado}>
         <span>{estado === "carregando" ? texto(pacienteComumTextos.loading, idioma) : rascunho ? texto(t.continue, idioma) : texto(t.start, idioma)}</span>
