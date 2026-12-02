@@ -2664,3 +2664,19 @@ html[data-motion="reduce"] .paxmed-live-logo .tf-sweep { opacity: 0; }
 .technical-file-legend { padding: 20px 0; border-block: 1px solid var(--border); }
 .paxmed-technical .technical-file-legend dl > div { box-shadow: none; background: transparent; }
 .paxmed-technical .technical-row .min-w-0 > .flex { flex-wrap: nowrap; }
+
+/* Login-only review: darker behind the internal brand, feathered downwards. */
+.paxmed-login-brand-veil {
+  position: absolute;
+  inset: 3px 3px auto;
+  height: 250px;
+  max-height: 58%;
+  border-radius: inherit;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(to bottom,
+    color-mix(in oklab, var(--obsidian) 64%, transparent) 0%,
+    color-mix(in oklab, var(--obsidian) 56%, transparent) 28%,
+    color-mix(in oklab, var(--obsidian) 24%, transparent) 64%,
+    transparent 100%);
+}

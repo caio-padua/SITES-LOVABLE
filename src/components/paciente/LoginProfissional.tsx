@@ -121,6 +121,7 @@ export function LoginProfissional({
 
         <div className="relative w-full max-w-[460px] mx-auto lg:ml-auto">
           <div className="parxis-login-card rounded-xl p-5 sm:p-8 md:p-10 relative">
+            <div className="paxmed-login-brand-veil" aria-hidden />
             <PaxmedStaticLogo symbol={false} className="justify-center" />
             <h2 className="mt-3 font-serif text-[36px] md:text-[42px] text-center leading-tight">{texto(textos.tabIn, idioma)}</h2>
             <div className="parxis-gold-rule w-16 mx-auto my-5" />
