@@ -16,7 +16,7 @@ export function PaxmedLiveLogo() {
           className="paxmed-live-logo-word"
           alt="PAXMED"
         />
-        <span className="paxmed-live-logo-subtitle">UMA EMPRESA PADCOM</span>
+        <span className="paxmed-live-logo-subtitle">Clinical Intelligence System</span>
       </span>
     </span>
   );

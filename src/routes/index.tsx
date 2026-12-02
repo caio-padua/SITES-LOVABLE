@@ -95,7 +95,7 @@ function Nav() {
     "whitespace-nowrap rounded-sm hover:text-[color:var(--gold)] transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[color:var(--gold)] focus-visible:ring-offset-2 focus-visible:ring-offset-black";
   return (
     <header className="fixed top-0 inset-x-0 z-50 backdrop-blur-md bg-[rgba(5,5,5,0.62)] border-b border-[rgba(242,184,23,0.12)]">
-      <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-10 h-14 sm:h-16 grid grid-cols-[minmax(0,1fr)_auto] xl:flex items-center justify-between gap-3 sm:gap-6">
+      <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-10 h-16 sm:h-[4.5rem] grid grid-cols-[minmax(0,1fr)_auto] xl:flex items-center justify-between gap-3 sm:gap-6">
         <a href="#top" aria-label="PAXMED — ir para o topo" className={"flex items-center gap-3 min-w-0 " + link}>
           <PaxmedLiveLogo />
         </a>
@@ -119,7 +119,7 @@ function Nav() {
             {tr(c.links.ecosystem, lang)}
           </a>
         </nav>
-        <div className="flex items-center gap-1.5 sm:gap-3 shrink-0">
+        <div className="paxmed-header-tools flex items-center gap-1.5 sm:gap-3 shrink-0">
           <ContrastToggle />
           <span className="hidden sm:contents">
             <MotionToggle />
