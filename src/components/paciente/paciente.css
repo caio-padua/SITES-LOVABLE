@@ -35,6 +35,7 @@
 .pax-pac-care-brand--subscription { gap: 0.65rem; }
 .pax-pac-care-brand--subscription .pax-pac-care-tagline { color: var(--paxmed-champagne-top); font-size: 1.25rem; line-height: 1.4; }
 .pax-pac-care-summary { margin: 0.1rem 0 0; max-width: 30rem; color: var(--foreground); font-size: 0.8125rem; line-height: 1.7; }
+.pax-pac-care-kicker { color: var(--paxmed-champagne-top); font-weight: 500; }
 
 .pax-pac-title {
   margin: 0.75rem 0 0;

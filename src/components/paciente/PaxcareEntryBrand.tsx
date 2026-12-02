@@ -8,9 +8,10 @@ export function PaxcareEntryBrand({ idioma, modeloAssinatura = false }: { idioma
       <p className="pax-pac-care-tagline">{idioma === "pt" ? "Sua saúde, com você." : "Your health, with you."}</p>
       {modeloAssinatura ? (
         <p className="pax-pac-care-summary">
+          <span className="pax-pac-care-kicker">{idioma === "pt" ? "Seu app único de cuidado pessoal." : "Your unique personal care app."}</span>
           {idioma === "pt"
-            ? "O seu aplicativo é independente da sua clínica e do PAXMED: um app pessoal B2C que reúne seus exames, inclusive os de outros médicos, e o seu prontuário em um só lugar."
-            : "Your app is independent of your clinic and PAXMED: a personal B2C app that brings together your test results, including those from other doctors, and your medical records in one place."}
+            ? " Empresa B2C independente, sem vínculos com clínicas ou com o PAXMED — seus exames, inclusive os de outros médicos, e o seu prontuário reunidos em um só lugar."
+            : " An independent B2C company, with no ties to clinics or to PAXMED — your test results, including those from other doctors, and your medical records, together in one place."}
         </p>
       ) : <p className="pax-pac-care-identity">{idioma === "pt" ? "Cuidado pessoal · B2C independente do PAXMED" : "Personal care · B2C independent of PAXMED"}</p>}
     </div>
