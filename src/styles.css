@@ -2683,3 +2683,9 @@ html[data-motion="reduce"] .paxmed-live-logo .tf-sweep { opacity: 0; }
 @media (max-width: 639px) {
   .paxmed-login-brand-veil { height: 140px; }
 }
+
+/* The reviewed login frame keeps the top's champagne light on every edge. */
+.parxis-login-card:has(> .paxmed-login-brand-veil)::before {
+  background: color-mix(in oklab, var(--paxmed-champagne-top) 96%, transparent);
+  box-shadow: none;
+}
