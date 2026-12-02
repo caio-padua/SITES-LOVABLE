@@ -5,6 +5,8 @@ import { SelecaoCanal, SelecaoMetodoAcesso } from "./SelecaoPaciente";
 import { TermoOpcaoNascimento } from "./TermoOpcaoNascimento";
 import { mascaraCpf, mascaraNascimento, mascaraTelefone } from "./paciente.utils";
 import { formatName } from "@/lib/vitrine-gate";
+import { formatIntlPhone } from "@/lib/vitrine-gate";
+import { EntryPhoneMode } from "@/components/EntryPhoneMode";
 import {
   cadastroPacienteTextos,
   pacienteComumTextos,
@@ -76,7 +78,13 @@ export function CadastroPaciente({
           <CampoTexto id="pax-pac-cpf" rotulo={texto(t.cpf, idioma)} valor={dados.cpf} onChange={(valor) => onDadosChange("cpf", mascaraCpf(valor))} inputMode="numeric" placeholder="000.000.000-00" desabilitado={desabilitado} />
           <CampoTexto id="pax-pac-nascimento" rotulo={texto(t.birthDate, idioma)} valor={dados.nascimento} onChange={(valor) => onDadosChange("nascimento", mascaraNascimento(valor))} inputMode="numeric" autoComplete="bday" placeholder={idioma === "pt" ? "dd/mm/aaaa" : "dd/mm/yyyy"} desabilitado={desabilitado} />
           <CampoTexto id="pax-pac-email" rotulo={texto(t.email, idioma)} valor={dados.email} onChange={(valor) => onDadosChange("email", valor)} type="email" autoComplete="email" placeholder="voce@email.com" desabilitado={desabilitado} />
-          <CampoTexto id="pax-pac-telefone" rotulo={texto(t.phone, idioma)} valor={dados.telefone} onChange={(valor) => onDadosChange("telefone", mascaraTelefone(valor))} inputMode="tel" autoComplete="tel" placeholder="(00) 00000-0000" desabilitado={desabilitado} />
+          <div>
+            <CampoTexto id="pax-pac-telefone" rotulo={texto(t.phone, idioma)} valor={dados.telefone} onChange={(valor) => onDadosChange("telefone", dados.telefone.startsWith("+") ? formatIntlPhone(valor) : mascaraTelefone(valor))} inputMode="tel" autoComplete="tel" placeholder={dados.telefone.startsWith("+") ? "+351 912345678" : "(00) 00000-0000"} desabilitado={desabilitado} />
+            <EntryPhoneMode international={dados.telefone.startsWith("+")} language={idioma} disabled={desabilitado} onChange={(international) => {
+              if (international === dados.telefone.startsWith("+")) return;
+              onDadosChange("telefone", international ? "+" : "");
+            }} />
+          </div>
           <div>
             <span className="pax-pac-label">{texto(t.biologicalSex, idioma)}</span>
             <div className="pax-pac-options">

@@ -1,3 +1,7 @@
+# Conclusão das seleções e máscaras — 02/12/2026
+- [x] Separar telefone de suas seleções, oferecer Brasil/internacional em quadradinhos exclusivos e padronizar consentimentos tingidos.
+- [x] Conferir nome, CPF, telefone, seleção pelo texto e teclado em computador/celular; atualizar orientação ao Replit. 26 testes aprovados, 60 visualizações das 15 entradas e escolhas conferidas em quatro formulários/três larguras, sem envio externo.
+
 # Painéis e preenchimento das entradas — 02/12/2026
 - [x] Harmonizar degradê das molduras e painéis internos; refinar fonte e superfície dos campos.
 - [x] Conferir máscaras e navegação segura por teclado; documentar para o Replit sem certificar segurança não verificada.

@@ -2706,6 +2706,11 @@ html[data-motion="reduce"] .paxmed-live-logo .tf-sweep { opacity: 0; }
   --entry-field-gradient: linear-gradient(180deg, var(--entry-field-top), var(--entry-field-base));
   --entry-field-shadow: inset 0 2px 6px oklch(0 0 0 / .45), inset 0 -1px 0 oklch(.85 .06 85 / .14);
   --entry-field-font: "Source Sans 3", "Segoe UI", sans-serif;
+  --entry-check-fill: var(--entry-field-gradient);
+  --entry-check-selected: linear-gradient(180deg,
+    color-mix(in oklab, var(--entry-field-top) 76%, var(--paxmed-champagne-mid)),
+    color-mix(in oklab, var(--entry-field-base) 82%, var(--paxmed-champagne-mid)));
+  --entry-check-mark: var(--paxmed-champagne-top);
 }
 .parxis-login-page .parxis-login-card,
 .parxis-login-page .parxis-cert-card { background: var(--entry-panel-gradient); }
@@ -2771,31 +2776,48 @@ html[data-motion="reduce"] .paxmed-live-logo .tf-sweep { opacity: 0; }
 .parxis-login-page .paxmed-entry-search:focus-visible { outline: 2px solid var(--paxmed-champagne-top); outline-offset: 2px; }
 
 /* Caixas de seleção das entradas: fundo tingido, ouro quando marcadas */
-.paxmed-entry-check {
+.parxis-login-page .paxmed-entry-check,
+.parxis-login-page input[type="checkbox"] {
   appearance: none;
   width: 1.05rem;
   height: 1.05rem;
   border-radius: 4px;
-  border: 1px solid var(--paxmed-champagne-mid, #c9a96e);
-  background: linear-gradient(180deg, oklch(.30 .02 70), oklch(.22 .015 65));
-  box-shadow: inset 0 1px 3px oklch(0 0 0 / .45);
+  border: 1px solid var(--paxmed-champagne-mid);
+  background: var(--entry-check-fill);
+  box-shadow: var(--entry-field-shadow);
+  flex-shrink: 0;
   display: inline-grid;
   place-content: center;
   cursor: pointer;
   transition: background .2s ease, border-color .2s ease;
 }
-.paxmed-entry-check::after {
+.parxis-login-page .paxmed-entry-check::after,
+.parxis-login-page input[type="checkbox"]::after {
   content: "";
   width: .32rem;
   height: .58rem;
-  border: solid oklch(.18 .02 65);
+  border: solid var(--entry-check-mark);
   border-width: 0 2px 2px 0;
   transform: rotate(45deg) translate(-1px, -1px) scale(0);
   transition: transform .15s ease;
 }
-.paxmed-entry-check:checked {
-  background: linear-gradient(180deg, oklch(.86 .09 85), oklch(.68 .11 75));
-  border-color: oklch(.88 .08 85);
+.parxis-login-page .paxmed-entry-check:checked,
+.parxis-login-page input[type="checkbox"]:checked {
+  background: var(--entry-check-selected);
+  border-color: var(--paxmed-champagne-top);
 }
-.paxmed-entry-check:checked::after { transform: rotate(45deg) translate(-1px, -1px) scale(1); }
-.paxmed-entry-check:focus-visible { outline: 2px solid oklch(.85 .08 85); outline-offset: 2px; }
+.parxis-login-page .paxmed-entry-check:checked::after,
+.parxis-login-page input[type="checkbox"]:checked::after { transform: rotate(45deg) translate(-1px, -1px) scale(1); }
+.parxis-login-page .paxmed-entry-check:focus-visible,
+.parxis-login-page input[type="checkbox"]:focus-visible { outline: 2px solid var(--paxmed-champagne-top); outline-offset: 3px; }
+.parxis-login-page .paxmed-entry-check:disabled,
+.parxis-login-page input[type="checkbox"]:disabled { cursor: not-allowed; opacity: .55; }
+.paxmed-entry-phone-modes { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin-top: .5rem; min-width: 0; }
+.paxmed-entry-choice { display: flex; align-items: center; gap: .6rem; min-height: 2.75rem; cursor: pointer; color: var(--entry-field-ink); font-size: .75rem; line-height: 1.5; }
+.paxmed-entry-choice input { margin: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .parxis-login-page .paxmed-entry-check,
+  .parxis-login-page input[type="checkbox"],
+  .parxis-login-page .paxmed-entry-check::after,
+  .parxis-login-page input[type="checkbox"]::after { transition: none; }
+}

@@ -3,6 +3,7 @@ import { toast } from "sonner";
 import { useLang, tr } from "@/contexts/LanguageContext";
 import { content } from "@/content/parxis";
 import { PaxmedStaticLogo } from "@/components/PaxmedStaticLogo";
+import { EntryPhoneMode } from "@/components/EntryPhoneMode";
 import { PaxcareEntryBrand } from "@/components/paciente/PaxcareEntryBrand";
 import {
   formatCpf,
@@ -240,6 +241,7 @@ export function VitrineGate({ tipo, children, heading }: VitrineGateProps) {
           </label>
         )}
 
+        <div>
         <label className="block">
           <span className="block text-[11px] uppercase tracking-[0.32em] text-[color:var(--gold)] mb-2">
             {tr(c.phoneLabel, lang)}
@@ -256,22 +258,15 @@ export function VitrineGate({ tipo, children, heading }: VitrineGateProps) {
               maxLength={intl ? 16 : 15}
             />
           </div>
-          <span className="mt-3 flex items-center gap-3 cursor-pointer group">
-            <input
-              type="checkbox"
-              checked={intl}
-              onChange={(e) => {
-                const next = e.target.checked;
+        </label>
+          <EntryPhoneMode international={intl} language={lang} disabled={loading}
+              onChange={(next) => {
+                if (next === intl) return;
                 setIntl(next);
                 setTelefone(next ? "+" : "");
               }}
-              className="paxmed-entry-check shrink-0"
-            />
-            <span className="text-[12px] leading-relaxed text-foreground/80 group-hover:text-foreground transition-colors">
-              {lang === "pt" ? "Número internacional" : "International number"}
-            </span>
-          </span>
-        </label>
+          />
+        </div>
 
         <label className="flex items-start gap-3 cursor-pointer group">
           <input
