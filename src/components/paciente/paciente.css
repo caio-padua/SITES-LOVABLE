@@ -308,3 +308,6 @@
   .pax-pac-option, .pax-pac-progress > span { transition: none; }
   .pax-pac-modal-overlay { animation: none; }
 }
+
+.pax-pac-title-sub { margin: 0.35rem 0 0; color: var(--muted-foreground); font-size: 0.72rem; letter-spacing: 0.28em; text-transform: uppercase; text-align: center; }
+.pax-pac-care-identity span { text-wrap: balance; }

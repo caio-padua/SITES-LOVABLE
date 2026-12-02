@@ -3,13 +3,14 @@ import { Check, ShieldCheck } from "lucide-react";
 import { PaxcareEntryBrand } from "./PaxcareEntryBrand";
 import { pacienteComumTextos, texto, type EstadoVisual, type Idioma, type TextoBilingue } from "./paciente.textos";
 
-export function PacienteCartao({ titulo, idioma, children, largo = false, modeloAssinatura = false, tituloDestaque = false }: { titulo: string; idioma: Idioma; children: ReactNode; largo?: boolean; modeloAssinatura?: boolean; tituloDestaque?: boolean }) {
+export function PacienteCartao({ titulo, idioma, children, largo = false, modeloAssinatura = false, tituloDestaque = false, subtitulo }: { subtitulo?: string; titulo: string; idioma: Idioma; children: ReactNode; largo?: boolean; modeloAssinatura?: boolean; tituloDestaque?: boolean }) {
   return (
     <section className="pax-pac-section">
       <div className={largo ? "pax-pac-container pax-pac-container--wide" : "pax-pac-container"}>
         <div className="parxis-login-card pax-pac-card rounded-xl">
           <PaxcareEntryBrand idioma={idioma} modeloAssinatura={modeloAssinatura} />
           <h1 className={tituloDestaque ? "pax-pac-title pax-pac-title--destaque" : "pax-pac-title"}>{titulo}</h1>
+          {subtitulo ? <p className="pax-pac-title-sub">{subtitulo}</p> : null}
           <div className="parxis-gold-rule w-16 mx-auto my-5" />
           {children}
         </div>
