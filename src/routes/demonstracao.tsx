@@ -36,7 +36,7 @@ function DemonstracaoLayout() {
 
   return (
     <main
-      className="parxis-app parxis-login-page min-h-screen text-foreground relative"
+      className="parxis-app parxis-login-page flex min-h-screen flex-col text-foreground relative"
       style={{
         ["--parxis-fixed-url" as string]: `url(${atelierUrl})`,
         ["--parxis-fixed-url-mobile" as string]: `url(${atelierMobileUrl})`,

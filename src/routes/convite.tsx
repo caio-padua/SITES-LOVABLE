@@ -93,9 +93,9 @@ function ConvitePage() {
   const etapa = status?.status ? etapas[status.status] ?? { label: status.status, desc: "" } : null;
 
   return (
-    <main className="parxis-app parxis-login-page relative min-h-screen text-foreground px-4 sm:px-6 py-12">
+    <main className="parxis-app parxis-login-page relative flex min-h-screen flex-col text-foreground">
       <EntryBackdrop />
-      <div className="relative z-10 mx-auto max-w-[1040px]">
+      <div className="relative z-10 mx-auto w-full max-w-[1040px] flex-1 px-4 sm:px-6 py-12">
         <header className="flex flex-wrap items-center justify-between gap-4">
           <Link to="/" aria-label="PAXMED — início"><PaxmedStaticLogo /></Link>
           <Link to="/" className="text-[11px] uppercase tracking-[0.32em] text-[color:var(--gold)] hover:underline">← Voltar ao início</Link>
