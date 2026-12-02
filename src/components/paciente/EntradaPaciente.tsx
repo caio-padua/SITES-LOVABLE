@@ -2,6 +2,7 @@ import { EstadoPaciente, PacienteCartao } from "./PacienteBasicos";
 import { CampoSenha } from "./CampoSenha";
 import { CartoesSegurancaPaxmed } from "./CartoesSegurancaPaxmed";
 import { mascaraNascimento } from "./paciente.utils";
+import { formatEntryIdentifier } from "@/lib/entry-input";
 import {
   entradaPacienteTextos,
   pacienteComumTextos,
@@ -68,7 +69,7 @@ export function EntradaPaciente({
             <label className="block" htmlFor="pax-pac-identificador">
               <span className="pax-pac-label">{texto(t.identifier, idioma)}</span>
               <div className="parxis-login-field pax-pac-input-wrap">
-                <input id="pax-pac-identificador" type="text" autoComplete="username" value={identificador} onChange={(event) => onIdentificadorChange(event.target.value)} placeholder={texto(t.identifierPlaceholder, idioma)} disabled={desabilitado} required />
+                <input id="pax-pac-identificador" type="text" autoComplete="username" maxLength={254} value={identificador} onChange={(event) => onIdentificadorChange(formatEntryIdentifier(event.target.value))} placeholder={texto(t.identifierPlaceholder, idioma)} disabled={desabilitado} required />
               </div>
             </label>
           ) : (

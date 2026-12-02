@@ -22,3 +22,4 @@
 - Use `PaxcareEntryBrand` inside patient panels and patient demonstration gates only; keep `PacienteShell` and professional entry branding unchanged to separate the patient identity from the shared site header.
 - Gate unapproved patient-brand presentation variants with an explicit screen prop so a single-screen review does not change the shared entry screens.
 - Use `TechnicalShell` for status, login diagnostics and release history; scoped light tokens and shared explanatory rows keep operational screens readable without changing clinical entry branding or health logic.
+- Keep entry finishes scoped to `.parxis-login-page` and keyboard navigation in `entry-input.ts`; native Tab and password/text spaces must survive, and masks remain presentation-only with server validation owned by Manager.

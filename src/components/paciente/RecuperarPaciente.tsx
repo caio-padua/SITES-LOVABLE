@@ -1,5 +1,6 @@
 import { EstadoPaciente, PacienteCartao } from "./PacienteBasicos";
 import { SelecaoCanal } from "./SelecaoPaciente";
+import { formatEntryIdentifier } from "@/lib/entry-input";
 import { pacienteComumTextos, recuperarPacienteTextos, texto, type CanalCodigo, type EstadoVisual, type Idioma } from "./paciente.textos";
 
 export function RecuperarPaciente({ idioma, identificador, canal, estado = "normal", onIdentificadorChange, onCanalChange, onSubmit, onVoltar }: {
@@ -20,7 +21,7 @@ export function RecuperarPaciente({ idioma, identificador, canal, estado = "norm
         <label className="block" htmlFor="pax-pac-recuperar-identificador">
           <span className="pax-pac-label">{texto(t.identifier, idioma)}</span>
           <div className="parxis-login-field pax-pac-input-wrap">
-            <input id="pax-pac-recuperar-identificador" type="text" autoComplete="username" value={identificador} onChange={(event) => onIdentificadorChange(event.target.value)} disabled={desabilitado} />
+            <input id="pax-pac-recuperar-identificador" type="text" autoComplete="username" maxLength={254} value={identificador} onChange={(event) => onIdentificadorChange(formatEntryIdentifier(event.target.value))} disabled={desabilitado} />
           </div>
         </label>
         <section aria-labelledby="pax-pac-recuperar-canal">

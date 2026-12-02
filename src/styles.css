@@ -2684,8 +2684,69 @@ html[data-motion="reduce"] .paxmed-live-logo .tf-sweep { opacity: 0; }
   .paxmed-login-brand-veil { height: 140px; }
 }
 
-/* The reviewed login frame keeps the top's champagne light on every edge. */
-.parxis-login-card:has(> .paxmed-login-brand-veil)::before {
-  background: color-mix(in oklab, var(--paxmed-champagne-top) 96%, transparent);
+/* Shared entry finish: luminous edges with a restrained, visible end fade. */
+:root {
+  --entry-frame-gradient: linear-gradient(180deg,
+    color-mix(in oklab, var(--paxmed-champagne-top) 94%, transparent),
+    color-mix(in oklab, var(--paxmed-champagne-mid) 84%, var(--paxmed-champagne-top)) 52%,
+    color-mix(in oklab, var(--paxmed-champagne-top) 78%, var(--paxmed-champagne-mid)) 100%);
+  --entry-panel-glass: oklch(.91 .012 85 / .23);
+  --entry-panel-base: oklch(.23 .009 75 / .70);
+  --entry-panel-gradient: linear-gradient(180deg, var(--entry-panel-glass), oklch(.79 .008 85 / .19) 40%, var(--entry-panel-base));
+  --entry-field-top: oklch(.95 .008 85);
+  --entry-field-base: oklch(.87 .013 85);
+  --entry-field-ink: oklch(.35 .025 65);
+  --entry-field-placeholder: oklch(.47 .018 65);
+  --entry-field-gradient: linear-gradient(180deg, var(--entry-field-top), var(--entry-field-base));
+  --entry-field-shadow: inset 0 1px 3px color-mix(in oklab, var(--obsidian) 16%, transparent), inset 0 -1px 0 var(--entry-field-top);
+  --entry-field-font: "Source Sans 3", "Segoe UI", sans-serif;
+}
+.parxis-login-page .parxis-login-card,
+.parxis-login-page .parxis-cert-card { background: var(--entry-panel-gradient); }
+.parxis-login-page .parxis-login-card::before {
+  background: var(--entry-frame-gradient);
   box-shadow: none;
 }
+.parxis-login-page .parxis-cert-chip,
+.parxis-login-page .pax-pac-option,
+.parxis-login-page .pax-pac-anam-progress,
+.parxis-login-page .pax-pac-status {
+  background: var(--entry-panel-gradient);
+  border-color: color-mix(in oklab, var(--paxmed-champagne-mid) 70%, transparent);
+}
+.parxis-login-page .pax-pac-option[aria-pressed="true"],
+.parxis-login-page .pax-pac-option[aria-checked="true"],
+.parxis-login-page .parxis-cert-chip--active { border-color: var(--paxmed-champagne-top); }
+.parxis-login-page .pax-pac-status--erro,
+.parxis-login-page .pax-pac-status--bloqueado { border-color: var(--destructive); }
+.parxis-login-page .parxis-login-field { background: var(--entry-frame-gradient); }
+.parxis-login-page .parxis-login-field input,
+.parxis-login-page .parxis-login-field input:focus,
+.parxis-login-page .parxis-login-field textarea,
+.parxis-login-page .parxis-login-card form > div > input,
+.parxis-login-page .pax-pac-code input {
+  background: var(--entry-field-gradient);
+  color: var(--entry-field-ink);
+  caret-color: var(--entry-field-ink);
+  font-family: var(--entry-field-font);
+  font-weight: 500;
+  font-variant-numeric: lining-nums tabular-nums;
+  font-feature-settings: "lnum" 1, "tnum" 1;
+  font-size: 1.0625rem;
+  letter-spacing: 0;
+  box-shadow: var(--entry-field-shadow);
+}
+.parxis-login-page .parxis-login-field textarea { width: 100%; border: 0; border-radius: 8px; padding: 1rem 1.2rem; }
+.parxis-login-page .parxis-login-field input::placeholder,
+.parxis-login-page .parxis-login-field textarea::placeholder { color: var(--entry-field-placeholder); letter-spacing: 0; text-transform: none; }
+.parxis-login-page .parxis-login-field input:-webkit-autofill,
+.parxis-login-page .parxis-login-card form > div > input:-webkit-autofill {
+  -webkit-text-fill-color: var(--entry-field-ink);
+  -webkit-box-shadow: inset 0 0 0 1000px var(--entry-field-top);
+  caret-color: var(--entry-field-ink);
+}
+.parxis-login-page .parxis-login-field:focus-within { outline: 2px solid var(--paxmed-champagne-top); outline-offset: 2px; }
+.parxis-login-page .pax-pac-input-action { color: var(--entry-field-ink); }
+.parxis-login-page .parxis-login-field > button { color: var(--entry-field-ink); }
+.parxis-login-page .pax-pac-code input { font-size: 1.75rem; }
+.parxis-login-page .parxis-login-field input:disabled { color: var(--entry-field-placeholder); }

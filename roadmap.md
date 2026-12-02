@@ -1,3 +1,8 @@
+# Painéis e preenchimento das entradas — 02/12/2026
+- [x] Harmonizar degradê das molduras e painéis internos; refinar fonte e superfície dos campos.
+- [x] Conferir máscaras e navegação segura por teclado; documentar para o Replit sem certificar segurança não verificada.
+- [x] Validar 15 entradas em quatro tamanhos, sem erros de tela ou transbordamento; 15 testes de máscaras/teclado aprovados. Testes antigos de perfis têm duas divergências anteriores, registradas na orientação ao Replit, sem mudar acessos nesta rodada.
+
 # Telas técnicas — 02/12/2026
 - [x] Refinar as três telas técnicas com tons pastel, degradê dos painéis, glossários e etiquetas de arquivos divididas entre letra e cor; conferir cinco cores distintas e computador/celular.
 - [x] Aplicar padrão claro compartilhado em status, diagnóstico de login e versões, com explicações simples.

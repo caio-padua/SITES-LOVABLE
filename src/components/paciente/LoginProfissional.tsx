@@ -1,5 +1,6 @@
 import { useState, type FormEvent, type ReactNode } from "react";
 import { PaxmedStaticLogo } from "@/components/PaxmedStaticLogo";
+import { formatEntryIdentifier } from "@/lib/entry-input";
 import { CartoesSegurancaPaxmed } from "./CartoesSegurancaPaxmed";
 import { texto, type Idioma, type profissionalTextos, type segurancaTextos } from "./paciente.textos";
 
@@ -132,7 +133,7 @@ export function LoginProfissional({
               <label className="block">
                 <span className="block text-[11px] uppercase tracking-[0.32em] text-[color:var(--gold)] mb-2">{texto(textos.email, idioma)}</span>
                 <div className="parxis-login-field">
-                  <input id="login-username" type="text" autoComplete="username" required value={email} onChange={(event) => onEmailChange(event.target.value)} placeholder="voce@clinica.com.br" />
+                  <input id="login-username" type="text" autoComplete="username" enterKeyHint="next" maxLength={254} required value={email} onChange={(event) => onEmailChange(formatEntryIdentifier(event.target.value))} placeholder="voce@clinica.com.br" />
                 </div>
               </label>
 
