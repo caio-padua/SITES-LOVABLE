@@ -207,7 +207,7 @@ export const cadastroPacienteTextos = {
   confirmPassword: { pt: "Confirmar senha", en: "Confirm password" },
   passwordRule: {
     pt: "Mínimo de 8 caracteres, com a primeira letra maiúscula e um caractere especial.",
-    en: "Minimum number of characters, with the first letter capitalized and one special character.",
+    en: "At least 8 characters, with the first letter capitalized and one special character.",
   },
   accessQuestion: { pt: "Como você prefere entrar na sua área?", en: "How would you prefer to enter your area?" },
   passwordOption: { pt: "Senha", en: "Password" },
