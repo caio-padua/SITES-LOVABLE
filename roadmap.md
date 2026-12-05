@@ -1,3 +1,8 @@
+# Transferência dos efeitos para Doutor Caio Pádua — 05/12/2026
+- [x] Inspecionar a logo superior, o símbolo flutuante e os estilos atuais do projeto Doutor Caio Pádua (commit 47239191), sem alterá-lo.
+- [x] Preparar código reutilizável para ouro escovado fosco, vidro, glint contido e levitação/respiração, com redução de movimento.
+- [x] Entregar guia detalhado, prompt pronto e pacote ZIP conferido para aplicação no outro projeto. Componentes compilados; artes reais conferidas em 1366/390 px, sem overflow ou vazamento da máscara; todos os efeitos desligados em movimento reduzido. Nada publicado no projeto de destino.
+
 # Conclusão das seleções e máscaras — 02/12/2026
 - [x] Separar telefone de suas seleções, oferecer Brasil/internacional em quadradinhos exclusivos e padronizar consentimentos tingidos.
 - [x] Conferir nome, CPF, telefone, seleção pelo texto e teclado em computador/celular; atualizar orientação ao Replit. 26 testes aprovados, 60 visualizações das 15 entradas e escolhas conferidas em quatro formulários/três larguras, sem envio externo.
