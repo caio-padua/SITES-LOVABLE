@@ -1,3 +1,8 @@
+# Adaptação dos arquivos reais de Doutor Caio Pádua — 05/12/2026
+- [x] Adaptar os componentes e estilos reais do commit 47239191 ao ouro fosco, vidro estático, glint contido e levitação confortável.
+- [x] Validar a adaptação em cópia descartável, incluindo compilação, telas em computador/celular e movimento reduzido.
+- [x] Entregar pacote versionado com somente os arquivos alterados e instruções para aplicação no chat do projeto de destino; não publicar nem afirmar gravação no outro projeto.
+
 # Transferência dos efeitos para Doutor Caio Pádua — 05/12/2026
 - [x] Inspecionar a logo superior, o símbolo flutuante e os estilos atuais do projeto Doutor Caio Pádua (commit 47239191), sem alterá-lo.
 - [x] Preparar código reutilizável para ouro escovado fosco, vidro, glint contido e levitação/respiração, com redução de movimento.
