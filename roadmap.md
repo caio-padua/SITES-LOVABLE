@@ -1,3 +1,8 @@
+# Consulta e entrega PAXMED → Target Hub Manager — 06/12/2026
+- [x] Confirmar com o proprietário que o destino é `caio-padua/Protocolo-Manager` e ler a documentação pública e a vitrine existente, sem alterá-las.
+- [x] Conferir a visibilidade e comparar a cópia pública `caiolovable-sites/paxmed` com os arquivos atuais; somente `roadmap.md` divergia antes desta entrega.
+- [x] Preparar instrução de consulta com mapa dos arquivos, preservação integral e pedido de proposta pelo próprio Manager, sem publicar ou modificar o outro projeto.
+
 # Adaptação dos arquivos reais de Doutor Caio Pádua — 05/12/2026
 - [x] Adaptar os componentes e estilos reais do commit 47239191 ao ouro fosco, vidro estático, glint contido e levitação confortável.
 - [x] Validar a adaptação em cópia descartável, incluindo compilação, telas em computador/celular e movimento reduzido.
