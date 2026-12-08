@@ -2,7 +2,7 @@ import { EntryAccessButtons } from "@/components/EntryAccessButtons";
 import paxmedWordmarkArt from "@/assets/paxmed_wordmark.png.asset.json";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
-import { supabase } from "@/integrations/supabase/client";
+import { enviarContato } from "@/lib/manager-vitrine";
 import { toast } from "sonner";
 import { useIsMobile } from "@/hooks/use-mobile";
 import parxisSymbolAsset from "@/assets/paxmed-symbol-hero-champagne.png.asset.json";
@@ -901,27 +901,13 @@ function CTA() {
     }
 
     setLoading(true);
-    const API_BASE =
-      (import.meta.env.VITE_API_BASE_URL as string | undefined)?.replace(/\/+$/, "") ||
-      "https://workspaceapi-server-production-f5ec.up.railway.app";
-    const [supabaseResult] = await Promise.allSettled([
-      supabase.from("leads").insert(payload),
-      fetch(`${API_BASE}/api/vitrine-contatos`, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...payload, source: "paxmed-homepage" }),
-      }),
-    ]);
-    setLoading(false);
-
-    const supabaseError =
-      supabaseResult.status === "rejected"
-        ? supabaseResult.reason
-        : (supabaseResult.value as { error?: unknown } | undefined)?.error;
-    if (supabaseError) {
-      console.error(supabaseError);
+    try {
+      await enviarContato(payload, consent);
+    } catch {
       toast.error(tr(c.toasts.error, lang));
       return;
+    } finally {
+      setLoading(false);
     }
 
     toast.success(tr(c.toasts.success, lang));

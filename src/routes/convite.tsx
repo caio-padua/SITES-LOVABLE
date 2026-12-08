@@ -1,10 +1,9 @@
 import { EntryBackdrop } from "@/components/EntryBackdrop";
 import { EntryPlatformFooter } from "@/components/EntryPlatformFooter";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { useServerFn } from "@tanstack/react-start";
 import { useState } from "react";
 import { toast } from "sonner";
-import { solicitarConvite, consultarConvite, conviteSchema } from "@/lib/convite.functions";
+import { solicitarConvite, consultarConvite, conviteSchema } from "@/lib/manager-vitrine";
 import { PaxmedStaticLogo } from "@/components/PaxmedStaticLogo";
 
 export const Route = createFileRoute("/convite")({
@@ -55,8 +54,6 @@ function Field(p: { name: string; label: string; value: string; onChange: (v: st
 }
 
 function ConvitePage() {
-  const enviar = useServerFn(solicitarConvite);
-  const consultar = useServerFn(consultarConvite);
   const [f, setF] = useState({ nome: "", email: "", crm: "", uf: "", especialidade: "", clinica: "", cidade: "", mensagem: "" });
   const [consent, setConsent] = useState(false);
   const [loading, setLoading] = useState(false);
@@ -77,17 +74,17 @@ function ConvitePage() {
     if (!consent) return void toast.error("Confirme o consentimento para continuar.");
     setLoading(true);
     try {
-      const r = await enviar({ data: parsed.data });
+      const r = await solicitarConvite(parsed.data, consent);
       if (r.ok) { setProtocolo(r.protocolo); setQ({ protocolo: r.protocolo, email: parsed.data.email }); }
-      else toast.error(r.error);
     } catch { toast.error("Não foi possível enviar agora. Tente novamente."); }
     finally { setLoading(false); }
   }
 
   async function onConsultar(e: React.FormEvent) {
     e.preventDefault();
-    try { setStatus(await consultar({ data: q })); }
-    catch { toast.error("Confira o protocolo e o e-mail."); }
+    setStatus(null);
+    try { setStatus(await consultarConvite(q)); }
+    catch { toast.error("Não foi possível consultar agora. Confira o protocolo e o e-mail e tente novamente."); }
   }
 
   const etapa = status?.status ? etapas[status.status] ?? { label: status.status, desc: "" } : null;

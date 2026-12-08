@@ -1,3 +1,11 @@
+# Migração dos dados locais — 08/12/2026
+- [x] Conectar contato e solicitação/consulta de convite exclusivamente aos contratos existentes do Manager.
+- [x] Substituir painel e autenticação locais por acesso administrativo no Manager; destino protegido confirmado no navegador.
+- [x] Verificar registros antigos: dois contatos e dois convites, preservados sem exportar dados pessoais para o código.
+- [x] Testar falhas, confirmações e navegação: 15 testes aprovados, navegador sem erros, CORS permite prévia e site publicado; consulta pública real retorna found:false.
+- [ ] Transferir os quatro registros antigos: aguarda importação autenticada no Manager, deduplicação e preservação dos protocolos/status/datas; não há contrato público de importação nem acesso administrativo autorizado disponível aqui.
+- [ ] Confirmar recebimento de novo contato/convite no painel autenticado: aguarda conta de teste do Manager e forma de remover apenas os registros de teste; envio/consulta exercitados com respostas interceptadas, sem afirmar entrega real.
+
 # Reforma das entradas — 08/12/2026
 - [x] Reformar botões existentes para Clínica, Cliente e Corporate, preservando páginas e identidade.
 - [x] Oferecer CPF ou CNPJ na clínica, com máscaras e testes de teclado; 31 testes aprovados.
