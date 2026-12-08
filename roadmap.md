@@ -1,3 +1,9 @@
+# Reforma das entradas — 08/12/2026
+- [x] Reformar botões existentes para Clínica, Cliente e Corporate, preservando páginas e identidade.
+- [x] Oferecer CPF ou CNPJ na clínica, com máscaras e testes de teclado; 31 testes aprovados.
+- [x] Conferir seis telas em quatro larguras, sem erros ou transbordamento; documentar limites da integração Manager.
+- [ ] Confirmar endereço Corporate e autenticação CPF/CNPJ com Manager: aguarda confirmação do proprietário, contrato do serviço e conta de teste autorizada.
+
 # Tela de valores PAXMED — 08/12/2026
 - [x] Confirmar com o proprietário como os preços devem aparecer: sob consulta, à porta fechada.
 - [x] Ligar a nova tela ao menu e ao botão principal da vitrine, sem quebrar o formulário de contato.

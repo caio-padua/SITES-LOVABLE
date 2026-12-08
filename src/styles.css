@@ -22,6 +22,30 @@
 .padcon-entry-symbol { height: 30.8px; width: auto; }
 .padcon-entry-wordmark { height: 8.8px; width: auto; }
 .entry-backdrop { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
+.paxmed-access-buttons {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 5px;
+  padding: 5px;
+  border: 1px solid var(--entry-gold-deep);
+  border-radius: 4px;
+  background: var(--background);
+  width: min(100%, 420px);
+}
+.paxmed-access-buttons .parxis-btn {
+  min-width: 0;
+  height: 36px;
+  padding: 6px 8px;
+  letter-spacing: 0;
+  font-size: 12px;
+  gap: 6px;
+  border-radius: 2px;
+}
+.paxmed-access-buttons svg { width: 15px; height: 15px; }
+@media (max-width: 359px) {
+  .paxmed-access-buttons .parxis-btn { font-size: 11px; padding: 6px 3px; gap: 3px; }
+  .paxmed-access-buttons svg { width: 12px; height: 12px; }
+}
 :root {
   --entry-gold-top: #C3B59D;
   --entry-gold-mid: #9D8965;

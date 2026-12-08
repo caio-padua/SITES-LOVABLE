@@ -76,11 +76,11 @@ export const profissionalTextos = {
   brand: { pt: "PAXMED", en: "PAXMED" },
   headline: { pt: "Entre no motor clínico.", en: "Enter the clinical engine." },
   lead: {
-    pt: "Acesso privado para médicos, clínicas e colaboradores. Conexão criptografada, contas criadas pelo administrador e proteção contra tentativas repetidas.",
-    en: "Private access for physicians, clinics and collaborators. Encrypted connection, administrator-created accounts and protection against repeated attempts.",
+    pt: "Acesso privado à sua clínica. Entre com o CPF do responsável, o CNPJ da clínica ou seu e-mail cadastrado.",
+    en: "Private access to your clinic. Sign in with the owner's CPF, the clinic's CNPJ or your registered email.",
   },
   tabIn: { pt: "Entrar", en: "Sign in" },
-  email: { pt: "E-mail ou CPF", en: "Email or CPF" },
+  email: { pt: "CPF, CNPJ ou e-mail", en: "CPF, CNPJ or email" },
   password: { pt: "Senha", en: "Password" },
   submitIn: { pt: "Acessar PAXMED", en: "Enter PAXMED" },
   forgot: { pt: "Esqueci minha senha", en: "I forgot my password" },
@@ -109,8 +109,8 @@ export const profissionalTextos = {
     en: "Your session has expired. Please sign in again.",
   },
   sessionExpiredReason: {
-    pt: "Por segurança, o acesso de colaborador vale por 12 horas — depois disso pedimos uma nova autenticação.",
-    en: "For your security, collaborator sessions last 12 hours — after that we require a fresh sign-in.",
+    pt: "Por segurança, o acesso clínico vale por 12 horas — depois disso pedimos uma nova autenticação.",
+    en: "For your security, clinic sessions last 12 hours — after that we require a fresh sign-in.",
   },
   sessionExpiredAction: {
     pt: "Ir para o login",

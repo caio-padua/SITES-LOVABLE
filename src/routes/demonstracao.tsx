@@ -3,6 +3,7 @@ import { useLang } from "@/contexts/LanguageContext";
 import { LangSwitcher } from "@/components/LangSwitcher";
 import { EntryPlatformFooter } from "@/components/EntryPlatformFooter";
 import { PaxmedStaticLogo } from "@/components/PaxmedStaticLogo";
+import { EntryAccessButtons } from "@/components/EntryAccessButtons";
 import atelierAsset from "@/assets/login-stamp-refined-desktop.png.asset.json";
 import atelierMobileAsset from "@/assets/login-stamp-refined-mobile.png.asset.json";
 const atelierUrl = atelierAsset.url;
@@ -61,6 +62,7 @@ function DemonstracaoLayout() {
         </div>
       </header>
 
+      <div className="relative z-10 px-4 sm:px-6 md:px-10 pb-5 flex justify-center"><EntryAccessButtons /></div>
       <Outlet />
       <EntryPlatformFooter />
     </main>

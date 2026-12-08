@@ -1,4 +1,4 @@
-import { managerEntryUrl } from "@/lib/entry-access";
+import { EntryAccessButtons } from "@/components/EntryAccessButtons";
 import paxmedWordmarkArt from "@/assets/paxmed_wordmark.png.asset.json";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
@@ -135,7 +135,7 @@ function Nav() {
         </div>
       </div>
       <div className="border-t border-[rgba(242,184,23,0.10)]">
-        <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-10 py-2 grid grid-cols-2 sm:flex items-center sm:justify-end gap-2 sm:gap-3">
+        <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-10 py-2 flex items-center sm:justify-end gap-2 sm:gap-3">
           <AccessLinks />
           <a href="#contato" className="parxis-btn parxis-btn-primary parxis-btn-sm !hidden md:!inline-flex">
             <span className="parxis-btn-inner whitespace-normal text-center">{tr(c.cta, lang)}</span>
@@ -148,30 +148,8 @@ function Nav() {
 
 /** Explicit Manager origins keep preview navigation outside the local legacy login. */
 function AccessLinks({ large = false }: { large?: boolean }) {
-  const { lang } = useLang();
-  const c = content.nav;
-  const cls =
-    "parxis-btn parxis-btn-ghost " +
-    (large ? "" : "parxis-btn-sm !px-2 sm:!px-4 !tracking-[0.08em] sm:!tracking-[0.2em]");
-  return (
-    <>
-      <a href={managerEntryUrl("medico")} className={cls}>
-        <span className="parxis-btn-inner whitespace-normal text-center">
-          {large ? (
-            tr(c.doctor, lang)
-          ) : (
-            <>
-              <span className="sm:hidden">{tr(c.doctor, lang)}</span>
-              <span className="hidden sm:inline">{tr(c.doctor, lang)}</span>
-            </>
-          )}
-        </span>
-      </a>
-      <a href={managerEntryUrl("cliente")} className={cls}>
-        <span className="parxis-btn-inner whitespace-normal text-center">{tr(c.collaborator, lang)}</span>
-      </a>
-    </>
-  );
+  void large;
+  return <EntryAccessButtons manager />;
 }
 
 /* ————————————————— MOTION TOGGLE ————————————————— */

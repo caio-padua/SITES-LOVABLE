@@ -1,9 +1,33 @@
 import { describe, expect, test } from "bun:test";
-import { formatEntryIdentifier, shouldAdvanceEntryField } from "../src/lib/entry-input";
+import { formatEntryIdentifier, formatClinicIdentifier, validateClinicIdentifier, shouldAdvanceEntryField } from "../src/lib/entry-input";
 
 const field = { value: "123.456.789-01", type: "text", autoComplete: "username", numeric: false, maxLength: -1 };
 
 describe("preenchimento das entradas", () => {
+  test("clínica aceita CPF do responsável sem CNPJ", () => {
+    expect(validateClinicIdentifier("390.533.447-05")).toBe(true);
+    expect(formatClinicIdentifier("39053344705")).toBe("390.533.447-05");
+  });
+  test("clínica aceita CNPJ sem CPF", () => {
+    expect(validateClinicIdentifier("11.222.333/0001-81")).toBe(true);
+    expect(formatClinicIdentifier("11222333000181")).toBe("11.222.333/0001-81");
+    expect(formatClinicIdentifier("112223330001")).toBe("11.222.333/0001");
+  });
+  test("documentos inválidos não são aceitos", () => {
+    expect(validateClinicIdentifier("00000000000")).toBe(false);
+    expect(validateClinicIdentifier("11222333000182")).toBe(false);
+    expect(validateClinicIdentifier("")).toBe(false);
+  });
+  test("e-mail clínico é preservado", () => {
+    expect(formatClinicIdentifier("caio@clinica.com.br")).toBe("caio@clinica.com.br");
+  });
+  test("Enter e espaço avançam após CNPJ completo, Tab continua nativo", () => {
+    const cnpj = { ...field, value: "11.222.333/0001-81" };
+    expect(shouldAdvanceEntryField("Enter", cnpj)).toBe(true);
+    expect(shouldAdvanceEntryField(" ", cnpj)).toBe(true);
+    expect(shouldAdvanceEntryField("Tab", cnpj)).toBe(false);
+    expect(shouldAdvanceEntryField(" ", { ...cnpj, value: "11.222.333/0001" })).toBe(false);
+  });
   test("CPF recebe pontos e hífen progressivamente", () => {
     expect(formatEntryIdentifier("1234")).toBe("123.4");
     expect(formatEntryIdentifier("12345678901")).toBe("123.456.789-01");

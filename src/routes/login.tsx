@@ -169,7 +169,7 @@ export const Route = createFileRoute("/login")({
       {
         name: "description",
         content:
-          "Entrada privada ao motor clínico PAXMED. Acesso para médicos, clínicas e colaboradores, com autenticação segura.",
+          "Entrada privada da clínica no PAXMED, com CPF, CNPJ ou e-mail cadastrado.",
       },
       { property: "og:title", content: "PAXMED · Acesso Clínico Reservado" },
       {
@@ -302,7 +302,7 @@ function LoginPage() {
     if (loading) return;
     // Backend próprio aceita username livre (não exige e-mail).
     if (email.trim().length === 0) {
-      toast.error(lang === "pt" ? "Informe o e-mail ou CPF." : "Enter your email or CPF.");
+      toast.error(lang === "pt" ? "Informe o CPF, CNPJ ou e-mail." : "Enter your CPF, CNPJ or email.");
       return;
     }
     if (!API_CONFIGURED) {

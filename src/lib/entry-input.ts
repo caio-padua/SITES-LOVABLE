@@ -1,4 +1,15 @@
 import { mascaraCpf } from "@/components/paciente/paciente.utils";
+import { formatCnpj, validateCpf, validateCnpj } from "@/lib/vitrine-gate";
+
+/** Clinic IDs accept either personal or company registration; email stays intact. */
+export function formatClinicIdentifier(value: string): string {
+  if (!/^[\d.\-/]+$/.test(value)) return value;
+  return value.replace(/\D/g, "").length > 11 ? formatCnpj(value) : mascaraCpf(value);
+}
+
+export function validateClinicIdentifier(value: string): boolean {
+  return validateCpf(value) || validateCnpj(value);
+}
 
 /** Presentation only: identifiers containing letters remain untouched. */
 export function formatEntryIdentifier(value: string): string {
@@ -15,9 +26,10 @@ export function shouldAdvanceEntryField(key: string, field: {
   if (key === "Enter") return true;
   if (key !== " " || field.type === "password" || /password/.test(field.autoComplete)) return false;
   const cpfComplete = /^[\d.\-]+$/.test(field.value) && field.value.replace(/\D/g, "").length === 11;
+  const cnpjComplete = /^\d{2}\.\d{3}\.\d{3}\/\d{4}-\d{2}$/.test(field.value);
   const birthComplete = field.autoComplete === "bday" && /^\d{2}\/\d{2}\/\d{4}$/.test(field.value);
   const numericComplete = field.numeric && /^\d+$/.test(field.value) && field.maxLength > 0 && field.value.length === field.maxLength;
-  return cpfComplete || birthComplete || numericComplete;
+  return cpfComplete || cnpjComplete || birthComplete || numericComplete;
 }
 
 /** Scoped to entry forms, preserving native Tab, text editing and submission. */

@@ -2,14 +2,16 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useLang, tr } from "@/contexts/LanguageContext";
 import { content } from "@/content/parxis";
 import { PaxmedStaticLogo } from "@/components/PaxmedStaticLogo";
+import { BriefcaseBusiness } from "lucide-react";
+import { Button } from "@/components/ui/button";
 
 export const Route = createFileRoute("/demonstracao/")({
   head: () => ({
     meta: [
       { title: "PAXMED · Escolha sua Entrada" },
-      { name: "description", content: "Escolha sua entrada PAXMED para clínicas, colaboradores e clientes." },
+      { name: "description", content: "Escolha sua entrada PAXMED: Clínica, Cliente ou Corporate." },
       { property: "og:title", content: "PAXMED · Escolha sua Entrada" },
-      { property: "og:description", content: "Escolha sua entrada PAXMED para clínicas, colaboradores e clientes." },
+      { property: "og:description", content: "Escolha sua entrada PAXMED: Clínica, Cliente ou Corporate." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -42,7 +44,7 @@ function DemonstracaoIndexPage() {
           {tr(c.chooseTitle, lang)}
         </h2>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
           <Link
             to="/demonstracao/paciente"
             className="parxis-btn parxis-btn-ghost group flex-col items-start text-left h-auto py-8 px-7"
@@ -76,6 +78,14 @@ function DemonstracaoIndexPage() {
               </span>
             </span>
           </Link>
+          <Button asChild variant="ghost" className="parxis-btn parxis-btn-ghost group flex-col items-start text-left h-auto py-8 px-7 whitespace-normal">
+            <Link to="/demonstracao/colaborador">
+              <BriefcaseBusiness aria-hidden />
+              <span className="font-serif text-[22px] normal-case">Corporate</span>
+              <span className="text-[12px] leading-relaxed text-muted-foreground font-light normal-case tracking-normal">{tr(c.collaboratorLead, lang)}</span>
+              <span aria-hidden>→</span>
+            </Link>
+          </Button>
         </div>
       </div>
     </section>

@@ -25,3 +25,4 @@
 - Keep entry finishes scoped to `.parxis-login-page` and keyboard navigation in `entry-input.ts`; native Tab and password/text spaces must survive, and masks remain presentation-only with server validation owned by Manager.
 - Entry panel frames use `--entry-panel-frame-gradient` with fixed-pixel stops so tall and short panels fade at the same pace; field borders keep the percentage `--entry-frame-gradient`.
 - Use `EntryPhoneMode` for mutually exclusive phone formats with square radio controls outside the phone label; preserve native label and keyboard behavior and keep patient values prop-driven.
+- Share entry navigation through `EntryAccessButtons`; preserve the legacy collaborator URL as the Corporate presentation and delegate administrative authorization to Manager, never to a lead gate or browser state.

@@ -1,6 +1,7 @@
 import { useState, type FormEvent, type ReactNode } from "react";
 import { PaxmedStaticLogo } from "@/components/PaxmedStaticLogo";
-import { formatEntryIdentifier } from "@/lib/entry-input";
+import { formatClinicIdentifier } from "@/lib/entry-input";
+import { EntryAccessButtons } from "@/components/EntryAccessButtons";
 import { CartoesSegurancaPaxmed } from "./CartoesSegurancaPaxmed";
 import { texto, type Idioma, type profissionalTextos, type segurancaTextos } from "./paciente.textos";
 
@@ -121,6 +122,7 @@ export function LoginProfissional({
         </div>
 
         <div className="relative w-full max-w-[460px] mx-auto lg:ml-auto">
+          <div className="mb-5 flex justify-center"><EntryAccessButtons active="clinica" /></div>
           <div className="parxis-login-card rounded-xl p-5 sm:p-8 md:p-10 relative">
             <div className="paxmed-login-brand-veil" aria-hidden />
             <PaxmedStaticLogo symbol={false} className="justify-center" />
@@ -133,7 +135,7 @@ export function LoginProfissional({
               <label className="block">
                 <span className="block text-[11px] uppercase tracking-[0.32em] text-[color:var(--gold)] mb-2">{texto(textos.email, idioma)}</span>
                 <div className="parxis-login-field">
-                  <input id="login-username" type="text" autoComplete="username" enterKeyHint="next" maxLength={254} required value={email} onChange={(event) => onEmailChange(formatEntryIdentifier(event.target.value))} placeholder="voce@clinica.com.br" />
+                  <input id="login-username" type="text" autoComplete="username" enterKeyHint="next" maxLength={254} required value={email} onChange={(event) => onEmailChange(formatClinicIdentifier(event.target.value))} placeholder={idioma === "pt" ? "CPF, CNPJ ou e-mail" : "CPF, CNPJ or email"} />
                 </div>
               </label>
 

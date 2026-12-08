@@ -1,5 +1,13 @@
 # Entradas PAXMED/PAXCARE — acabamento e preenchimento
 
+## Reforma Clínica / Cliente / Corporate — 08/12/2026
+- Mantidas as telas e URLs existentes. O antigo `/demonstracao/colaborador` agora apresenta Corporate e **não usa** a liberação local do cadastro de clínica. O botão leva ao login do Manager; somente o servidor pode reconhecer o proprietário e autorizar a visão geral. Não foi criada conta, papel ou permissão.
+- A vitrine mantém seus destinos operacionais: Clínica → `https://paxmed.com.br/login`, Cliente → `https://paxmed.com.br/area`, Corporate → login do Manager enquanto o proprietário confirma o endereço específico.
+- Nas entradas locais, o seletor reutiliza `/login`, `/paciente` e a antiga URL de colaborador, agora Corporate. As telas de paciente continuam sem rede.
+- Login clínico exibe CPF, CNPJ ou e-mail; CPF e CNPJ têm máscaras progressivas, sem alterar senhas ou o endpoint existente `username`/`password`. O valor continua enviado no formato apresentado: confirmar normalização e suporte ao CNPJ no Manager antes de considerar autenticação verificada.
+- Cadastro da vitrine clínica usa **um único documento**, CPF do responsável **ou** CNPJ da clínica, com verificação de dígitos. CPF envia `cpf` e omite `cnpj`; CNPJ envia `cnpj` e `cpf: ""`, mantendo o esquema atual do payload. O contrato anterior exigia ambos: o Manager precisa confirmar/adaptar a aceitação alternativa; não foi alterado nenhum servidor. Falha do serviço mantém o formulário, não libera acesso.
+- A autorização administrativa real e o acesso clínico por documento ainda precisam de teste autenticado no Manager; conferência da apresentação não certifica esses fluxos.
+
 ## Implementado na prévia
 - Molduras champanhe com degradê moderado e luz nos quatro lados, compartilhadas pelos painéis de entrada, inclusive o painel abaixo do login.
 - Campos em vidro escuro com texto marfim claro, fonte Source Sans 3 e algarismos alinhados, sem números de alturas diferentes. Estilo do preenchimento automático acompanha o campo.

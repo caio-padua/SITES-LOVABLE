@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import desktop from "@/assets/login-stamp-refined-desktop.png.asset.json";
 import mobile from "@/assets/login-stamp-refined-mobile.png.asset.json";
 import { PaxmedStaticLogo } from "@/components/PaxmedStaticLogo";
+import { EntryAccessButtons } from "@/components/EntryAccessButtons";
 import { pacienteComumTextos, texto, type Idioma } from "./paciente.textos";
 
 export type PacienteShellProps = {
@@ -34,6 +35,7 @@ export function PacienteShell({ idioma, children, seletorIdioma, rodape }: Pacie
           {seletorIdioma}
         </div>
       </header>
+      <div className="relative z-10 px-4 pb-5 flex justify-center"><EntryAccessButtons active="cliente" /></div>
       {children}
       {rodape}
     </main>

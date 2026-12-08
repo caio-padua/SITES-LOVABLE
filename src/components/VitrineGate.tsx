@@ -4,16 +4,15 @@ import { useLang, tr } from "@/contexts/LanguageContext";
 import { content } from "@/content/parxis";
 import { PaxmedStaticLogo } from "@/components/PaxmedStaticLogo";
 import { EntryPhoneMode } from "@/components/EntryPhoneMode";
+import { formatClinicIdentifier, validateClinicIdentifier } from "@/lib/entry-input";
 import { PaxcareEntryBrand } from "@/components/paciente/PaxcareEntryBrand";
 import {
   formatCpf,
-  formatCnpj,
   formatPhone,
   formatIntlPhone,
   formatName,
   validateIntlPhone,
   validateCpf,
-  validateCnpj,
   validatePhone,
   isAccessGranted,
   grantAccess,
@@ -34,7 +33,6 @@ export function VitrineGate({ tipo, children, heading }: VitrineGateProps) {
   const [granted, setGranted] = useState(() => isAccessGranted(tipo));
   const [nome, setNome] = useState("");
   const [cpf, setCpf] = useState("");
-  const [cnpj, setCnpj] = useState("");
   const [telefone, setTelefone] = useState("");
   const [intl, setIntl] = useState(false);
   const [consent, setConsent] = useState(false);
@@ -67,12 +65,8 @@ export function VitrineGate({ tipo, children, heading }: VitrineGateProps) {
       toast.error(tr(c.toasts.nameShort, lang));
       return;
     }
-    if (!validateCpf(cpf)) {
-      toast.error(tr(c.toasts.cpfInvalid, lang));
-      return;
-    }
-    if (tipo === "clinica" && !validateCnpj(cnpj)) {
-      toast.error(tr(c.toasts.cnpjInvalid, lang));
+    if (tipo === "clinica" ? !validateClinicIdentifier(cpf) : !validateCpf(cpf)) {
+      toast.error(tipo === "clinica" ? (lang === "pt" ? "Informe um CPF ou CNPJ válido." : "Enter a valid CPF or CNPJ.") : tr(c.toasts.cpfInvalid, lang));
       return;
     }
     if (!(intl ? validateIntlPhone(telefone) : validatePhone(telefone))) {
@@ -87,12 +81,12 @@ export function VitrineGate({ tipo, children, heading }: VitrineGateProps) {
     const payload: VitrinePayload = {
       tipo,
       nome: nomeClean,
-      cpf: formatCpf(cpf).replace(/\D/g, ""),
+      cpf: cpf.replace(/\D/g, "").length === 11 ? cpf.replace(/\D/g, "") : "",
       telefone: intl ? `+${telefone.replace(/\D/g, "")}` : telefone.replace(/\D/g, ""),
       source: "paxmed-vitrine",
     };
-    if (tipo === "clinica") {
-      payload.cnpj = formatCnpj(cnpj).replace(/\D/g, "");
+    if (tipo === "clinica" && cpf.replace(/\D/g, "").length === 14) {
+      payload.cnpj = cpf.replace(/\D/g, "");
     }
 
     // UTM da URL, se presente — apenas os 5 campos permitidos.
@@ -205,7 +199,7 @@ export function VitrineGate({ tipo, children, heading }: VitrineGateProps) {
 
         <label className="block">
           <span className="block text-[11px] uppercase tracking-[0.32em] text-[color:var(--gold)] mb-2">
-            {tr(c.cpfLabel, lang)}
+            {tipo === "clinica" ? (lang === "pt" ? "CPF ou CNPJ" : "CPF or CNPJ") : tr(c.cpfLabel, lang)}
           </span>
           <div className="parxis-login-field">
             <input
@@ -214,32 +208,12 @@ export function VitrineGate({ tipo, children, heading }: VitrineGateProps) {
               autoComplete="off"
               required
               value={cpf}
-              onChange={(e) => setCpf(formatCpf(e.target.value))}
-              placeholder={tr(c.cpfPh, lang)}
-              maxLength={14}
+              onChange={(e) => setCpf(tipo === "clinica" ? formatClinicIdentifier(e.target.value) : formatCpf(e.target.value))}
+              placeholder={tipo === "clinica" ? (lang === "pt" ? "CPF do responsável ou CNPJ da clínica" : "Owner's CPF or clinic's CNPJ") : tr(c.cpfPh, lang)}
+              maxLength={tipo === "clinica" ? 18 : 14}
             />
           </div>
         </label>
-
-        {tipo === "clinica" && (
-          <label className="block">
-            <span className="block text-[11px] uppercase tracking-[0.32em] text-[color:var(--gold)] mb-2">
-              {tr(c.cnpjLabel, lang)}
-            </span>
-            <div className="parxis-login-field">
-              <input
-                type="text"
-                inputMode="numeric"
-                autoComplete="off"
-                required
-                value={cnpj}
-                onChange={(e) => setCnpj(formatCnpj(e.target.value))}
-                placeholder={tr(c.cnpjPh, lang)}
-                maxLength={18}
-              />
-            </div>
-          </label>
-        )}
 
         <div>
         <label className="block">
