@@ -16,6 +16,7 @@ import { Route as DemonstracaoRouteImport } from './routes/demonstracao'
 import { Route as LoginRouteImport } from './routes/login'
 import { Route as PacienteRouteImport } from './routes/paciente'
 import { Route as PacienteDemoRouteImport } from './routes/paciente-demo'
+import { Route as PlanosRouteImport } from './routes/planos'
 import { Route as ReleasesRouteImport } from './routes/releases'
 import { Route as StatusRouteImport } from './routes/status'
 import { Route as DemonstracaoIndexRouteImport } from './routes/demonstracao.index'
@@ -65,6 +66,11 @@ const PacienteRoute = PacienteRouteImport.update({
 const PacienteDemoRoute = PacienteDemoRouteImport.update({
   id: '/paciente-demo',
   path: '/paciente-demo',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PlanosRoute = PlanosRouteImport.update({
+  id: '/planos',
+  path: '/planos',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ReleasesRoute = ReleasesRouteImport.update({
@@ -151,6 +157,7 @@ export interface FileRoutesByFullPath {
   '/login': typeof LoginRoute
   '/paciente': typeof PacienteRouteWithChildren
   '/paciente-demo': typeof PacienteDemoRoute
+  '/planos': typeof PlanosRoute
   '/releases': typeof ReleasesRoute
   '/status': typeof StatusRoute
   '/demonstracao/clinica': typeof DemonstracaoClinicaRoute
@@ -173,6 +180,7 @@ export interface FileRoutesByTo {
   '/convite': typeof ConviteRoute
   '/login': typeof LoginRoute
   '/paciente-demo': typeof PacienteDemoRoute
+  '/planos': typeof PlanosRoute
   '/releases': typeof ReleasesRoute
   '/status': typeof StatusRoute
   '/demonstracao/clinica': typeof DemonstracaoClinicaRoute
@@ -198,6 +206,7 @@ export interface FileRoutesById {
   '/login': typeof LoginRoute
   '/paciente': typeof PacienteRouteWithChildren
   '/paciente-demo': typeof PacienteDemoRoute
+  '/planos': typeof PlanosRoute
   '/releases': typeof ReleasesRoute
   '/status': typeof StatusRoute
   '/demonstracao/clinica': typeof DemonstracaoClinicaRoute
@@ -224,6 +233,7 @@ export interface FileRouteTypes {
     | '/login'
     | '/paciente'
     | '/paciente-demo'
+    | '/planos'
     | '/releases'
     | '/status'
     | '/demonstracao/clinica'
@@ -246,6 +256,7 @@ export interface FileRouteTypes {
     | '/convite'
     | '/login'
     | '/paciente-demo'
+    | '/planos'
     | '/releases'
     | '/status'
     | '/demonstracao/clinica'
@@ -270,6 +281,7 @@ export interface FileRouteTypes {
     | '/login'
     | '/paciente'
     | '/paciente-demo'
+    | '/planos'
     | '/releases'
     | '/status'
     | '/demonstracao/clinica'
@@ -295,6 +307,7 @@ export interface RootRouteChildren {
   LoginRoute: typeof LoginRoute
   PacienteRoute: typeof PacienteRouteWithChildren
   PacienteDemoRoute: typeof PacienteDemoRoute
+  PlanosRoute: typeof PlanosRoute
   ReleasesRoute: typeof ReleasesRoute
   StatusRoute: typeof StatusRoute
   LoginDiagRoute: typeof LoginDiagRoute
@@ -350,6 +363,13 @@ declare module '@tanstack/react-router' {
       path: '/paciente-demo'
       fullPath: '/paciente-demo'
       preLoaderRoute: typeof PacienteDemoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/planos': {
+      id: '/planos'
+      path: '/planos'
+      fullPath: '/planos'
+      preLoaderRoute: typeof PlanosRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/releases': {
@@ -510,6 +530,7 @@ const rootRouteChildren: RootRouteChildren = {
   LoginRoute: LoginRoute,
   PacienteRoute: PacienteRouteWithChildren,
   PacienteDemoRoute: PacienteDemoRoute,
+  PlanosRoute: PlanosRoute,
   ReleasesRoute: ReleasesRoute,
   StatusRoute: StatusRoute,
   LoginDiagRoute: LoginDiagRoute,
