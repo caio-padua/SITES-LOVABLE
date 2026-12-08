@@ -27,3 +27,4 @@
 - Use `EntryPhoneMode` for mutually exclusive phone formats with square radio controls outside the phone label; preserve native label and keyboard behavior and keep patient values prop-driven.
 - Share entry navigation through `EntryAccessButtons`; preserve the legacy collaborator URL as the Corporate presentation and delegate administrative authorization to Manager, never to a lead gate or browser state.
 - Entry panels for Clínica, Cliente and Corporate share `.paxmed-entry-column` (one width); Corporate shows the same fields but never submits credentials — it hands off to Manager.
+- Keep every backend in the external Replit/Manager services; this project ships presentation, hand-off links and probes only, and must not grow its own parallel data services or credential checks.
