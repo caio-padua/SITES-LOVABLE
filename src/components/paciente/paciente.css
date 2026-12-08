@@ -81,7 +81,7 @@
 }
 
 .pax-pac-input-wrap { position: relative; }
-.pax-pac-input-wrap .parxis-login-field input { width: 100%; min-height: 3.25rem; }
+.pax-pac-password-input { padding-right: 4.5rem !important; }
 .pax-pac-input-action {
   position: absolute;
   top: 50%;
@@ -377,14 +377,7 @@
 }
 .pax-pac-option-description { color: oklch(0.85 0.02 85); font-size: 0.85rem; }
 
-/* Campos de texto e senha: contorno nítido */
-.pax-pac-input-wrap.parxis-login-field {
-  padding: 0;
-  border: 1.5px solid color-mix(in srgb, var(--gold) 65%, transparent);
-}
-.pax-pac-input-wrap.parxis-login-field:focus-within { border-color: var(--gold); outline: 2px solid color-mix(in srgb, var(--gold) 40%, transparent); outline-offset: 2px; }
-.pax-pac-input-wrap.parxis-login-field input { background: oklch(0.2 0.012 70); font-size: 1.1rem; }
-.pax-pac-input-wrap.parxis-login-field input::placeholder { color: oklch(0.75 0.02 85); }
+/* Text and password fields inherit the professional entry frame and surface. */
 .pax-pac-input-action { color: var(--gold); font-weight: 600; }
 .pax-pac-label { font-size: 0.8rem; font-weight: 600; }
 
@@ -393,3 +386,24 @@
 .pax-pac-check { font-size: 0.95rem; }
 .pax-pac-check input { width: 1.45rem; height: 1.45rem; }
 .pax-pac-option:hover:not([aria-pressed="true"]) { transform: none; }
+
+/* Only the client login adopts the professional panel rhythm; clinical forms retain theirs. */
+.pax-pac-entry-card { padding: 1.25rem; min-height: 457px; }
+.pax-pac-care-brand.pax-pac-care-brand--compact { margin: 0; gap: 0; }
+.pax-pac-care-brand--compact .pax-pac-care-wordmark {
+  width: 100%; height: auto; margin: 0;
+  aspect-ratio: 1830 / 316; object-fit: contain;
+}
+.pax-pac-entry-card.pax-pac-card--ritmo .pax-pac-title { margin-top: 0.75rem; font-size: 36px; line-height: 1.25; }
+.pax-pac-entry-card .pax-pac-rule-even { margin-block: 1.25rem; }
+.pax-pac-entry-card .pax-pac-form { margin-top: 0; }
+.pax-pac-entry-card .pax-pac-label { font-size: 11px; font-weight: 400; letter-spacing: 0.32em; }
+.pax-pac-entry-card .pax-pac-link { font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; }
+.pax-pac-entry-card .pax-pac-input-action { right: 1rem; min-width: 0; min-height: 0; height: auto; padding: 0; font-size: 11px; font-weight: 400; letter-spacing: 0.2em; background: transparent; }
+.pax-pac-entry-summary { margin: 0 auto 1.5rem; max-width: 30rem; text-align: center; font-size: 13px; line-height: 1.6; color: var(--muted-foreground); }
+.pax-pac-entry-summary strong { color: var(--paxmed-champagne-top); font-weight: 500; }
+@media (min-width: 640px) { .pax-pac-entry-card { padding: 2rem; } }
+@media (min-width: 768px) {
+  .pax-pac-entry-card { padding: 2.5rem; min-height: 513px; }
+  .pax-pac-entry-card.pax-pac-card--ritmo .pax-pac-title { font-size: 42px; }
+}

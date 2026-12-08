@@ -57,7 +57,7 @@ export function EntradaPaciente({
 
   return (
     <div className="paxmed-entry-column">
-      <PacienteCartao titulo={texto(t.title, idioma)} idioma={idioma} modeloAssinatura={modeloAssinatura}>
+      <PacienteCartao entrada titulo={texto(t.title, idioma)} idioma={idioma} modeloAssinatura={modeloAssinatura}>
         {etapa === 2 && <p className="pax-pac-lead">{texto(t.welcome, idioma)} <strong>{nome}</strong></p>}
         <form
           className="pax-pac-form mt-6"
@@ -95,12 +95,16 @@ export function EntradaPaciente({
           </button>
         </form>
         <EstadoPaciente estado={estado} idioma={idioma} erro={texto(t.error, idioma)} sucesso={texto(pacienteComumTextos.demoNotice, idioma)} />
-        <div className="pax-pac-links">
+      </PacienteCartao>
+      <div className="pax-pac-container -mt-8 pb-16">
+        <div className="pax-pac-links mb-6">
           <button type="button" className="pax-pac-link" onClick={onPrimeiroAcesso}>{texto(t.firstAccess, idioma)}</button>
           <button type="button" className="pax-pac-link" onClick={onInicio}>{texto(t.back, idioma)}</button>
         </div>
-      </PacienteCartao>
-      <div className="pax-pac-container -mt-8 pb-16">
+        <p className="pax-pac-entry-summary">
+          <strong>{idioma === "pt" ? "Seu cofre de saúde." : "Your health vault."}</strong>{" "}
+          {idioma === "pt" ? "Seu prontuário e seus exames, reunidos em um só lugar. Você decide o que compartilhar e com quem." : "Your medical records and your tests, together in one place. You decide what to share and with whom."}
+        </p>
         <CartoesSegurancaPaxmed idioma={idioma} textos={textosSeguranca} />
         <p className="mt-6 text-center text-[11px] uppercase tracking-[0.36em] text-foreground/80">{rodapeLegal}</p>
       </div>

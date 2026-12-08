@@ -29,3 +29,4 @@
 - Entry panels for Clínica, Cliente and Corporate share `.paxmed-entry-column` (one width); Corporate shows the same fields but never submits credentials — it hands off to Manager.
 - Keep every backend in the external Replit/Manager services; this project ships presentation, hand-off links and probes only, and must not grow its own parallel data services or credential checks.
 - Use `manager-vitrine.ts` for public contact and invitation requests to the canonical Manager origin; require explicit successful JSON acknowledgements and keep `/admin` a hand-off to Manager-owned panels so no local storage or administrative session is recreated.
+- Keep the client login's compact brand lockup and field surfaces aligned with professional entry tokens; scope its panel rhythm to `pax-pac-entry-card` so other patient forms and the independent PAXCARE project remain unchanged.

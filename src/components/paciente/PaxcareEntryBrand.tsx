@@ -1,7 +1,15 @@
 import wordmark from "@/assets/paxcare-entry-wordmark.png.asset.json";
 import type { Idioma } from "./paciente.textos";
 
-export function PaxcareEntryBrand({ idioma, modeloAssinatura = false }: { idioma: Idioma; modeloAssinatura?: boolean }) {
+export function PaxcareEntryBrand({ idioma, modeloAssinatura = false, compacto = false }: { idioma: Idioma; modeloAssinatura?: boolean; compacto?: boolean }) {
+  if (compacto) return (
+    <div className="pax-pac-care-brand pax-pac-care-brand--compact" data-paxcare-entry-brand>
+      <span className="paxmed-static-logo-copy paxmed-static-logo-copy-panel">
+        <img src={wordmark.url} alt="PAXCARE" width={1680} height={243} className="pax-pac-care-wordmark" draggable={false} />
+        <span className="paxmed-live-logo-subtitle paxmed-static-logo-subtitle">{idioma === "pt" ? "Sua saúde, com você." : "Your health, with you."}</span>
+      </span>
+    </div>
+  );
   return (
     <div className={`pax-pac-care-brand${modeloAssinatura ? " pax-pac-care-brand--subscription" : ""}`} data-paxcare-entry-brand>
       <img src={wordmark.url} alt="PAXCARE" width={1680} height={243} className="pax-pac-care-wordmark" draggable={false} />
