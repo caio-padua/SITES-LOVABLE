@@ -66,7 +66,7 @@ function PlanosPage() {
 
         <div className="mt-10 grid gap-6 lg:grid-cols-3">
           {c.tiers.map((t) => (
-            <section key={tr(t.title, lang)} className="parxis-login-card rounded-xl p-6 sm:p-7 relative">
+            <section key={tr(t.title, lang)} className="parxis-login-card relative flex h-full flex-col rounded-xl p-6 sm:p-7">
               <GoldCorners inset={12} size={20} thickness={1.5} />
               <p className="text-[10px] uppercase tracking-[0.32em] text-[color:var(--gold)]">
                 {tr(t.badge, lang)}
@@ -78,7 +78,8 @@ function PlanosPage() {
                   <li key={tr(it, lang)}>{tr(it, lang)}</li>
                 ))}
               </ul>
-              <div className="mt-6 border-t border-[color:var(--gold)]/20 pt-4">
+              <div className="mt-auto pt-8">
+                <div className="border-t border-[color:var(--gold)]/20 pt-4">
                 <p className="text-[10px] uppercase tracking-[0.32em] text-muted-foreground">
                   {tr(c.priceLabel, lang)}
                 </p>
@@ -86,6 +87,7 @@ function PlanosPage() {
                   {tr(c.priceValue, lang)}
                 </p>
                 <p className="mt-1 text-[12px] text-foreground/60">{tr(c.priceNote, lang)}</p>
+                </div>
               </div>
             </section>
           ))}
