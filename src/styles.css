@@ -21,6 +21,11 @@
 .padcon-login-image { height: 44px; width: 64px; gap: 4.4px; }
 .padcon-entry-symbol { height: 30.8px; width: auto; }
 .padcon-entry-wordmark { height: 8.8px; width: auto; }
+/* One shared width for the Clínica, Cliente and Corporate entry panels. */
+.paxmed-entry-column { width: 100%; max-width: 480px; margin-inline: auto; }
+.paxmed-entry-column .pax-pac-container { max-width: none; }
+.pax-pac-shell .paxmed-entry-column { max-width: calc(480px + 2rem); padding-inline: 1rem; }
+.paxmed-entry-column .pax-pac-section { padding-inline: 0; }
 .entry-backdrop { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
 .paxmed-access-buttons {
   display: grid;

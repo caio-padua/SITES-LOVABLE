@@ -121,7 +121,7 @@ export function LoginProfissional({
           </div>
         </div>
 
-        <div className="relative w-full max-w-[460px] mx-auto lg:ml-auto">
+        <div className="paxmed-entry-column relative lg:ml-auto">
           <div className="mb-5 flex justify-center"><EntryAccessButtons active="clinica" /></div>
           <div className="parxis-login-card rounded-xl p-5 sm:p-8 md:p-10 relative">
             <div className="paxmed-login-brand-veil" aria-hidden />

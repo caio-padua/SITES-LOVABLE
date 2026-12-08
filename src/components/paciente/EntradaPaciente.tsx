@@ -56,7 +56,7 @@ export function EntradaPaciente({
   const desabilitado = estado === "carregando" || estado === "bloqueado";
 
   return (
-    <>
+    <div className="paxmed-entry-column">
       <PacienteCartao titulo={texto(t.title, idioma)} idioma={idioma} modeloAssinatura={modeloAssinatura}>
         {etapa === 2 && <p className="pax-pac-lead">{texto(t.welcome, idioma)} <strong>{nome}</strong></p>}
         <form
@@ -104,6 +104,6 @@ export function EntradaPaciente({
         <CartoesSegurancaPaxmed idioma={idioma} textos={textosSeguranca} />
         <p className="mt-6 text-center text-[11px] uppercase tracking-[0.36em] text-foreground/80">{rodapeLegal}</p>
       </div>
-    </>
+    </div>
   );
 }
