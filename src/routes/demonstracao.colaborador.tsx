@@ -36,7 +36,6 @@ function CorporateEntry() {
         <div className="paxmed-login-brand-veil" aria-hidden />
         <PaxmedStaticLogo symbol={false} className="justify-center" />
         <h1 className="mt-3 font-serif text-[36px] md:text-[42px] text-center leading-tight">Corporate</h1>
-        <p className="mt-2 text-center text-muted-foreground">{lang === "pt" ? "Administração geral do sistema PAXMED." : "PAXMED system-wide administration."}</p>
         <div className="parxis-gold-rule w-16 mx-auto my-5" />
         <form onSubmit={onSubmit} className="space-y-4" noValidate>
           <label className="block">
@@ -57,7 +56,7 @@ function CorporateEntry() {
               </button>
             </div>
           </label>
-          <button type="submit" className="parxis-btn parxis-btn-primary w-full mt-2"><span>{lang === "pt" ? "Entrar como administrador" : "Administrator sign in"}</span></button>
+          <button type="submit" className="parxis-btn parxis-btn-primary w-full mt-2"><span>{lang === "pt" ? "Acessar Corporate" : "Enter Corporate"}</span></button>
         </form>
       </div>
       <CartoesSegurancaPaxmed idioma={lang} textos={segurancaTextos} />
