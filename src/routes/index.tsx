@@ -1,6 +1,6 @@
 import { managerEntryUrl } from "@/lib/entry-access";
 import paxmedWordmarkArt from "@/assets/paxmed_wordmark.png.asset.json";
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
 import { toast } from "sonner";
@@ -122,6 +122,9 @@ function Nav() {
           <a href="#ecossistema" className={link}>
             {tr(c.links.ecosystem, lang)}
           </a>
+          <Link to="/planos" className={link}>
+            {tr(c.links.plans, lang)}
+          </Link>
         </nav>
         <div className="paxmed-header-tools flex items-center gap-1.5 sm:gap-3 shrink-0">
           <ContrastToggle />
@@ -340,14 +343,14 @@ function Hero() {
           </p>
 
           <div className="parxis-enter parxis-enter-4 mt-12 flex flex-wrap gap-4">
-            <a href="#contato" className="parxis-btn parxis-btn-primary group">
+            <Link to="/planos" className="parxis-btn parxis-btn-primary group">
               <span className="parxis-btn-inner">
                 {tr(c.ctaPrimary, lang)}
                 <span aria-hidden className="transition-transform group-hover:translate-x-1">
                   →
                 </span>
               </span>
-            </a>
+            </Link>
           </div>
           <div className="parxis-enter parxis-enter-4 mt-5 flex flex-wrap gap-3">
             <AccessLinks large />

@@ -16,6 +16,7 @@ export const content = {
       technology: { en: "Intelligence", pt: "Inteligência" },
       circle: { en: "The Circle", pt: "O Círculo" },
       ecosystem: { en: "Ecosystem", pt: "Ecossistema" },
+      plans: { en: "Values", pt: "Valores" },
     } as Record<string, B>,
     cta: { en: "Plans / Request a presentation", pt: "Conhecer Planos / Solicitar Apresentação" },
     doctor: { en: "Clinic / Collaborator", pt: "Clínica / Colaborador" },
@@ -448,6 +449,110 @@ export const content = {
         cta: { en: "Request a presentation", pt: "Solicitar apresentação" },
       },
     },
+  },
+
+  planos: {
+    eyebrow: { en: "Values & Licensing · Chapitre IV", pt: "Valores & Licenciamento · Chapitre IV" },
+    titlePre: { en: "The value of ", pt: "O valor de " },
+    titleGold: { en: "operating as a maison", pt: "operar como maison" },
+    titlePost: { en: ".", pt: "." },
+    lead: {
+      en: "PAXMED is granted by license, never sold in bulk. The value is defined with the clinic — protocol volume, the number of physicians and the reach of the license — and presented privately, before any charge.",
+      pt: "O PAXMED é concedido por licença, nunca vendido em massa. O valor é definido com a clínica — volume de protocolos, número de médicos e o alcance da licença — e apresentado em caráter privado, antes de qualquer cobrança.",
+    },
+    priceLabel: { en: "Value", pt: "Valor" },
+    priceValue: { en: "On request", pt: "Sob consulta" },
+    priceNote: {
+      en: "presented privately, per clinic",
+      pt: "apresentado em caráter privado, por clínica",
+    },
+    tiers: [
+      {
+        badge: { en: "Cohort 01 · 12 seats", pt: "Safra 01 · 12 assentos" },
+        title: { en: "Founder License", pt: "Licença Fundador" },
+        lead: {
+          en: "For the physicians who enter the first cohort and set the house's standard.",
+          pt: "Para os médicos que entram na primeira safra e definem o padrão da casa.",
+        },
+        items: [
+          {
+            en: "Founder commercial condition, informed before any charge.",
+            pt: "Condição comercial de fundador, informada antes de qualquer cobrança.",
+          },
+          {
+            en: "Lifetime access to every evolution of the PAXMED engine, with no upgrade fees.",
+            pt: "Acesso vitalício a cada evolução do motor PAXMED, sem taxas de upgrade.",
+          },
+          {
+            en: "Exclusive micro-region: your patients, your protocols, your brand on every signed document.",
+            pt: "Micro-região exclusiva: seus pacientes, seus protocolos, sua marca em cada documento assinado.",
+          },
+          {
+            en: "Assisted implantation with the engineering team.",
+            pt: "Implantação assistida com a equipe de engenharia.",
+          },
+        ] as B[],
+      },
+      {
+        badge: { en: "By referral", pt: "Por indicação" },
+        title: { en: "PAXMED License", pt: "Licença PAXMED" },
+        lead: {
+          en: "The full clinical engine, operating inside your own vault.",
+          pt: "O motor clínico completo, operando dentro do seu próprio cofre.",
+        },
+        items: [
+          {
+            en: "Systems-based clinical questionnaire and clinical pathways by complaint.",
+            pt: "Questionário clínico por sistemas e caminhos clínicos por queixa.",
+          },
+          {
+            en: "Laboratory reports compared over time, in physician-configured reference ranges.",
+            pt: "Laudos laboratoriais comparados ao longo do tempo, em faixas de referência configuradas pelo médico.",
+          },
+          {
+            en: "Clinical documents with national legal validity.",
+            pt: "Documentos clínicos com validade jurídica nacional.",
+          },
+          {
+            en: "Total isolation between clinics — no competitor sees, crosses or touches your data.",
+            pt: "Isolamento total entre clínicas — nenhum concorrente enxerga, cruza ou toca seus dados.",
+          },
+        ] as B[],
+      },
+      {
+        badge: { en: "After admission", pt: "Após a admissão" },
+        title: { en: "Sub-licensor License", pt: "Licença Sublicenciante" },
+        lead: {
+          en: "The rare privilege of deciding who else may enter — and earning from it.",
+          pt: "O privilégio raro de decidir quem mais entra — e de receber por isso.",
+        },
+        items: [
+          {
+            en: "The right to refer other clinics, each approved personally by PAXMED.",
+            pt: "Direito de indicar outras clínicas, cada uma aprovada pessoalmente pela PAXMED.",
+          },
+          {
+            en: "Recurring participation over the license of every clinic you sponsor.",
+            pt: "Participação recorrente sobre a licença de cada clínica que você patrocina.",
+          },
+          {
+            en: "Your clinical reputation becomes patrimony, income and legacy inside the maison.",
+            pt: "Sua reputação clínica se torna patrimônio, rendimento e legado dentro da maison.",
+          },
+        ] as B[],
+      },
+    ] as { badge: B; title: B; lead: B; items: B[] }[],
+    separateTitle: { en: "Sold separately", pt: "À parte" },
+    separateBody: {
+      en: "PAXCARE is a personal B2C app, contracted directly by the patient: your tests and your medical records in one place, with you deciding what to share and with whom.",
+      pt: "O PAXCARE é um app pessoal B2C, contratado diretamente pelo paciente: seus exames e o seu prontuário em um só lugar, com você decidindo o que compartilhar e com quem.",
+    },
+    seats: { en: "12", pt: "12" },
+    seatsLabel: { en: "licensees per cohort", pt: "licenciados por safra" },
+    closingLabel: { en: "Current cohort · doors closing soon", pt: "Safra atual · portas fechadas em breve" },
+    ctaPrimary: { en: "Request an invitation", pt: "Solicitar convite" },
+    ctaSecondary: { en: "Speak with PAXMED", pt: "Falar com a PAXMED" },
+    backHome: { en: "Back to the beginning", pt: "Voltar ao início" },
   },
 
   footer: {

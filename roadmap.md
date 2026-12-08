@@ -1,3 +1,8 @@
+# Tela de valores PAXMED — 08/12/2026
+- [x] Confirmar com o proprietário como os preços devem aparecer: sob consulta, à porta fechada.
+- [x] Ligar a nova tela ao menu e ao botão principal da vitrine, sem quebrar o formulário de contato.
+- [x] Conferir a tela em computador e celular, PT/EN, e o build.
+
 # Consulta e entrega PAXMED → Target Hub Manager — 06/12/2026
 - [x] Confirmar com o proprietário que o destino é `caio-padua/Protocolo-Manager` e ler a documentação pública e a vitrine existente, sem alterá-las.
 - [x] Conferir a visibilidade e comparar a cópia pública `caiolovable-sites/paxmed` com os arquivos atuais; somente `roadmap.md` divergia antes desta entrega.
