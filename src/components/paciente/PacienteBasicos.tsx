@@ -8,6 +8,7 @@ export function PacienteCartao({ titulo, idioma, children, largo = false, modelo
     <section className="pax-pac-section">
       <div className={largo ? "pax-pac-container pax-pac-container--wide" : "pax-pac-container"}>
         <div className="parxis-login-card pax-pac-card pax-pac-card--ritmo rounded-xl">
+          <div className="paxmed-login-brand-veil" aria-hidden />
           <PaxcareEntryBrand idioma={idioma} modeloAssinatura={modeloAssinatura} />
           <h1 className={tituloDestaque ? "pax-pac-title pax-pac-title--destaque" : "pax-pac-title"}>{titulo}</h1>
           {subtitulo ? <p className="pax-pac-title-sub">{subtitulo}</p> : null}
