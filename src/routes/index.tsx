@@ -135,11 +135,9 @@ function Nav() {
         </div>
       </div>
       <div className="border-t border-[rgba(242,184,23,0.10)]">
-        <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-10 py-2 flex items-center sm:justify-end gap-2 sm:gap-3">
+        <div className="paxmed-access-row mx-auto max-w-7xl px-3 sm:px-6 lg:px-10 py-2">
           <AccessLinks />
-          <a href="#contato" className="parxis-btn parxis-btn-primary parxis-btn-sm !hidden md:!inline-flex">
-            <span className="parxis-btn-inner whitespace-normal text-center">{tr(c.cta, lang)}</span>
-          </a>
+          <PlansButton label={tr(c.cta, lang)} header />
         </div>
       </div>
     </header>
@@ -150,6 +148,15 @@ function Nav() {
 function AccessLinks({ large = false }: { large?: boolean }) {
   void large;
   return <EntryAccessButtons manager />;
+}
+
+function PlansButton({ label, header = false }: { label: string; header?: boolean }) {
+  const [first, second] = label.split(" / ");
+  return (
+    <Button asChild variant="ghost" className={`parxis-btn parxis-btn-primary paxmed-plans-button ${header ? "paxmed-plans-button-header" : ""}`}>
+      <Link to="/planos"><span className="paxmed-plans-label"><span>{first}</span><span>{second}</span></span></Link>
+    </Button>
+  );
 }
 
 /* ————————————————— MOTION TOGGLE ————————————————— */
@@ -320,17 +327,10 @@ function Hero() {
             {tr(c.lead, lang)}
           </p>
 
-          <div className="parxis-enter parxis-enter-4 mt-12 flex flex-wrap gap-4">
-            <Link to="/planos" className="parxis-btn parxis-btn-primary group">
-              <span className="parxis-btn-inner">
-                {tr(c.ctaPrimary, lang)}
-                <span aria-hidden className="transition-transform group-hover:translate-x-1">
-                  →
-                </span>
-              </span>
-            </Link>
+          <div className="parxis-enter parxis-enter-4 mt-12 paxmed-hero-actions">
+            <PlansButton label={tr(c.ctaPrimary, lang)} />
           </div>
-          <div className="parxis-enter parxis-enter-4 mt-5 flex flex-wrap gap-3">
+          <div className="parxis-enter parxis-enter-4 mt-4 paxmed-hero-actions">
             <AccessLinks large />
           </div>
 

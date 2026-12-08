@@ -25,49 +25,72 @@
 .paxmed-access-buttons {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 8px;
-  padding: 9px;
+  gap: 5px;
+  padding: 4px;
   border: 1px solid transparent;
-  border-radius: 6px;
+  border-radius: 4px;
   background: var(--entry-access-tray) padding-box, var(--entry-frame-gradient) border-box;
   box-shadow: var(--entry-access-tray-shadow);
-  width: min(100%, 456px);
+  width: min(100%, 420px);
+  min-width: 0;
+  height: 48px;
 }
 .paxmed-access-buttons .paxmed-access-button {
   min-width: 0;
-  height: 44px;
-  padding: 8px;
+  height: 38px;
+  padding: 6px;
   letter-spacing: 0;
   font-family: var(--entry-field-font);
-  font-size: 14px;
-  font-weight: 600;
-  gap: 7px;
+  font-size: 12px;
+  font-weight: 500;
+  gap: 6px;
   border: 1px solid transparent;
-  border-radius: 4px;
-  background: var(--entry-access-raised) padding-box, var(--entry-frame-gradient) border-box;
+  border-radius: 2px;
+  background: var(--entry-access-raised) padding-box, var(--entry-access-border) border-box;
   color: var(--paxmed-champagne-top);
   box-shadow: var(--entry-access-raised-shadow);
   transition: box-shadow 180ms ease, color 180ms ease;
 }
 .paxmed-access-buttons .paxmed-access-button:hover {
   color: var(--entry-field-ink);
-  background: var(--entry-access-hover) padding-box, var(--entry-frame-gradient) border-box;
+  background: var(--entry-access-hover) padding-box, var(--entry-access-border) border-box;
 }
 .paxmed-access-buttons .paxmed-access-button[data-selected="true"],
 .paxmed-access-buttons .paxmed-access-button:active {
-  background: var(--entry-access-inset) padding-box, var(--entry-frame-gradient) border-box;
+  background: var(--paxmed-action-gold) padding-box, var(--entry-frame-gradient) border-box;
   box-shadow: var(--entry-access-inset-shadow);
-  color: var(--paxmed-champagne-top);
+  color: var(--obsidian);
 }
 .paxmed-access-buttons .paxmed-access-button:focus-visible {
   outline: 2px solid var(--paxmed-champagne-top);
   outline-offset: 3px;
 }
-.paxmed-access-buttons svg { width: 16px; height: 16px; }
+.paxmed-access-buttons svg { width: 14px; height: 14px; }
+.paxmed-hero-actions { width: min(100%, 420px); }
+.paxmed-access-row { display: grid; grid-template-columns: minmax(0, 420px); justify-content: end; gap: 12px; align-items: center; }
+.parxis-btn.paxmed-plans-button {
+  width: min(100%, 420px);
+  height: 48px;
+  min-width: 0;
+  padding: 5px 12px;
+  border-radius: 4px;
+  font-size: 11px;
+  letter-spacing: 0;
+  box-shadow: var(--entry-access-action-shadow);
+}
+.parxis-btn.paxmed-plans-button:hover { box-shadow: var(--entry-access-action-shadow); }
+.paxmed-plans-label { display: grid; gap: 2px; text-align: center; line-height: 1.25; }
+.paxmed-plans-label span:first-child { font-weight: 600; }
+.paxmed-plans-label span:last-child { font-size: 10px; font-weight: 400; }
+.paxmed-plans-button-header { display: none; }
+@media (min-width: 768px) {
+  .paxmed-access-row { grid-template-columns: repeat(2, minmax(0, 420px)); }
+  .paxmed-plans-button-header { display: inline-flex; }
+}
 @media (max-width: 359px) {
-  .paxmed-access-buttons { gap: 5px; padding: 7px; }
-  .paxmed-access-buttons .paxmed-access-button { font-size: 12px; padding: 6px 3px; gap: 4px; }
-  .paxmed-access-buttons svg { width: 14px; height: 14px; }
+  .paxmed-access-buttons { gap: 4px; }
+  .paxmed-access-buttons .paxmed-access-button { font-size: 11px; padding: 6px 3px; gap: 4px; }
+  .paxmed-access-buttons svg { width: 12px; height: 12px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .paxmed-access-buttons .paxmed-access-button { transition: none; }
@@ -384,13 +407,7 @@
 /* Primary — ouro escovado com bevel forte */
 .parxis-btn-primary {
   color: var(--obsidian, #0a0705);
-  background:
-    linear-gradient(180deg,
-      #f4dc95 0%,
-      #e5c66c 32%,
-      #c9a544 55%,
-      #a6822e 85%,
-      #7a5c1f 100%);
+  background: var(--paxmed-action-gold);
   box-shadow:
     inset 0 1px 0 rgba(255,246,210,0.9),
     inset 0 -2px 0 rgba(60,40,10,0.55),
@@ -2761,13 +2778,15 @@ html[data-motion="reduce"] .paxmed-live-logo .tf-sweep { opacity: 0; }
     color-mix(in oklab, var(--entry-field-top) 76%, var(--paxmed-champagne-mid)),
     color-mix(in oklab, var(--entry-field-base) 82%, var(--paxmed-champagne-mid)));
   --entry-check-mark: var(--paxmed-champagne-top);
-  --entry-access-tray: linear-gradient(180deg, oklch(.22 .012 75), oklch(.16 .009 75));
-  --entry-access-raised: linear-gradient(180deg, oklch(.36 .023 80), oklch(.25 .016 75));
-  --entry-access-hover: linear-gradient(180deg, oklch(.40 .025 80), oklch(.28 .019 75));
-  --entry-access-inset: linear-gradient(180deg, oklch(.17 .012 75), oklch(.25 .022 80));
-  --entry-access-tray-shadow: inset 0 1px 0 oklch(.92 .04 85 / .16), inset 0 2px 7px oklch(0 0 0 / .4), 0 5px 14px oklch(0 0 0 / .22);
-  --entry-access-raised-shadow: inset 0 1px 0 oklch(.92 .04 85 / .28), inset 0 -1px 0 oklch(0 0 0 / .5), 0 3px 0 oklch(.12 .008 75), 0 5px 7px oklch(0 0 0 / .35);
-  --entry-access-inset-shadow: inset 0 3px 7px oklch(0 0 0 / .65), inset 0 1px 2px oklch(0 0 0 / .7), inset 0 -1px 0 oklch(.92 .04 85 / .22);
+  --paxmed-action-gold: linear-gradient(180deg, #f4dc95 0%, #e5c66c 32%, #c9a544 55%, #a6822e 85%, #7a5c1f 100%);
+  --entry-access-tray: linear-gradient(180deg, oklch(.17 .006 75 / .85), oklch(.13 .004 75 / .9));
+  --entry-access-raised: linear-gradient(180deg, oklch(.27 .013 80), oklch(.19 .008 75));
+  --entry-access-hover: linear-gradient(180deg, oklch(.31 .018 80), oklch(.22 .012 75));
+  --entry-access-border: linear-gradient(180deg, color-mix(in oklab, var(--paxmed-champagne-top) 65%, var(--obsidian)), var(--entry-gold-deep));
+  --entry-access-tray-shadow: inset 0 1px 3px oklch(0 0 0 / .3);
+  --entry-access-raised-shadow: inset 0 1px 0 oklch(.92 .04 85 / .14), inset 0 -1px 0 oklch(0 0 0 / .4), 0 1px 2px oklch(0 0 0 / .3);
+  --entry-access-inset-shadow: inset 0 2px 5px oklch(.22 .035 80 / .55), inset 0 -1px 0 oklch(.92 .04 85 / .35);
+  --entry-access-action-shadow: inset 0 1px 0 oklch(.95 .05 85 / .5), inset 0 -1px 0 oklch(.22 .035 80 / .5), 0 2px 3px oklch(0 0 0 / .35);
 }
 .parxis-login-page .parxis-login-card,
 .parxis-login-page .parxis-cert-card { background: var(--entry-panel-gradient); }
