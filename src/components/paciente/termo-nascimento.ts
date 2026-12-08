@@ -1,13 +1,13 @@
 import type { Idioma } from "./paciente.textos";
 
 // Shared owner-approved display text; Manager may override it via textoTermo.
-export const termoNascimentoVersao = "1.0";
+export const termoNascimentoVersao = "1.1";
 
 export const termoNascimentoMinuta: Record<Idioma, string> = {
   pt: `TERMO DE LIVRE ESCOLHA DA MODALIDADE DE ACESSO — PAXCARE
 
 1. Autonomia e liberdade de escolha
-O PAXCARE é um aplicativo independente de cuidado pessoal, de uma empresa B2C sem vínculos com clínicas ou com o PAXMED. Respeita a autonomia e a liberdade de escolha de seus usuários, disponibilizando duas modalidades de acesso à área pessoal: senha cadastrada ou acesso simplificado por data de nascimento, observadas as validações de segurança da plataforma. Este aceite trata somente da modalidade de acesso; não constitui consentimento para procedimentos médicos nem autorização geral para o tratamento de dados de saúde.
+O PAXCARE é um aplicativo independente de cuidado pessoal, de uma empresa B2C dedicada a reunir exames e prontuário em um só lugar. Respeita a autonomia e a liberdade de escolha de seus usuários, disponibilizando duas modalidades de acesso à área pessoal: senha cadastrada ou acesso simplificado por data de nascimento, observadas as validações de segurança da plataforma. Este aceite trata somente da modalidade de acesso; não constitui consentimento para procedimentos médicos nem autorização geral para o tratamento de dados de saúde.
 
 2. Segurança e proteção de dados
 Independentemente da modalidade escolhida, o PAXCARE mantém seu compromisso com a segurança, a integridade, a privacidade e a confidencialidade dos dados pessoais e de saúde. A legislação exige medidas técnicas e administrativas adequadas aos riscos, incluindo proteção das informações durante sua transmissão e controles que restrinjam o acesso aos registros às pessoas autorizadas. Nenhuma modalidade de acesso elimina todos os riscos de segurança.
@@ -46,7 +46,7 @@ Termo de livre escolha da modalidade de acesso — Versão ${termoNascimentoVers
   en: `TERMS OF FREE CHOICE OF ACCESS METHOD — PAXCARE
 
 1. Autonomy and freedom of choice
-PAXCARE is an independent personal-care app from a B2C company with no ties to clinics or PAXMED. It respects its users' autonomy and freedom of choice, offering two methods of access to their personal area: a registered password or simplified access using their date of birth, subject to the platform's security checks. This acceptance concerns only the access method; it is not consent to medical procedures or a general authorization to process health data.
+PAXCARE is an independent personal-care app from a B2C company dedicated to bringing exams and medical records together in one place. It respects its users' autonomy and freedom of choice, offering two methods of access to their personal area: a registered password or simplified access using their date of birth, subject to the platform's security checks. This acceptance concerns only the access method; it is not consent to medical procedures or a general authorization to process health data.
 
 2. Security and data protection
 Regardless of the method chosen, PAXCARE maintains its commitment to the security, integrity, privacy and confidentiality of personal and health data. The law requires technical and administrative measures appropriate to the risks, including protection of information in transit and controls restricting access to records to authorized people. No access method eliminates all security risks.
