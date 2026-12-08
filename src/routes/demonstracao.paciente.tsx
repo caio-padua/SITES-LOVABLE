@@ -11,12 +11,13 @@ export const Route = createFileRoute("/demonstracao/paciente")({
       {
         name: "description",
         content:
-          "Experiência privada do PAXCARE para pacientes. Sua saúde, com você. Empresa B2C.",
+          "Experiência privada do PAXCARE para pacientes. Seu cofre de saúde: prontuário e exames em um só lugar. Empresa B2C.",
       },
       { property: "og:title", content: "PAXCARE · Acesso para Pacientes" },
       {
         property: "og:description",
-        content: "Experiência privada do PAXCARE para pacientes. Sua saúde, com você. Empresa B2C.",
+        content:
+          "Experiência privada do PAXCARE para pacientes. Seu cofre de saúde: prontuário e exames em um só lugar. Empresa B2C.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
