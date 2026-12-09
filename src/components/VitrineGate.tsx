@@ -142,7 +142,9 @@ export function VitrineGate({ tipo, children, heading }: VitrineGateProps) {
   }
 
   return (
-    <div className="parxis-login-card rounded-xl p-5 sm:p-8 md:p-10 relative w-full max-w-[460px] mx-auto">
+    <div className="paxmed-entry-column">
+    <div className="parxis-login-card rounded-xl p-5 sm:p-8 md:p-10 relative">
+      <div className="paxmed-login-brand-veil" aria-hidden />
       {tipo === "paciente" ? <PaxcareEntryBrand idioma={lang} modeloAssinatura /> : <PaxmedStaticLogo symbol={false} className="justify-center mb-6" />}
       <p className="text-[11px] uppercase tracking-[0.42em] text-[color:var(--gold)] text-center">
         {tr(content.vitrine.gate.eyebrow, lang)}
@@ -262,6 +264,7 @@ export function VitrineGate({ tipo, children, heading }: VitrineGateProps) {
           <span>{loading ? tr(c.submitting, lang) : tr(c.submit, lang)}</span>
         </button>
       </form>
+    </div>
     </div>
   );
 }

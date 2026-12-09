@@ -67,6 +67,7 @@ function VitrineContent({
   const { lang } = useLang();
   return (
     <div className="parxis-login-card rounded-xl p-6 sm:p-10 md:p-14 relative w-full max-w-[760px] mx-auto text-center">
+      <div className="paxmed-login-brand-veil" aria-hidden />
       <PaxcareEntryBrand idioma={lang} modeloAssinatura />
       <p className="text-[11px] uppercase tracking-[0.42em] text-[color:var(--gold)]">{eyebrow}</p>
       <h1 className="mt-4 font-serif text-[32px] md:text-[44px] leading-tight">{title}</h1>
