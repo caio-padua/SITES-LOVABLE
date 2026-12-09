@@ -5,11 +5,12 @@ Verificação em **06/12/2026**. Destino confirmado pelo Dr. Caio: **[caio-padua
 ## 1. O que foi confirmado
 
 - A conexão utilizada chama-se **caiolovable**. O repositório pertence à conta do Dr. Caio, não ao assistente.
-- **[caiolovable-sites/paxmed](https://github.com/caio-padua/caiolovable-sites/tree/main/paxmed) está público** e permite consulta do código sem convite ao GitHub.
+- **[caio-padua/paxmed](https://github.com/caio-padua/paxmed) está público** e é a cópia de consulta deste projeto: 320 arquivos na raiz, ramificação única `main`, sem convite ao GitHub.
+- A cópia anterior, em `caio-padua/caiolovable-sites`, foi renomeada pelo dono em 09/12/2026 para a subpasta `paxmed-antigo/`: continua íntegra com os mesmos 320 arquivos, mas não é mais atualizada.
 - A comparação por conteúdo entre os **315 arquivos públicos** da pasta e os arquivos locais versionados, excluindo `.env`, encontrou apenas uma diferença: `roadmap.md`. Todos os arquivos de código, estilos, testes e guias existentes conferiam.
 - Base local antes desta entrega: `6978773`. Base pública consultada: `7e24f41bdafbc580aea08f54f1ddb408ad0fc609`.
 - Sincronização de 09/12/2026: a pasta `paxmed/` foi atualizada para `507b221d53d6efe93b491f3127a27c59bbc5d0e5` (commit `3a3711ddefb26f36023a6f27b67d91e8a14e70c9`), 320 arquivos, `.env` excluído. A assinatura da subpasta no GitHub coincide com a calculada a partir dos arquivos locais, o que comprova conteúdo idêntico.
-- Cópia dedicada de 09/12/2026: criado **[caio-padua/paxmed](https://github.com/caio-padua/paxmed)**, repositório só deste projeto com os 320 arquivos na raiz, ramificação única `main`, commit `5a5bbfe1f9e00bc5c69d705c07e575996aa7eab8`, árvore `aab0c0a6fea111d1d8a10502c5755057e6024587`. A árvore remota foi comparada com as assinaturas locais arquivo por arquivo: 320 iguais, nenhuma ausente, nenhuma sobrando, nenhum conteúdo diferente, `.env` ausente. A visibilidade ficou **privada** por decisão do dono.
+- Cópia dedicada de 09/12/2026: criado **[caio-padua/paxmed](https://github.com/caio-padua/paxmed)**, repositório só deste projeto com os 320 arquivos na raiz, ramificação única `main`, commit `5a5bbfe1f9e00bc5c69d705c07e575996aa7eab8`, árvore `aab0c0a6fea111d1d8a10502c5755057e6024587`. A árvore remota foi comparada com as assinaturas locais arquivo por arquivo: 320 iguais, nenhuma ausente, nenhuma sobrando, nenhum conteúdo diferente, `.env` ausente. A visibilidade ficou **pública** por decisão do dono, como no repositório antigo: qualquer pessoa com o link consegue ler, por isso o `.env` fica de fora.
 - Este guia e sua anotação de conclusão são posteriores à comparação: **não foram enviados à cópia pública**. O guia pode ser anexado no chat do Manager.
 - Isso confirma uma cópia do código, **não sincronização automática**, nem igualdade entre o site publicado e a prévia.
 - Não foi feita auditoria de segurança de todo o conteúdo ou histórico público; não se certifica ausência de informações sensíveis.
@@ -37,21 +38,21 @@ A existência dos arquivos não comprova que estejam publicados, que todos os re
 
 ## 3. Como consultar o PAXMED
 
-Entrada pública: <https://github.com/caio-padua/caiolovable-sites/tree/main/paxmed>.
+Entrada pública: <https://github.com/caio-padua/paxmed>.
 
-No GitHub: abrir o repositório → pasta `paxmed` → arquivo desejado. Para baixar a cópia: **Code → Download ZIP**, depois abrir `paxmed/`. O repositório pode conter outros arquivos fora dessa pasta: não importá-los automaticamente.
+No GitHub: abrir o repositório → arquivo desejado, direto na raiz. Para baixar a cópia: **Code → Download ZIP**. A cópia antiga, em `caio-padua/caiolovable-sites`, está renomeada na subpasta `paxmed-antigo/` e não deve ser importada: servir-se apenas da cópia dedicada.
 
 Para leitura direta por uma ferramenta, usar:
 
 ```text
-https://raw.githubusercontent.com/caio-padua/caiolovable-sites/main/paxmed/<caminho-do-arquivo>
+https://raw.githubusercontent.com/caio-padua/paxmed/main/<caminho-do-arquivo>
 ```
 
 Fixar a consulta a uma versão substituindo `main` pelo identificador da versão pública acima quando precisar de comparação reproduzível. Não importar segredos, sessões, dados privados ou configurações de ambiente. Esta consulta não transmite bancos de dados, usuários ou a conversa completa do Lovable.
 
 ## 4. Mapa do layout e dos comportamentos atuais
 
-Todos os caminhos desta seção são relativos à pasta pública `paxmed/`.
+Todos os caminhos desta seção são relativos à raiz da cópia pública.
 
 | Parte | Fonte a consultar | Preservar |
 |---|---|---|
@@ -79,7 +80,7 @@ Não acrescentar avisos visíveis de demonstração, simulação ou provisório.
 
 ## 5. Documentação pública para aprofundar
 
-Pasta: <https://github.com/caio-padua/caiolovable-sites/tree/main/paxmed/docs/replit-handoff>.
+Pasta: <https://github.com/caio-padua/paxmed/tree/main/docs/replit-handoff>.
 
 - `MAPA-VISUAL.html` e `capturas/`: mapa fotografado, **datado de 01/12**, não retrato certificado das últimas alterações.
 - `01-MAPA-DE-TELAS.md`: classificação e destinos das telas.
@@ -94,7 +95,7 @@ Pasta: <https://github.com/caio-padua/caiolovable-sites/tree/main/paxmed/docs/re
 
 ## 6. Pedido pronto para o chat do Manager
 
-> Dr. Manager, consulte https://github.com/caio-padua/caiolovable-sites/tree/main/paxmed e leia o guia anexado. Esse é o PAXMED do Lovable, com o layout que quero preservar. Primeiro leia também a sua própria vitrine em `artifacts/padcom/src/vitrines/paxmed/` e seus contratos reais. Não substitua o Manager por esse projeto e não retire nada do que já existe em nenhum dos dois. Não publique, não altere domínios, segredos, usuários ou dados nesta etapa. Quero que você escreva o que já possui, o que o PAXMED acrescenta ou aperfeiçoa, quais diferenças de layout e funcionamento existem e o que você precisa pedir ao Lovable. Entregue uma tabela: existente no Manager / existente no PAXMED / acréscimo proposto / risco / confirmação necessária. Preserve marcas, levitação, vidro, ouro, painéis, campos, idiomas, termo aprovado e todas as funções. Não crie uma autenticação ou origem de dados paralela. Depois da sua resposta, decidiremos quais acréscimos aplicar, sem perdas.
+> Dr. Manager, consulte https://github.com/caio-padua/paxmed e leia o guia anexado. Esse é o PAXMED do Lovable, com o layout que quero preservar. Primeiro leia também a sua própria vitrine em `artifacts/padcom/src/vitrines/paxmed/` e seus contratos reais. Não substitua o Manager por esse projeto e não retire nada do que já existe em nenhum dos dois. Não publique, não altere domínios, segredos, usuários ou dados nesta etapa. Quero que você escreva o que já possui, o que o PAXMED acrescenta ou aperfeiçoa, quais diferenças de layout e funcionamento existem e o que você precisa pedir ao Lovable. Entregue uma tabela: existente no Manager / existente no PAXMED / acréscimo proposto / risco / confirmação necessária. Preserve marcas, levitação, vidro, ouro, painéis, campos, idiomas, termo aprovado e todas as funções. Não crie uma autenticação ou origem de dados paralela. Depois da sua resposta, decidiremos quais acréscimos aplicar, sem perdas.
 
 ## 7. Limites desta entrega
 

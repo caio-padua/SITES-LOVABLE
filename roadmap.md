@@ -1,6 +1,7 @@
 # Cópia dedicada no GitHub — 09/12/2026
 - [x] Criar `caio-padua/paxmed` com os arquivos na raiz, sem `.env`, e conferir a cópia arquivo por arquivo: 320 iguais, nenhuma ausente ou sobrando.
-- [ ] Decidir a visibilidade do repositório novo e o destino da cópia antiga em `caiolovable-sites`: aguarda o dono.
+- [x] Tornar `caio-padua/paxmed` público, como o dono decidiu.
+- [x] Renomear a cópia antiga em `caiolovable-sites` para `paxmed-antigo/`: 320 arquivos conferidos, nenhuma sobra da pasta antiga.
 
 # Padrão das marcas e campos de entrada — 08/12/2026
 - [x] Compactar marca PAXCARE e padronizar campos pela referência PAXMED, preservando textos e fluxo visual.
