@@ -8,6 +8,7 @@ Verificação em **06/12/2026**. Destino confirmado pelo Dr. Caio: **[caio-padua
 - **[caiolovable-sites/paxmed](https://github.com/caio-padua/caiolovable-sites/tree/main/paxmed) está público** e permite consulta do código sem convite ao GitHub.
 - A comparação por conteúdo entre os **315 arquivos públicos** da pasta e os arquivos locais versionados, excluindo `.env`, encontrou apenas uma diferença: `roadmap.md`. Todos os arquivos de código, estilos, testes e guias existentes conferiam.
 - Base local antes desta entrega: `6978773`. Base pública consultada: `7e24f41bdafbc580aea08f54f1ddb408ad0fc609`.
+- Sincronização de 09/12/2026: a pasta `paxmed/` foi atualizada para `507b221d53d6efe93b491f3127a27c59bbc5d0e5` (commit `3a3711ddefb26f36023a6f27b67d91e8a14e70c9`), 320 arquivos, `.env` excluído. A assinatura da subpasta no GitHub coincide com a calculada a partir dos arquivos locais, o que comprova conteúdo idêntico.
 - Este guia e sua anotação de conclusão são posteriores à comparação: **não foram enviados à cópia pública**. O guia pode ser anexado no chat do Manager.
 - Isso confirma uma cópia do código, **não sincronização automática**, nem igualdade entre o site publicado e a prévia.
 - Não foi feita auditoria de segurança de todo o conteúdo ou histórico público; não se certifica ausência de informações sensíveis.

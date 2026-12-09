@@ -104,3 +104,4 @@
 - [ ] Integração de formulários com Manager: aguarda contrato vigente, origem de verdade e autorização para teste seguro de gravação/leitura.
 - [ ] Autenticação completa: aguarda conta própria autorizada e ambiente de teste seguro.
 - [ ] Revisão editorial/rodapé: aguarda conteúdo exato e comprovação de prazo/vagas, depoimentos e registros.
+- [x] Atualizar a cópia no GitHub (`paxmed/`, 320 arquivos) e publicar a versão atual em https://paxmed.lovable.app (09/12/2026).
